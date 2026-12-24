@@ -1,0 +1,736 @@
+# Kronika. Historia wsi od średniowiecza do 2026 roku
+
+Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.
+
+## Do 1454 · Pięćdziesiąt łanów na dwoje
+
+Nieżywięć leży przy dawnej szosie z Berlina do Królewca, między Człuchowem a Chojnicami. Do Chojnic są cztery kilometry. Po niemiecku wieś nazywała się Niesewanz. [38](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) [42](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2371_Konitz_1940_uniberk_C056992632.jpg)
+
+### Dwa dokumenty jednego dnia
+
+9 maja 1373 roku wielki mistrz Winrich von Kniprode wystawił w Człuchowie dokument na pięćdziesiąt [łanów](https://adamzorib.github.io/czarne/slownik.html#lan) „zcu Nezewantz”. Połowę dostał Claws von Nezewantz. Drugą połowę Nitze Trebenitz z braćmi. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Claws nosił już nazwisko od tej wsi. Wieś jest więc starsza niż dokument.
+
+![„Ponieważ rola jest tam licha”](assets/1373przywilej.webp)
+
+Początek dokumentu dla wsi. Druk z 1921 roku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Tego samego dnia Claws dostał drugi dokument, na 27 łanów w Bergelau, dziś Czarnoszyce. Tym razem zapisano go razem z rodzeństwem. Wydawca dokumentów domyślał się, co zaszło: Claws oddał Zakonowi połowę rodzinnej wsi i dostał za nią ziemię gdzie indziej. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Korzec owsa
+
+Obie połowy wystawiały razem jednego zbrojnego. Miał też pomagać przy zamkach: stawiać nowe, naprawiać stare albo je burzyć, jak każą. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Daniny były małe. „Ponieważ rola jest tam licha”, wielki mistrz brał z zajętego łanu tylko korzec owsa. Do tego funt wosku i jeden fenig koloński albo pięć pruskich, na świętego Marcina. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Starsze niż wszyscy
+
+Ludzie byli tu dużo wcześniej. Około 1900 roku gospodarz Franz Sieg z Chojniczek natrafił przy pracy w polu na skarb z brązu: trzy siekierki, duże obręcze i bransolety. Leżały 25 centymetrów pod ziemią, na zachód od drogi do Nieżywięcia, jeszcze na polach Chojniczek. [3](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=419)
+
+## 1454–1772 · Panowie, pięści i jezuici
+
+### Dwie wielkie mogiły
+
+18 września 1454 roku król Kazimierz Jagiellończyk przegrał pod Chojnicami bitwę z Krzyżakami. [69](https://pl.wikipedia.org/wiki/Bitwa_pod_Chojnicami) Wieś leży blisko. W 1907 roku opisano pagórek Kreuzberg po prawej stronie szosy z Człuchowa do Chojnic. Stała na nim stara figura Męki Pańskiej, a obok były dwa nasypy, „jakoby wielkie mogiły”, obłożone kamieniami. Mieszkańcy mówili, że to pamiątka tej bitwy. [31](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
+
+![„Jakoby wielkie mogiły”](assets/1907kreuzberg.webp)
+
+Opis figury przy szosie w roczniku toruńskiego towarzystwa. [31](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
+
+Autor uważał za możliwe, że pochowano tu część poległych albo śmiertelnie rannych. [31](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Na mapie z 1935 roku Kreuz-Berg leży przy szosie bliżej Rychnów. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) To najpewniej ta sama góra, którą w [kronice Rychnów](https://adamzorib.github.io/rychnowy/) opisujemy jako Diabelską. Tam mówiono też o Szwedach.
+
+### Wciąż dwie połowy
+
+W 1570 roku, prawie dwieście lat po Clawsie, wieś nadal była podzielona na dwoje. Szlachcic Marcin Nieszewąncz miał dwadzieścia łanów i dwóch ogrodników. Drugie dwadzieścia łanów i dwóch ogrodników miał Walenty, razem z dziećmi zmarłych braci, Leonarda i Jerzego. [4](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n251/mode/1up)
+
+![Po dwudziestu łanach na każdą część](assets/1570pobor.webp)
+
+„Niesziewąncz” w rejestrze podatkowym. Druk z 1911 roku. [4](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n251/mode/1up)
+
+### Ciężkie pięści
+
+Potem jednym z panów wsi był Hans von Gleissen, zwany Doręgowskim, z Jarcewa. Był katolikiem. W Chojnicach trwał wtedy spór o farę. Luteranie musieli ją oddać, ale przychodzili przeszkadzać w nabożeństwach. [5](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3)
+
+Według tradycji Doręgowski co niedzielę i święto przychodził ze wszystkimi swoimi kmieciami. Ci „swojemi ciężkiemi pięściami” wyrzucali mieszczan z kościoła, zanim zaczęło się nabożeństwo. [5](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) Czy byli wśród nich ludzie stąd, nie wiadomo. Doręgowski miał kilka wsi. Zmarł 14 czerwca 1627 roku. Jego płyta nagrobna jest w południowej ścianie chojnickiej fary. [5](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3)
+
+### Dwadzieścia siedem włók
+
+Jego syn, ksiądz Jan Doręgowski, sprowadził do Chojnic jezuitów. W 1620 roku przyjechali dwaj pierwsi, Simon Schröter i Christoph Crusius. Na utrzymanie dostali dwa domki, ogród i 27 [włók](https://adamzorib.github.io/czarne/slownik.html#wloka) w Nieżywięciu z budynkami i ludźmi. [6](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n8/mode/1up) [7](https://polona.pl/preview/52aaa9f1-5ca3-4b7a-895e-b950f39bdf6d)
+
+W 1648 roku prawie całą ziemię jezuitów we wsi zajmował [folwark](https://adamzorib.github.io/czarne/slownik.html#folwark). Chłopi mieli tylko dwie włóki. [8](https://www.digitale-sammlungen.de/de/view/bsb11523037?page=150) Z czasem zakon dokupił resztę wsi. Z jego majątku i murów powstało później chojnickie gimnazjum. [6](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n8/mode/1up) Jego uczniowie wrócą w tej kronice z pochodniami.
+
+### Droga po siano
+
+Wieś nie miała dobrych łąk. Po siano jeździło się przez cudze pola aż pod Moszczenicę. W 1775 roku folwark miał tam łąkę w czterech kawałkach. Drogę nazywano „Höjwesch”, Sienna Droga. Zapisano ją jeszcze w 1926 roku. [9](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_028_77_250030) W 1885 roku w spisie, w rubryce „łąki”, przy Niesewanz stoi kreska. [20](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174)
+
+## 1772–1871 · Noc pod parasolem
+
+### Szesnaście domów
+
+Po rozbiorze i likwidacji zakonu wieś przejął król Prus. W 1789 roku było tu szesnaście domów i folwark w wieczystej dzierżawie. [10](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=298) W 1829 roku wydzierżawiano prawo do polowania na tutejszych polach. Licytacja odbywała się w Człuchowie, w gospodzie „Pod Komturem”, o czwartej po południu. [11](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=537)
+
+Uczyli tu Joseph Esch, zatwierdzony na stałe w 1834 roku, i Johann Schulz, przyjęty dwa lata później na trzyletnią próbę. [13](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=264) [12](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=413) W 1865 roku maturę w Chojnicach zdał Eduard Schulz z Nieżywięcia. Szedł do seminarium w Pelplinie. [15](https://archive.org/details/kpbc.umk.pl.559_konitz_jahresberichtuber_1865_001_213440) Czy był synem nauczyciela, źródło nie mówi.
+
+### Caroline Weylandt
+
+W sierpniu 1863 roku siedemnastoletnia Caroline Weylandt, służąca wdowy Landmesser, ładowała na wóz piasek i margiel. Dół się zawalił. Przeżyła, ale nie mogła już chodzić. Gazeta napisała, że poruszała się tylko pełzając do tyłu. [16](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612790/page/n2/mode/1up)
+
+Wdowa zostawiła ją u siebie. Potem gospodarstwo przejął Johann Landmesser i kazał odwieźć ją do siostry. Siostra była uboga i nie mogła jej przyjąć. Caroline położyła się na ulicy przed jej domem. Wieczorem ludzie odnieśli ją z powrotem. Landmesser jej nie wpuścił, choć różni mieszkańcy wsi wzywali go do tego kilka razy. [16](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612790/page/n2/mode/1up)
+
+Została na noc na ulicy. Padało. Z sąsiednich domów przyniesiono słomę i pościel, a przeciw deszczowi parasol. Dopiero następnego dnia pod wieczór dach nad głową znalazł jej sołtys. [16](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612790/page/n2/mode/1up)
+
+![„Mit einem Regenschirm”, z parasolem](assets/1865parasol.webp)
+
+Sprawa Caroline Weylandt w gdańskiej gazecie. O parasolu mowa w dolnych wierszach. [16](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612790/page/n2/mode/1up)
+
+Johanna Landmessera i jego brata Franza, który ją odwoził, oskarżono o porzucenie bezradnej osoby. Dwa sądy ich uniewinniły. Uznały, że dziewczynę zawieziono do siostry, a noc na ulicy stała się bez udziału braci. [16](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612790/page/n2/mode/1up) Co było dalej z Caroline, nie wiemy.
+
+### Nowy Świat
+
+Na polach wsi przy szosie stała karczma Neuwelt, po polsku Nowy Świat. W 1868 roku mieszkało tam dwanaście osób, Żydów. [18](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n226/mode/1up) Rok później wystawiono na sprzedaż dwie sąsiednie cegielnie, tuż przy szosie. Właściciel zachęcał: gliny nie zabraknie, a zaraz zacznie się budowa kolei. [17](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603590)
+
+## 1871–1918 · Butelki na szczęście
+
+### 546 osób
+
+W 1871 roku wieś miała 74 domy i 546 mieszkańców. [19](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Większość była katolikami, ale swojego kościoła nie było. Katolicy i ewangelicy jeździli do Chojnic. [20](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174)
+
+![546 osób](assets/1871spis.webp)
+
+Niesewanz w spisie z 1 grudnia 1871 roku, numer 63. [19](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
+
+W 1887 roku do szkoły chodziło 136 dzieci. [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) Trzy lata później zbudowano nową, na 150 miejsc. Kosztowała 13 304 marki, o ponad pięć tysięcy mniej, niż zaplanowano. [25](https://www.digitale-sammlungen.de/de/view/bsb11452633?page=384)
+
+### Stacja na siedem miesięcy
+
+1 października 1895 roku na linii z Chojnic do Człuchowa otwarto przystanek „Niesewanz”. [26](https://www.digitale-sammlungen.de/de/view/bsb11575921?page=649) 1 maja następnego roku zmienił nazwę na „Dt. Briesen”, dziś Brzeźno. [27](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=162) Najpewniej słusznie. Stacja z mapy stoi pod Brzeźnem, trzy kilometry od Nieżywięcia. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+
+### Albert Will i puste butelki
+
+We wrześniu 1893 roku karczmarz Albert Will oskarżył trzech młodych ludzi, że ukradli mu puste butelki po piwie. Butelki poszły na Polterabend, wieczór przed weselem, kiedy tłucze się szkło. Zapłacili za nie, żeby nie było sprawy. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_055_257546/page/n4/mode/1up)
+
+Sprawa jednak była. W grudniu Will przysiągł przed sądem w Człuchowie, że pieniędzy nie dostał. W marcu 1896 roku to on stanął przed sądem, za fałszywą przysięgę. Przysięgli uznali, że zrobił to nieumyślnie. Dostał dziewięć miesięcy więzienia. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_055_257546/page/n4/mode/1up)
+
+![Karczmarz przed sądem przysięgłych](assets/1896butelki.webp)
+
+Notatka z 3 marca 1896 roku o Albercie Willu i butelkach. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_055_257546/page/n4/mode/1up)
+
+### Pusty wóz
+
+W nocy z 12 na 13 września 1897 roku, o pierwszej, dwaj gospodarze z Nieżywięcia zgłosili się na pocztę w Chojnicach. Na szosie za Buschmühl stał zaprzężony wóz pocztowy. Tył miał w rowie, drzwi otwarte. Na koźle leżał płaszcz. Woźnicy nie było. [29](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72238059/page/n1/mode/1up)
+
+Dwa kilometry dalej znaleziono ciało Franza Fritza. Na szyi miał ślady duszenia, a na głowie dwie rany kłute. Jego zegarek stanął za kwadrans dziesiąta. Z poczty nic nie zginęło. [70](https://archive.org/details/dlibra.bibliotekaelblaska.pl.217.12923219) Zostawił żonę i dwoje małych dzieci. Aresztowano dwóch murarzy z Człuchowa, z którymi pokłócił się po południu. [29](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72238059/page/n1/mode/1up)
+
+Wieczorem wóz minął karczmę Babylon bez postoju, choć powinien się tam zatrzymać. Według policji obok Fritza siedział jakiś mężczyzna i szybko prowadził wóz. Fritz siedział bezwładnie, z głową zwisającą w lewo. [70](https://archive.org/details/dlibra.bibliotekaelblaska.pl.217.12923219) Ktoś jednak twierdził, że woźnica był pijany, puścił lejce i konie pojechały same. [71](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77446401)
+
+Prokuratorzy zrobili więc próbę. Pod koniec października pojechali wieczorem tą samą drogą, z tymi samymi końmi. Przed Babylonem puścili lejce. Konie po ciemku same skręciły i stanęły przed karczmą. Żeby ją minęły, trzeba było użyć siły. [71](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77446401) Wyroku nie znaleźliśmy.
+
+### Rower nauczyciela
+
+Jesienią tego samego roku ktoś w biały dzień ukradł ze szkolnej sieni rower. W karczmie Babylon złodziej chciał go sprzedać za czterdzieści marek. Tłumaczył, że był chory i lekarz zabronił mu jeździć. Nauczyciel M. pojechał za nim furmanką, dogonił go koło Zechlau i odebrał rower. Złodzieja aresztowano. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.262.16494745/page/n4/mode/1up)
+
+### Wojna na niby
+
+2 września 1908 roku około trzystu uczniów gimnazjum z Chojnic bawiło się w wojnę na polach wsi. Wrócili z muzyką i pochodniami, a pochodnie rzucili na stos. [32](https://archive.org/details/kpbc.umk.pl.595_konitz_konigliches_1909_001_213333) Trzy lata później czerwoni walczyli tu z niebieskimi. Wynik uznano za nierozstrzygnięty. [33](https://archive.org/details/kpbc.umk.pl.598_konitz_konigliches_1912_001_213415)
+
+W 1934 roku zapisano żart o kimś, kto nigdy nie był w wojsku: „Był żołnierzem? — Tak, w twierdzy Niesewanz przy pompie!”. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.08.5021895)
+
+### Koń Warnkego
+
+Prawdziwa wojna przyniosła listy strat. Jest na nich 76 ludzi stąd, 22 oznaczono jako zabitych. [35](https://doi.org/10.5281/zenodo.18330751)
+
+W nocy na 7 kwietnia 1916 roku z majątku Warnkego zniknęły dwa czarne konie, klacz i trzyletni źrebak, żółta bryczka i dwie nowe uprzęże okute srebrem. Ponad pięć tygodni później jednego z koni znaleziono daleko stąd, na kępie pod Schöneich, dziś Szynych koło Grudziądza. [72](https://pl.wikipedia.org/wiki/Szynych) Rozpoznano go dzięki ogłoszeniu w gazecie. Gospodarz z Pniewitten zauważył podobnego konia u karczmarza Bluma. Blum tłumaczył, że kupił go na targu. Warnke poznał konia po bliźnie na piersi. [34](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_183_170488/page/n4/mode/1up)
+
+Kiedy koń wrócił, nikt go nie prowadził. Sam poszedł do stajni i stanął na swoim dawnym miejscu. [34](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_183_170488/page/n4/mode/1up)
+
+## 1918–1945 · Granica za polami
+
+### W Polsce, ale na papierze
+
+W maju 1919 roku ogłoszono pierwszy projekt traktatu pokojowego. „Polsce przypada: Niesewanz, Jenznick i Steinborn”, pisał krakowski „Naprzód”. [37](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS014415_1919_107) 10 czerwca nazwę wsi wydrukował „The New York Times”. [36](https://archive.org/details/sim_new-york-times_the-new-york-times_1919-06-10_68_22417) Skończyło się inaczej. Wieś została w Niemczech, a Chojnice od 1920 roku były w Polsce. [38](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau)
+
+### Zielona kredka
+
+Na starej mapie ktoś zaznaczył nową granicę zieloną kredką. Szła szosą na północ od wsi, przy karczmach Poggenkrug i Hoffnungskrug, a potem skręcała na południe, skrajem pól. [39](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2271_Niesewanz_882_Sect_Kl._Konitz_APP_Sygn._M.top.25-770.jpg)
+
+![Granica narysowana kredką](assets/mapakredka.webp)
+
+Stara mapa z nową granicą. Z lewej Niesewanz, w prawym dolnym rogu Konitz, czyli Chojnice. Co oznaczają czerwone znaki, nie wiemy. [39](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2271_Niesewanz_882_Sect_Kl._Konitz_APP_Sygn._M.top.25-770.jpg)
+
+W 1922 roku wydano nową mapę. Nazywa się „Niesewanz” i jest prawie cała biała. Narysowano tylko niemiecki róg. [40](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2271_(882)_Niesewanz_1922_BWNG_UL.jpg)
+
+![Mapa, na której kończy się kraj](assets/mapa1922.webp)
+
+Arkusz „Niesewanz”. Narysowano tylko niemiecki róg, resztę zostawiono białą. [40](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2271_(882)_Niesewanz_1922_BWNG_UL.jpg)
+
+„Do 1920 roku gospodarze mieli targ pod drzwiami”, wspominali po latach dawni mieszkańcy powiatu. [38](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) Za granicą zostały też obie chojnickie parafie, do których wieś należała. [20](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174)
+
+### Adres przy szosie
+
+Przy szosie stanął urząd celny. Po drugiej stronie granicy, we Władysławku, był polski. [42](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2371_Konitz_1940_uniberk_C056992632.jpg) [47](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS003791_1931_011) Od kwietnia do września 1933 roku z paszportem można było przejść od siódmej rano do północy, a z przepustką do ósmej wieczorem. [51](https://polona.pl/preview/1d1b0c9f-9e25-40f2-83c1-2818cd8b9b30) We wsi mieszkali dwaj żandarmi, Goertz i Berger. Dzwoniło się do nich przez urząd celny. [45](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/161/)
+
+Na strychu w Człuchowie znaleziono po latach film. Widać było na nim, jak na tutejszym przejściu witają ministra Rzeszy Fricka. Taśma zaginęła. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82054)
+
+![Do żandarma przez urząd celny](assets/1928urzadcelny.webp)
+
+„Landzollamt Niesewanz” i dwa posterunki w kalendarzu powiatowym. [45](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/161/)
+
+W 1927 roku szkoła miała 81 dzieci i dwóch nauczycieli, katolika i ewangelika. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
+
+![Dwa urzędy przy jednej szosie](assets/mapaszosa.webp)
+
+Dawna granica jest nadal wydrukowana. Po obu jej stronach budynki celne, w prawo Chojnice. [42](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2371_Konitz_1940_uniberk_C056992632.jpg)
+
+### Zaklęcia w kalendarzu
+
+We wsi mieszkała Johanna Bünger. Nazywano ją „mądrą kobietą”. Leczyła zaklęciami i szukano jej pomocy także w sąsiednich wsiach. Miała ponad siedemdziesiąt lat i pamięć czasem ją zawodziła. Poprosiła więc Brunona Giersche, wnuka sąsiadów, żeby zapisał jej słowa w kalendarzu. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.04.6654376/page/n12/mode/1up)
+
+Na różę, chorobę skóry, mówiła: „Ma zniknąć jak rosa na trawie, jak umarły w grobie!”. I trzy razy dmuchała na krzyż. Na krwotok miała wiersz o trzech różach w ogrodzie Boga. Kończył się słowami: „Krwi, stój!”. Wierzono, że zaklęcie działa tylko wtedy, gdy kobieta przekazała je mężczyźnie albo mężczyzna kobiecie. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.04.6654376/page/n12/mode/1up) Giersche ogłosił je w 1931 roku. Pisał o niej w czasie przeszłym. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.04.6654376/page/n12/mode/1up)
+
+### „Bardzo wesołe widowisko”
+
+Pod koniec lutego 1936 roku trzej rolnicy z polskiej strony, z Chojnic, Charzyków i Chojniczek, wracali z targu w Człuchowie. Nie sprzedali seradeli. Niemiecka policja zatrzymała ich pod zarzutem przemytu pieniędzy. Na odprawie celnej jednemu spłoszył się koń. Właściciel ostro poganiał go batem i „szczęśliwie »lądował« na polskiej stronie”. Dwaj pozostali trafili do aresztu. [52](https://polona.pl/preview/111b28fe-7a30-4540-b292-7f99e3a6874e)
+
+![„Bardzo wesołe widowisko”](assets/1936kon.webp)
+
+Koń na odprawie celnej. „Pielgrzym” z 5 marca. [52](https://polona.pl/preview/111b28fe-7a30-4540-b292-7f99e3a6874e)
+
+### Ogień nie pyta o paszport
+
+W maju 1932 roku piorun uderzył w stodołę Borkenhagena. Gasiła też straż z Chojnic, z drugiego państwa. [50](https://polona.pl/preview/f50f82d7-cc72-4202-ae8f-ce532e5d371e) We wrześniu 1936 roku paliło się po polskiej stronie, we Władysławku. Wtedy przyjechali strażacy z Człuchowa, Nieżywięcia i Brzeźna. Strażakom z Chojnic zepsuł się samochód, a straż z Chojniczek „błądziła po terytorium niemieckim”. [53](https://polona.pl/preview/3aa8460c-9383-4125-b866-b6d4f2bf2990)
+
+Pod koniec maja 1937 roku zapaliło się u Brüggmanna, trzysta metrów od granicy. Zabudowania były „przeważnie kryte słomą”. Ogień zobaczono z Chojnic. Niemiecka straż graniczna przepuściła polskich strażaków bez przeszkód, a oni ugasili pożar. Wodę ciągnęli wężami z trzystu metrów. Władze niemieckie im podziękowały. [54](https://polona.pl/preview/a50d7163-2f1c-4423-b70f-13059daee9bd) [55](https://polona.pl/preview/0834d7dc-541b-45f1-bef6-3c625357f946)
+
+![„Polska straż ogniowa w Niemczech”](assets/1937straz.webp)
+
+Wiadomość w „Kurierze Poznańskim” z 8 czerwca. [55](https://polona.pl/preview/0834d7dc-541b-45f1-bef6-3c625357f946)
+
+### Linia, która została na mapie
+
+W 1939 roku mieszkało tu 476 osób. [73](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) We wrześniu granica zniknęła, ale na mapie z 1940 roku wydrukowano ją jeszcze raz. [42](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2371_Konitz_1940_uniberk_C056992632.jpg) Z października 1940 roku jest zdjęcie okolicy z samolotu. [56](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_196-02271,_Niesewanz.jpg)
+
+![Pola z samolotu](assets/1940fotoplan.webp)
+
+Wieś leży w lewym dolnym rogu, na dole Chojnice. Zdjęcie: autor nieznany, Bundesarchiv, Bild 196-02271, CC BY-SA 3.0 de, Wikimedia Commons. [56](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_196-02271,_Niesewanz.jpg)
+
+Co działo się we wsi, kiedy w 1945 roku przyszedł front, nie wiemy. Nie znaleźliśmy żadnej relacji.
+
+## Od 1945 · Najlepsza orka
+
+### 54 rodziny
+
+We wrześniu 1947 roku mieszkało w Nieżywięciu 47 rodzin polskich i siedem ukraińskich, wysiedlonych w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [58](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
+### Kamienie
+
+Latem tego roku przez okolicę wędrowali harcerze z [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). Szli dwa tygodnie, bez namiotów i pieniędzy, z jednym dużym garnkiem. Na jedzenie zarabiali pracą i śpiewem po podwórzach. 27 sierpnia zrobili sobie zdjęcie pod czołgiem na rynku w Chojnicach. Potem ruszyli w stronę Człuchowa. „W okolicach Nieżywięcia zostaliśmy zaatakowani przez młodzież”, wspominał drużynowy. Szedł ostatni, żeby osłaniać chłopców, i dostał kamieniem. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
+
+### Paski klinowe
+
+We wsi powstało [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr). W 1965 roku tutejsi kombajniści zajęli trzecie miejsce w województwie. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66033) W sierpniu 1972 roku osiem kombajnów miało skosić 1200 hektarów. Na próbę ruszyły wszystkie. Pękły paski klinowe, a o nowe było trudno. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71957)
+
+### Mistrzostwa w orce
+
+W niedzielę 23 września 1973 roku na polach PGR odbył się wojewódzki konkurs orki. Stanęło szesnastu dorosłych i czterech uczniów. Sędziowie patrzyli na jakość, nie na szybkość. Wygrał traktorzysta Jan Kowalski z Węgorzewa. W wyścigu traktorów w terenie był trzeci. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72770) [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72774)
+
+### Obory na zboże
+
+W grudniu 1985 roku zakłady zbożowe szukały ludzi do przebudowy obór. Trzeba było rozebrać kojce i skuć koryta. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3567) W obory miało najpewniej wejść zboże.
+
+### Pocisk w ziemniakach
+
+W czerwcu 2004 roku na polu, między rzędami ziemniaków, stał kilka dni pocisk artyleryjski. Czekał na saperów z Tczewa. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78236) Pięć lat później wieś zapraszała na boisko na Święto Pieczonego Ziemniaka. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82458)
+
+### Szosa bez numeru
+
+Dawna droga z Berlina do Królewca ma teraz obwodnicę. Odcinek ze wsi do Chojnic stał się drogą gminną. Zimą 2010 roku gazeta zauważyła, że śnieg „zalega tam o wiele dłużej”. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603)
+
+### Wieś dziś
+
+W 2002 roku mieszkało tu 378 osób, w 2021 roku już 580. [74](https://www.polskawliczbach.pl/wies_Niezywiec_pomorskie) To więcej niż w 1939 roku. Większość wsi z naszego portalu ma dziś [mniej mieszkańców niż wtedy](https://adamzorib.github.io/czarne/mieszkancy.html). [75](https://adamzorib.github.io/czarne/mieszkancy.html)
+
+### Skąd ta nazwa?
+
+Brzmi jak miejsce nieżywych. Tak rozumiał ją autor z 1907 roku, ale myślał o czasach dawniejszych niż bitwa z 1454 roku. Odrzucił też pomysł, że chodzi o niedźwiedzia. [31](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Wieś nazywała się tak już w 1373 roku, 81 lat przed bitwą. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Skąd więc? Nie wiemy.
+
+## Kalendarium
+
+Wybierz datę, aby przejść do odpowiedniej części kroniki.
+
+**9 V 1373** — Claws i Nitze Trebenitz dostają wieś, każdy połowę. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**18 IX 1454** — Bitwa pod Chojnicami. Potem opowiada się o mogiłach przy drodze. [69](https://pl.wikipedia.org/wiki/Bitwa_pod_Chojnicami) [31](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
+
+**1570** — Marcin i Walenty mają po dwadzieścia łanów. [4](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n251/mode/1up)
+
+**1620** — 27 włók i ludzie idą na utrzymanie jezuitów z Chojnic. [6](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n8/mode/1up)
+
+**14 VI 1627** — Umiera Hans von Gleissen, zwany Doręgowskim. [5](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3)
+
+**1648** — Prawie cała ziemia jezuitów to folwark. [8](https://www.digitale-sammlungen.de/de/view/bsb11523037?page=150)
+
+**1789** — Szesnaście domów i folwark, własność króla. [10](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=298)
+
+**5 VIII 1829** — Licytacja prawa do polowania w gospodzie „Pod Komturem”. [11](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=537)
+
+**1834** — Joseph Esch zostaje nauczycielem na stałe. [13](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=264)
+
+**VIII 1863** — Dół z piaskiem zasypuje Caroline Weylandt. [16](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612790/page/n2/mode/1up)
+
+**1865** — Eduard Schulz ze wsi zdaje maturę. [15](https://archive.org/details/kpbc.umk.pl.559_konitz_jahresberichtuber_1865_001_213440)
+
+**III 1869** — Dwie cegielnie przy szosie na sprzedaż. [17](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603590)
+
+**1 XII 1871** — Spis: 546 osób i 74 domy. [19](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
+
+**1890** — Wieś dostaje nową szkołę na 150 dzieci. [25](https://www.digitale-sammlungen.de/de/view/bsb11452633?page=384)
+
+**IX 1893** — Karczmarz Will oskarża trzech młodych o kradzież butelek. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_055_257546/page/n4/mode/1up)
+
+**1 X 1895** — Otwarcie przystanku „Niesewanz”. [26](https://www.digitale-sammlungen.de/de/view/bsb11575921?page=649)
+
+**3 III 1896** — Will dostaje dziewięć miesięcy za przysięgę. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_055_257546/page/n4/mode/1up)
+
+**1 V 1896** — Przystanek zmienia nazwę na „Dt. Briesen”. [27](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=162)
+
+**13 IX 1897** — Dwaj gospodarze znajdują pusty wóz pocztowy. [29](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72238059/page/n1/mode/1up)
+
+**X 1897** — Próba z końmi pocztowymi przed karczmą Babylon. [71](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77446401)
+
+**jesień 1897** — Nauczyciel odzyskuje skradziony rower. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.262.16494745/page/n4/mode/1up)
+
+**2 IX 1908** — Trzystu uczniów bawi się na polach w wojnę. [32](https://archive.org/details/kpbc.umk.pl.595_konitz_konigliches_1909_001_213333)
+
+**7 IV 1916** — Z majątku Warnkego znikają dwa konie. [34](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_183_170488/page/n4/mode/1up)
+
+**V 1919** — Gazety piszą, że wieś przypadnie Polsce. [37](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS014415_1919_107)
+
+**1920** — Granica staje za polami wsi. [38](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau)
+
+**1922** — Wychodzi prawie biała mapa „Niesewanz”. [40](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2271_(882)_Niesewanz_1922_BWNG_UL.jpg)
+
+**1927** — W szkole jest 81 dzieci. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
+
+**23 I 1931** — Druk zaklęć Johanny Bünger. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.04.6654376/page/n12/mode/1up)
+
+**V 1932** — Piorun w stodole Borkenhagena, pomaga straż z Chojnic. [50](https://polona.pl/preview/f50f82d7-cc72-4202-ae8f-ce532e5d371e)
+
+**II 1936** — Spłoszony koń ucieka przez granicę razem z gospodarzem. [52](https://polona.pl/preview/111b28fe-7a30-4540-b292-7f99e3a6874e)
+
+**IX 1936** — Niemieccy strażacy gaszą pożar we Władysławku. [53](https://polona.pl/preview/3aa8460c-9383-4125-b866-b6d4f2bf2990)
+
+**V 1937** — Polscy strażacy gaszą pożar u Brüggmanna. [54](https://polona.pl/preview/a50d7163-2f1c-4423-b70f-13059daee9bd)
+
+**X 1940** — Zdjęcie okolicy z samolotu. [56](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_196-02271,_Niesewanz.jpg)
+
+**VIII 1947** — Harcerze z Rzeczenicy obrzuceni kamieniami. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
+
+**14 IX 1947** — 47 rodzin polskich i siedem ukraińskich. [58](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
+**1965** — Kombajniści PGR trzeci w województwie. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66033)
+
+**VIII 1972** — Próba ośmiu kombajnów i pęknięte paski. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71957)
+
+**23 IX 1973** — Wojewódzki konkurs orki. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72770) [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72774)
+
+**XII 1985** — Zakłady zbożowe chcą przebudować obory. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3567)
+
+**VI 2004** — Saperzy zabierają pocisk spomiędzy ziemniaków. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78236)
+
+**4 X 2009** — Święto Pieczonego Ziemniaka. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82458)
+
+**I 2010** — Stara szosa jest już drogą gminną. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603)
+
+**2021** — Spis: 580 mieszkańców. [74](https://www.polskawliczbach.pl/wies_Niezywiec_pomorskie)
+
+## Liczby, nazwy, osoby
+
+### Ile osób mieszkało w Nieżywięciu?
+
+*Cała wieś z osadami na polach*
+
+| Rok | Osoby | Co policzono |
+|---|---|---|
+| 1846 | 297 | 29 domów. Rok wydania leksykonu, dane są starsze. [14](https://www.digitale-sammlungen.de/de/view/bsb10016144?page=746) |
+| 1867 | 501 | Spis powszechny. Druk z 1868 roku podaje 67 domów, 131 ewangelików i 370 katolików, a karczmę Neuwelt liczy osobno. [19](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [18](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n226/mode/1up) |
+| 1871 | 546 | 74 domy. Spis podaje tylko 37 ewangelików. To najpewniej błąd. [19](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1885 | 580 | 78 domów. 142 ewangelików, 432 katolików, 6 Żydów. [20](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
+| 1895 | 535 | 129 ewangelików, 406 katolików. [21](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
+| 1905 | 524 | 104 ewangelików, 420 katolików. [22](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
+| 1910 | 508 | W tym 14 osób, które podały język polski. [23](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
+| 1925 | 513 | 106 ewangelików, 407 katolików. [57](https://de.wikipedia.org/wiki/Nieżywięć_(Człuchów)) [73](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1933 | 505 | Spis powszechny. Cała gmina. [73](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 476 | 115 gospodarstw domowych. Inny wykaz podaje 475 osób. [73](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [38](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) |
+| 2002 | 378 | Spis powszechny. [74](https://www.polskawliczbach.pl/wies_Niezywiec_pomorskie) |
+| 2021 | 580 | Spis powszechny. [74](https://www.polskawliczbach.pl/wies_Niezywiec_pomorskie) |
+
+### Imiona i nazwiska
+
+**Claws von Nezewantz** — pan połowy wsi, 1373 rok
+
+**Nitze Trebenitz** — pan drugiej połowy, razem z braćmi, 1373 rok
+
+**Franz Sieg** — gospodarz z Chojniczek, znalazł skarb z brązu
+
+**Marcin i Walenty Nieszewąnczowie** — właściciele dwóch części wsi, 1570 rok
+
+**Hans von Gleissen, zwany Doręgowskim** — pan wsi, zmarł w 1627 roku
+
+**Jan Doręgowski** — jego syn, ksiądz, dał jezuitom 27 włók we wsi
+
+**Simon Schröter i Christoph Crusius** — pierwsi jezuici w Chojnicach, 1620 rok
+
+**Joseph Esch i Johann Schulz** — nauczyciele, 1834 i 1836 rok
+
+**Eduard Schulz** — maturzysta z 1865 roku
+
+**Caroline Weylandt** — służąca, 17 lat, przysypana w 1863 roku
+
+**Johann i Franz Landmesser** — bracia, uniewinnieni
+
+**Albert Will** — karczmarz, skazany w 1896 roku
+
+**Franz Fritz** — pocztylion, zabity 12 września 1897 roku
+
+**Warnke** — właściciel majątku i skradzionych koni, 1916 rok
+
+**Goertz i Berger** — żandarmi, 1928 rok
+
+**Johanna Bünger** — leczyła zaklęciami
+
+**Bruno Giersche** — zapisał jej zaklęcia i ogłosił je w 1931 roku
+
+**Borkenhagen i Brüggmann** — gospodarze, u których paliło się w 1932 i 1937 roku
+
+**Jan Kowalski** — traktorzysta z Węgorzewa, mistrz orki z 1973 roku
+
+### Gdzie szukać śladów rodziny?
+
+Uwaga na drugi Nieżywięć, w powiecie brodnickim. Tam jest kościół i dwór. Tutaj kościoła nie było. Szukaj zestawu *Niesewanz, Kreis Schlochau*. W dawnych papierach są też Nezewantz, Niesziewąncz, Niędzwięc, Nieswanz i Niedźwiedź. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [4](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n251/mode/1up) [8](https://www.digitale-sammlungen.de/de/view/bsb11523037?page=150) [10](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=298) [5](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3)
+
+Urząd stanu cywilnego był w Ględowie, po niemiecku Lichtenhagen. Katolicy i ewangelicy należeli do parafii w Chojnicach. [23](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Po 1920 roku Chojnice były za granicą, dlatego młodszych wpisów warto szukać także w Człuchowie.
+
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [76](https://adamzorib.github.io/czarne/przodkowie.html)
+
+### Co warto odnaleźć w domowych zbiorach?
+
+Zdjęcie urzędu celnego przy szosie. Zdjęcie szkoły z 1890 roku. Relację o wejściu frontu w 1945 roku. Wspomnienia o konkursie orki z 1973 roku. I film z ministrem na granicy, który zaginął.
+
+## Mapa okolicy
+
+Dotknij punktu na mapie, aby poznać jego związek z Nieżywięciem. Możesz przełączać polskie i niemieckie podpisy.
+
+### Nieżywięć (Niesewanz)
+
+Wieś leży na styku czterech arkuszy mapy. [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+
+### Urząd celny (Zollamt)
+
+Niemiecki urząd przy szosie, tuż przed granicą. [42](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2371_Konitz_1940_uniberk_C056992632.jpg)
+
+### Władysławek (Stendershof)
+
+Folwark po polskiej stronie. We wrześniu 1936 roku pożar gasili tu niemieccy strażacy. [42](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2371_Konitz_1940_uniberk_C056992632.jpg) [53](https://polona.pl/preview/3aa8460c-9383-4125-b866-b6d4f2bf2990)
+
+### Karczma Nadziei (Hoffnungskrug)
+
+Na północy granica szła szosą, przy tej karczmie i przy Poggenkrug, Żabiej Karczmie. [39](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2271_Niesewanz_882_Sect_Kl._Konitz_APP_Sygn._M.top.25-770.jpg)
+
+### Chojnice (Konitz)
+
+Targ, dwie parafie i gimnazjum. Od 1920 roku za granicą. [38](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) [20](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174)
+
+### Krzyżowa Góra (Kreuz-Berg)
+
+Najpewniej tu stała figura i były dwa nasypy. [31](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+
+### Stacja Brzeźno (Deutsch Briesen)
+
+Przez siedem miesięcy nazywała się najpewniej Niesewanz. [26](https://www.digitale-sammlungen.de/de/view/bsb11575921?page=649) [27](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=162)
+
+### Rychnowy (Richnau)
+
+Sąsiednia wieś przy tej samej szosie. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+
+**Kroniki okolicy** [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Polnica](https://adamzorib.github.io/polnica/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+
+## Spacer do granicy
+
+Mapy z lat 1935–1941. Zaczynamy na północnym końcu wsi, przechodzimy przez nią na południe, do szosy, i idziemy szosą do dawnej granicy.
+
+### Północny koniec wsi (Dorfende)
+
+Tu rozchodzą się drogi do szosy bytowskiej i na pola. [41](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2271_Niesewanz_1933.jpg)
+
+### Ulica (Dorfstraße)
+
+Domy stoją po obu stronach jednej ulicy. W 1937 roku zabudowania były „przeważnie kryte słomą”. [54](https://polona.pl/preview/a50d7163-2f1c-4423-b70f-13059daee9bd)
+
+### Duże podwórze (Hof)
+
+Budynki w czworobok wokół podwórza. [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) Czy tu był folwark jezuitów, nie wiemy.
+
+### Cmentarz (Friedhof)
+
+Mały cmentarz z krzyżykami na mapie. [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) Kościoła wieś nie miała.
+
+### Skrzyżowanie z szosą (Reichsstraße 1)
+
+Droga z Berlina do Królewca. W lewo, na wschód, idzie się do Chojnic, w prawo, na zachód, do Człuchowa. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+
+### Nowy Świat (Neuwelt)
+
+Dawna karczma, kawałek na południe od szosy. Cegielnie z ogłoszenia z 1869 roku stały „tuż przy szosie”. [18](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n226/mode/1up) [17](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603590)
+
+### Urząd celny (Zollamt)
+
+Tu pod koniec lutego 1936 roku spłoszył się koń. [52](https://polona.pl/preview/111b28fe-7a30-4540-b292-7f99e3a6874e)
+
+### Granica (Grenze)
+
+Na mapie to linia z kresek i kropek. Za nią był drugi urząd, polski. [42](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2371_Konitz_1940_uniberk_C056992632.jpg)
+
+## Niesewanz im Kreis Schlochau
+
+Nieżywięć, bis 1945 Niesewanz, liegt zwischen Schlochau und Konitz an der alten Reichsstraße 1. Am 9. Mai 1373 verlieh der Hochmeister Winrich von Kniprode dem Claws von Nezewantz und dem Nitze Trebenitz mit seinen Brüdern fünfzig Hufen, jedem die Hälfte. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1620 kamen 27 Hufen an die Jesuiten in Konitz, später das ganze Dorf. [6](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n8/mode/1up)
+
+1863 wurde die Magd Caroline Weylandt in einer Mergelgrube verschüttet. Als später niemand sie aufnahm, brachten ihr Nachbarn Stroh, Betten und einen Regenschirm auf die Straße. [16](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612790/page/n2/mode/1up) Nach dem Ersten Weltkrieg blieb Niesewanz bei Deutschland, der Marktort Konitz lag jenseits der Grenze. [38](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) 1937 löschte die polnische Feuerwehr aus Konitz einen Brand im Dorf. [55](https://polona.pl/preview/0834d7dc-541b-45f1-bef6-3c625357f946)
+
+Einwohner: 546 im Jahr 1871, 580 im Jahr 1885, 508 im Jahr 1910, 513 im Jahr 1925, 476 im Jahr 1939. [19](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [20](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [23](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [73](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+
+Zur Familienforschung: Standesamt Lichtenhagen, beide Pfarreien in Konitz. [23](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [20](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174)
+
+## Źródła i opracowania
+
+Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego sprawdzenia” zbiera rozbieżności w datach i statystykach oraz teczki znane z opisów. W grupie niemieckiej są także indeksy niemieckich dokumentów.
+
+1. [P. Panske, Handfesten der Komturei Schlochau, 1921](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   Nr 98, s. 113–114: Winrich von Kniprode, Człuchów 9 V 1373, nadaje 50 łanów „zcu Nezewantz” Clawsowi i Nitzemu Trebenitzowi z braćmi. — Odczyt ze skanu · XII 2026
+
+2. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 96 z uwagą wydawcy](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 111–112: tego samego dnia Clauko z rodzeństwem dostaje 27 łanów w Bergelau (Czarnoszyce); wydawca: zapewne za odstąpioną połowę rodowego dobra. — Odczyt ze skanu · XII 2026
+
+3. [Sprawozdanie muzeum prowincjonalnego w Gdańsku za 1900 rok, 1901](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=419) · DE  
+   Skarb brązowy z pola Franza Siega, ok. 2 km od Klein Konitz (Chojniczki), na zachód od drogi do Niesewanz: siekierki z tulejką, pierścienie, bransolety. — Odczyt ze skanu · XII 2026
+
+4. [A. Baranowski, Źródła dziejowe XXIII: Prusy Królewskie, rejestr poborowy 1570](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n251/mode/1up) · ŁAC  
+   S. 232: „Niesziewąncz ad parochiam oppidi Choinitz”; Marcin oraz Walenty z dziećmi zmarłych braci, po 20 łanów, razem 16 fl. 8 gr. — Odczyt ze skanu · XII 2026
+
+5. [P. Panske, Chojnice i Człuchowo w czasach tak zwanej reformacji i przeciwreformacji, 1925](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) · PL  
+   S. 33 (skan 35): Hans von Gleissen gen. Dorengowski, pan m.in. Niesewanz, zm. 14 VI 1627; tradycja o kmieciach wyrzucających mieszczan z fary. — Odczyt ze skanu · XII 2026
+
+6. [Jahresbericht über das Königliche Katholische Gymnasium in Konitz, 1866](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n8/mode/1up) · DE  
+   S. 9–11, dzieje kolegium jezuitów: ks. Jan Doręgowski daje w 1620 r. 27 włók w Niesewanz z budynkami i ludźmi; z czasem cała wieś, 50 włók; dochód dóbr w 1699 r. 3522 guldeny. — Odczyt ze skanu · XII 2026
+
+7. [Wiadomości o archidiakonacie pomorskim, 1866](https://polona.pl/preview/52aaa9f1-5ca3-4b7a-895e-b950f39bdf6d) · PL  
+   S. 253: Deręgowski dał dwa domy i ogród w Chojnicach oraz 27 włók w Niesewanz; do 1772 r. pięć wsi. — Odczyt ze skanu · XII 2026
+
+8. [Słownik geograficzny Królestwa Polskiego, t. VII, Warszawa 1886](https://www.digitale-sammlungen.de/de/view/bsb11523037?page=150) · PL  
+   S. 146, Nieżywięć 2): przywilej 1373, jezuici, pobór 1648 („Niędzwięc”), liczby z 1868 r.; pół mili od Chojnic. — Odczyt ze skanu · XII 2026
+
+9. [J. Rink, Die Orts- und Flurnamen der Koschneiderei, 1926](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_028_77_250030) · DE  
+   Niesewanz jako dawna wieś jezuicka; „Höjwesch”, droga, którą jeżdżono z Niesewanz po siano nad Mosnitz; łąka „zum Vorwerck Niesewanz” 1775. — Tekst rozpoznany maszynowo · XII 2026
+
+10. [J. F. Goldbeck, Vollständige Topographie des Königreichs Preussen, cz. 2, 1789](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=298) · DE  
+   S. 150: „Nieswanz, Königl. Dorf und Erbpachts-Vorwerk”, 16 dymów, powiat Conitz, urząd Schlochau. — Odczyt ze skanu · XII 2026
+
+11. [Amtsblatt Marienwerder 1829, dzierżawa polowań](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=537) · DE  
+   Wykaz pól: Niesewanz, Hennigsdorf, Mosnitz, Müskendorf, Briesen, Richnau, Groß Jenznick, Klein Konitz. — Odczyt ze skanu · XII 2026
+
+12. [Amtsblatt Marienwerder 1836, sprawy szkolne](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=413) · DE  
+   Johann Schulz, kandydat na nauczyciela, katolik, Niesewanz. — Odczyt ze skanu · XII 2026
+
+13. [Amtsblatt Marienwerder 1834, sprawy szkolne](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=264) · DE  
+   Nauczyciel Joseph Esch, Niesewanz. — Odczyt ze skanu · XII 2026
+
+14. [E. Huhn, Topographisch-statistisch-historisches Lexikon von Deutschland, t. 4, 1846](https://www.digitale-sammlungen.de/de/view/bsb10016144?page=746) · DE  
+   Niesewanz: 29 domów, 297 mieszkańców. — Odczyt ze skanu · XII 2026
+
+15. [Jahresbericht über das Königliche Katholische Gymnasium in Konitz, 1865, lista maturzystów](https://archive.org/details/kpbc.umk.pl.559_konitz_jahresberichtuber_1865_001_213440) · DE  
+   Nr 12: Eduard Schulz, katolik, Niesewanz, Kr. Schlochau; dalej teologia w Pelplinie. Czytany tylko fragment z wyszukiwarki. — Tekst rozpoznany maszynowo · XII 2026
+
+16. [Danziger Dampfboot nr 1, 2 I 1865, kronika sądowa](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612790/page/n2/mode/1up) · DE  
+   Caroline Weylandt, 17 lat, służąca przysypana w marglowni w sierpniu 1863; noc na ulicy pod parasolem; proces braci Landmesser. — Odczyt ze skanu · XII 2026
+
+17. [Danziger Zeitung, 3 III 1869, ogłoszenie O. Zedena](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603590) · DE  
+   Dwie cegielnie „Neuwelt u. Niesewanz, neben einander gelegen, hart a. d. Chaussee”, ok. 72 morgi, „Ziegelerde unerschöpflich”. — Tekst rozpoznany maszynowo · XII 2026
+
+18. [E. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n226/mode/1up) · DE  
+   S. 140–141, nr 217 Neuwelt (karczma, 12 osób, Żydzi) i nr 220 Niesewanz: 141 budynków, 67 domów, 501 osób. — Odczyt ze skanu · XII 2026
+
+19. [Gemeinden und Gutsbezirke des Preussischen Staates, t. I, spis z 1 XII 1871](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
+   S. 484–485, nr 63: 74 domy, 107 gospodarstw domowych, 546 osób (1867: 501); wyznanie, czytanie i pisanie; karczma Neuwelt 2 domy, 13 osób. — Odczyt ze skanu · XII 2026
+
+20. [Gemeindelexikon Westpreussen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) · DE  
+   S. 160–161, nr 58: 954 ha, 78 domów, 110 gospodarstw, 580 osób; Neuwelt 3 i 19; parafie w Chojnicach. — Odczyt ze skanu · XII 2026
+
+21. [Gemeindelexikon Westpreussen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) · DE  
+   S. 158–159, nr 58: 952,3 ha, 76 domów, 535 osób; Neuwelt 3 i 24. — Odczyt ze skanu · XII 2026
+
+22. [Gemeindelexikon Westpreussen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) · DE  
+   S. 112–113, nr 59: 77 domów, 524 osoby; język ojczysty według wyznania; Neuwelt 1 i 9. — Odczyt ze skanu · XII 2026
+
+23. [Gemeindelexikon Regierungsbezirk Marienwerder, spis z 1 XII 1910](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) · DE  
+   S. 54, nr 59: 952,5 ha, 76 domów, 508 osób, w tym 14 z językiem polskim. — Odczyt ze skanu · XII 2026
+
+24. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) · DE  
+   S. 125, nr 33: szkoła katolicka, dwóch nauczycieli (Johann Karau, Benno Bartsch), 136 uczniów. — Tekst rozpoznany maszynowo · XII 2026
+
+25. [Zeitschrift für Bauwesen 43, 1893, wykazy statystyczne budów](https://www.digitale-sammlungen.de/de/view/bsb11452633?page=384) · DE  
+   S. 58, nr 73: szkoła w Niesewanz, budowa 1890, na 150 dzieci, kosztorys 18 420 M, wykonanie 13 304 M. — Odczyt ze skanu · XII 2026
+
+26. [Amtsblatt Marienwerder 1895, zawiadomienie kolei](https://www.digitale-sammlungen.de/de/view/bsb11575921?page=649) · DE  
+   Od 1 X 1895 przystanek osobowy „Niesewanz” na linii Chojnice–Szczecinek. — Odczyt ze skanu · XII 2026
+
+27. [Amtsblatt Marienwerder 1896, zawiadomienie kolei](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=162) · DE  
+   Od 1 V 1896 przystanek Niesewanz nosi nazwę „Dt. Briesen”. — Odczyt ze skanu · XII 2026
+
+28. [Der Gesellige nr 55, 5 III 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_055_257546/page/n4/mode/1up) · DE  
+   Sąd przysięgłych w Chojnicach: karczmarz Albert Will, trzech młodych ludzi i butelki na polterabend, wieczór przed weselem; 9 miesięcy więzienia. — Odczyt ze skanu · XII 2026
+
+29. [Thorner Ostdeutsche Zeitung nr 217, 16 IX 1897](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72238059/page/n1/mode/1up) · DE  
+   Dwaj gospodarze z Niesewanz meldują o pierwszej w nocy pusty wóz pocztowy; pocztylion Franz Fritz zamordowany. — Odczyt ze skanu · XII 2026
+
+30. [Altpreussische Zeitung nr 262, listopad 1897](https://archive.org/details/dlibra.bibliotekaelblaska.pl.262.16494745/page/n4/mode/1up) · DE  
+   Rower nauczyciela M. skradziony z sieni szkoły, pościg furmanką aż pod Zechlau. — Odczyt ze skanu · XII 2026
+
+31. [Roczniki Towarzystwa Naukowego w Toruniu, t. 14, 1907](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) · PL  
+   S. 147: figura Męki Pańskiej na „Kreuzbergu”, dwa nasypy jak mogiły, podanie o bitwie 1454 r. i wywody nazwy. — Odczyt ze skanu · XII 2026
+
+32. [Königliches Gymnasium zu Konitz, Schuljahr 1908/1909](https://archive.org/details/kpbc.umk.pl.595_konitz_konigliches_1909_001_213333) · DE  
+   2 IX 1908: gra wojenna ok. 300 uczniów w okolicy Niesewanz, powrót z muzyką i pochodniami. — Tekst rozpoznany maszynowo · XII 2026
+
+33. [Königliches Gymnasium zu Konitz, Schuljahr 1911/1912](https://archive.org/details/kpbc.umk.pl.598_konitz_konigliches_1912_001_213415) · DE  
+   2 IX 1911: starcie czerwonych i niebieskich „auf den Höhen von Niesewanz” nierozstrzygnięte. — Tekst rozpoznany maszynowo · XII 2026
+
+34. [Die Presse (Toruń) nr 183, 6 VIII 1918, drugi arkusz, z sali sądowej](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_183_170488/page/n4/mode/1up) · DE  
+   Konie właściciela majątku Warnkego skradzione w nocy na 7 IV 1916; jeden z nich, odnaleziony, sam wraca na swoje miejsce w stajni. — Odczyt ze skanu · XII 2026
+
+35. [Indeks list strat armii niemieckiej 1914–1919 (zbiór danych)](https://doi.org/10.5281/zenodo.18330751) · DE  
+   95 wpisów z miejscem Niesewanz lub Abbau Niesewanz, 76 różnych nazwisk z imieniem, 22 wpisy „tot”. — Sprawdzono ze źródłem · XII 2026
+
+36. [The New York Times, 10 VI 1919, tekst warunków pokoju](https://archive.org/details/sim_new-york-times_the-new-york-times_1919-06-10_68_22417) · EN  
+   Opis granicy: „Annafeld, Gresonse, Friedland, Steinborn, Jensenik, Niesewanz”. Czytany tylko fragment z wyszukiwarki. — Tekst rozpoznany maszynowo · XII 2026
+
+37. [Naprzód nr 107, maj 1919](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS014415_1919_107) · PL  
+   Warunki pokojowe: „Polsce przypada: Niesewanz, Jenznick i Steinborn”. — Tekst rozpoznany maszynowo · XII 2026
+
+38. [Heimatkreis Schlochau, opis gmin](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) · DE  
+   Granica od 1920 r., strata 8,24 ha; targ w Chojnicach „nur 4 km entfernt”; przysiółki; 1939: 475 mieszkańców, 115 gospodarstw domowych. — Opracowanie wtórne · odczyt XII 2026
+
+39. [Mapa 1:25 000, arkusz 882 Kl. Konitz, z odręcznie naniesioną granicą](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2271_Niesewanz_882_Sect_Kl._Konitz_APP_Sygn._M.top.25-770.jpg) · MAPA  
+   Północna część wsi, Hoffnungskrug, Poggenkrug i cegielnie; zielona kredka wzdłuż granicy po 1920 r. — Odczyt ze skanu · XII 2026
+
+40. [Mapa 1:25 000, arkusz 882 „Niesewanz”, zdjęcie 1921, wydanie 1922](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2271_(882)_Niesewanz_1922_BWNG_UL.jpg) · MAPA  
+   Arkusz prawie pusty: rysunek kończy się na słupach granicznych D 97–D 109. — Odczyt ze skanu · XII 2026
+
+41. [Mapa 1:25 000, arkusz 2271 „Niesewanz”, 1933](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2271_Niesewanz_1933.jpg) · MAPA  
+   Północno-wschodnia część gminy przy granicy; za linią biała karta z napisem „Polen” na szkicu. — Odczyt ze skanu · XII 2026
+
+42. [Mapa 1:25 000, arkusz 2371 Konitz, 1940](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2371_Konitz_1940_uniberk_C056992632.jpg) · MAPA  
+   Szosa nr 1, „Zollamt” przed granicą i drugi za nią, Neuwelt, Vw. Stendershof, Chojnice. — Odczyt ze skanu · XII 2026
+
+43. [Mapa 1:25 000, arkusz 2370/2371 Schlochau, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) · MAPA  
+   Południowa część gminy: szosa nr 1, Zollamt przy słupach D 110–D 115, Pfahl-Bruch, Neuwelt, stacja Deutsch-Briesen. — Odczyt ze skanu · XII 2026
+
+44. [Mapa 1:25 000, arkusz 2270 Pollnitz, 1940](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) · MAPA  
+   Zachodnia część wsi przy narożniku arkusza, 168 m n.p.m. — Odczyt ze skanu · XII 2026
+
+45. [Kreiskalender Schlochau 1928](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/161/) · DE  
+   Obraz 161: „Landzollamt Niesewanz”; obraz 166, nr 39: 513 mieszkańców, Thiel; obraz 181: dwa posterunki żandarmerii osiągalne telefonem urzędu celnego. — Odczyt ze skanu · XII 2026
+
+46. [Szkoły publiczne w Prusach, stan z 1 V 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up) · DE  
+   S. 75, nr 286: szkoła wspólna dla obu wyznań, 2 klasy, 81 dzieci, nauczyciel ewangelik i nauczyciel katolik. — Odczyt ze skanu · XII 2026
+
+47. [Dziennik Urzędowy Ministerstwa Skarbu nr 11, 1931](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS003791_1931_011) · PL  
+   Polski urząd celny Władysławek 200 m od granicy, naprzeciw Niesewanz. — Tekst rozpoznany maszynowo · XII 2026
+
+48. [B. Giersche, Uraltes, germanisches Volksgut in der Grenzmark, „Ostland-Kultur”, dodatek do „Ostland” nr 4, 23 I 1931](https://archive.org/details/dlibra.bibliotekaelblaska.pl.04.6654376/page/n12/mode/1up) · DE  
+   „Weise Frau” Johanna Bünger z Niesewanz: zaklęcia zapisane w kalendarzu. — Odczyt ze skanu · XII 2026
+
+49. [Ostland nr 8, 23 II 1934, o powiedzonkach](https://archive.org/details/dlibra.bibliotekaelblaska.pl.08.5021895) · DE  
+   „War er Soldat? — Ja, in der Festung Niesewanz bei der Pumpe!”. — Tekst rozpoznany maszynowo · XII 2026
+
+50. [Pielgrzym nr 58, 14 V 1932](https://polona.pl/preview/f50f82d7-cc72-4202-ae8f-ce532e5d371e) · PL  
+   Skan 5: piorun w stodołę gospodarza Borkenhagena; gasi także straż z Chojnic. — Odczyt ze skanu · XII 2026
+
+51. [Orędownik Powiatowy Powiatu Chojnickiego nr 14, 8 IV 1933](https://polona.pl/preview/1d1b0c9f-9e25-40f2-83c1-2818cd8b9b30) · PL  
+   S. 58, poz. 40: przejście Władysławek–Niesewantz za paszportem codziennie od 7 do 24. — Tekst rozpoznany maszynowo · XII 2026
+
+52. [Pielgrzym nr 28, 5 III 1936, scena na granicy](https://polona.pl/preview/111b28fe-7a30-4540-b292-7f99e3a6874e) · PL  
+   Skan 2: spłoszony koń na odprawie celnej w Niesewanz. — Odczyt ze skanu · XII 2026
+
+53. [Pielgrzym nr 119, 3 X 1936](https://polona.pl/preview/3aa8460c-9383-4125-b866-b6d4f2bf2990) · PL  
+   Skan 6: pożar u dzierżawcy we Władysławku; gaszą straże z Człuchowa, Niesewantz, Deutsch Briesen i Chojnic, straż z Chojniczek błądzi po niemieckiej stronie. — Odczyt ze skanu · XII 2026
+
+54. [Pielgrzym nr 66, 3 VI 1937](https://polona.pl/preview/a50d7163-2f1c-4423-b70f-13059daee9bd) · PL  
+   Skan 3: pożar u rolnika Brüggmanna, wieś przeważnie kryta słomą, 300 m węży. — Odczyt ze skanu · XII 2026
+
+55. [Kurier Poznański nr 252, 8 VI 1937, „Polska straż ogniowa w Niemczech”](https://polona.pl/preview/0834d7dc-541b-45f1-bef6-3c625357f946) · PL  
+   Skan 4: niemiecka straż graniczna przepuszcza strażaków; podziękowanie władz. — Odczyt ze skanu · XII 2026
+
+56. [Bundesarchiv, Bild 196-02271: fotoplan 1:25 000, arkusz 2271 „Niesewanz”, październik 1940](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_196-02271,_Niesewanz.jpg) · DE  
+   Zdjęcie lotnicze całego arkusza; wieś w lewym dolnym rogu. Autor nieznany, CC BY-SA 3.0 de. — Odczyt ze skanu · XII 2026
+
+57. [Wikipedia niemiecka, hasło o wsi](https://de.wikipedia.org/wiki/Nieżywięć_(Człuchów)) · DE  
+   Ludność 1925 (513, w tym 407 katolików i 106 ewangelików), 1933 (505), 1939 (476), 2011 (426). — Opracowanie wtórne · odczyt XII 2026
+
+58. [R. Drozd, Słupskie Studia Historyczne nr 5, 1997, tabela rodzin, stan z 14 IX 1947](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+   Skan 241: Nieżywięć, 47 rodzin polskich i 7 ukraińskich. — Opracowanie wtórne · odczyt XII 2026
+
+59. [Dziennik Bałtycki, dodatek człuchowski, październik 2002, wspomnienie drużynowego](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) · PL  
+   Rajd harcerzy z Rzeczenicy latem 1947: pod Nieżywięciem obrzuceni kamieniami. Tekst rozpoznany maszynowo, kopia lokalna. — Tekst rozpoznany maszynowo · XII 2026
+
+60. [Głos Koszaliński / Głos Słupski nr 274, 16 XI 1965](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66033) · PL  
+   Współzawodnictwo żniwne: kombajnerzy PGR Nieżywięć trzeci w województwie. Tekst rozpoznany maszynowo, kopia lokalna. — Tekst rozpoznany maszynowo · XII 2026
+
+61. [Głos Słupski nr 218, 5 VIII 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71957) · PL  
+   Próbny start ośmiu kombajnów, 1200 ha; pękają paski klinowe. Tekst rozpoznany maszynowo, kopia lokalna. — Tekst rozpoznany maszynowo · XII 2026
+
+62. [Głos Słupski, wrzesień 1973, zapowiedź](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72770) · PL  
+   XIII Wojewódzki Konkurs Orki w Nieżywięciu w niedzielę 23 IX, traktor-cross, zespoły regionalne. Tekst rozpoznany maszynowo, kopia lokalna. — Tekst rozpoznany maszynowo · XII 2026
+
+63. [Głos Słupski nr 268, 25 IX 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72774) · PL  
+   Konkurs orki rozstrzygnięty: 20 zawodników, mistrz Jan Kowalski z Węgorzewa, traktor-cross. Tekst rozpoznany maszynowo, kopia lokalna. — Tekst rozpoznany maszynowo · XII 2026
+
+64. [Głos Pomorza, grudzień 1985, przetarg](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3567) · PL  
+   Zakłady zbożowe PZZ szukają wykonawcy wyburzeń w oborach w Nieżywięciu: demontaż kojców, skucie koryt i posadzek. Tekst rozpoznany maszynowo, kopia lokalna. — Tekst rozpoznany maszynowo · XII 2026
+
+65. [Dziennik Bałtycki, dodatek człuchowski, 18 VI 2004](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78236) · PL  
+   Pocisk artyleryjski 150 mm w polu ziemniaków, saperzy z Tczewa. Tekst rozpoznany maszynowo, kopia lokalna. — Tekst rozpoznany maszynowo · XII 2026
+
+66. [Dziennik Bałtycki, 25 V 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82054) · PL  
+   Film znaleziony na strychu: powitanie ministra Fricka na przejściu granicznym Nieżywięć–Topole. Tekst rozpoznany maszynowo, kopia lokalna. — Tekst rozpoznany maszynowo · XII 2026
+
+67. [Dziennik Bałtycki, dodatek człuchowski, 15 I 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603) · PL  
+   Po otwarciu obwodnicy Chojnic stara szosa stała się drogą gminną; śnieg zalega dłużej. Tekst rozpoznany maszynowo, kopia lokalna. — Tekst rozpoznany maszynowo · XII 2026
+
+68. [Dziennik Bałtycki, dodatek człuchowski, 2 X 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82458) · PL  
+   Święto Pieczonego Ziemniaka, 4 X 2009. Tekst rozpoznany maszynowo, kopia lokalna. — Tekst rozpoznany maszynowo · XII 2026
+
+69. [Bitwa pod Chojnicami, Wikipedia](https://pl.wikipedia.org/wiki/Bitwa_pod_Chojnicami) · PL  
+   18 września 1454 roku, klęska wojsk Kazimierza Jagiellończyka. — Opracowanie wtórne · odczyt XII 2026
+
+70. [Altpreussische Zeitung nr 217, 16 IX 1897, dodatek, „Die Ermordung eines Postillons”](https://archive.org/details/dlibra.bibliotekaelblaska.pl.217.12923219) · DE  
+   Szczegóły z poczty i policji: wóz przejechał przez Babylon bez postoju, obok pocztyliona siedział mężczyzna; nagroda 500 marek; nic nie zrabowano. — Tekst rozpoznany maszynowo · XII 2026
+
+71. [Thorner Zeitung nr 260, 6 XI 1897](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77446401) · DE  
+   Próba z końmi pocztowymi: prokuratorzy jadą tą samą trasą i puszczają lejce przed karczmą Babylon. — Tekst rozpoznany maszynowo · XII 2026
+
+72. [Szynych, Wikipedia](https://pl.wikipedia.org/wiki/Szynych) · PL  
+   Wieś koło Grudziądza, po niemiecku Schöneich. — Opracowanie wtórne · odczyt XII 2026
+
+73. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Mieszkańcy gminy Niesewanz: 1925: 513, 1933: 505, 1939: 476. — Sprawdzono ze źródłem · XII 2026
+
+74. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Niezywiec_pomorskie) · PL  
+   Mieszkańcy w spisach powszechnych: 378 w 2002 roku i 580 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
+
+75. [Ziemia Czarne: Ilu nas było](https://adamzorib.github.io/czarne/mieszkancy.html) · PL  
+   Porównanie liczby mieszkańców wsi z portalu w latach 1871, 1939 i 2021. — Sprawdzono ze źródłem · XII 2026
+
+76. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+   Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+## O opracowaniu
+
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z 1373 roku znamy z wydania drukowanego, nie z oryginałów. Opowieść o kmieciach w chojnickiej farze to tradycja, którą zapisał ksiądz Paweł Panske. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
