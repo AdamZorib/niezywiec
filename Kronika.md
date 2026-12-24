@@ -54,7 +54,7 @@ Według tradycji Doręgowski co niedzielę i święto przychodził ze wszystkim
 
 ### Dwadzieścia siedem włók
 
-Jego syn, ksiądz Jan Doręgowski, sprowadził do Chojnic jezuitów. W 1620 roku przyjechali dwaj pierwsi, Simon Schröter i Christoph Crusius. Na utrzymanie dostali dwa domki, ogród i 27 [włók](https://adamzorib.github.io/czarne/slownik.html#wloka) w Nieżywięciu z budynkami i ludźmi. [6](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n8/mode/1up) [7](https://polona.pl/preview/52aaa9f1-5ca3-4b7a-895e-b950f39bdf6d)
+Syn Hansa von Gleissena, ksiądz Jan Doręgowski, sprowadził do Chojnic jezuitów. W 1620 roku przyjechali dwaj pierwsi, Simon Schröter i Christoph Crusius. Na utrzymanie dostali dwa domki, ogród i 27 [włók](https://adamzorib.github.io/czarne/slownik.html#wloka) w Nieżywięciu z budynkami i ludźmi. [6](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n8/mode/1up) [7](https://polona.pl/preview/52aaa9f1-5ca3-4b7a-895e-b950f39bdf6d)
 
 W 1648 roku prawie całą ziemię jezuitów we wsi zajmował [folwark](https://adamzorib.github.io/czarne/slownik.html#folwark). Chłopi mieli tylko dwie włóki. [8](https://www.digitale-sammlungen.de/de/view/bsb11523037?page=150) Z czasem zakon dokupił resztę wsi. Z jego majątku i murów powstało później chojnickie gimnazjum. [6](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n8/mode/1up) Jego uczniowie wrócą w tej kronice z pochodniami.
 
@@ -126,7 +126,7 @@ Prokuratorzy zrobili więc próbę. Pod koniec października pojechali wieczorem
 
 ### Rower nauczyciela
 
-Jesienią tego samego roku ktoś w biały dzień ukradł ze szkolnej sieni rower. W karczmie Babylon złodziej chciał go sprzedać za czterdzieści marek. Tłumaczył, że był chory i lekarz zabronił mu jeździć. Nauczyciel M. pojechał za nim furmanką, dogonił go koło Zechlau i odebrał rower. Złodzieja aresztowano. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.262.16494745/page/n4/mode/1up)
+Jesienią 1897 roku ktoś w biały dzień ukradł ze szkolnej sieni rower. W karczmie Babylon złodziej chciał go sprzedać za czterdzieści marek. Tłumaczył, że był chory i lekarz zabronił mu jeździć. Nauczyciel M. pojechał za nim furmanką, dogonił go koło Zechlau, dziś Ciecholewy, i odebrał rower. Złodzieja aresztowano. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.262.16494745/page/n4/mode/1up)
 
 ### Wojna na niby
 
@@ -138,7 +138,7 @@ W 1934 roku zapisano żart o kimś, kto nigdy nie był w wojsku: „Był żo
 
 Prawdziwa wojna przyniosła listy strat. Jest na nich 76 ludzi stąd, 22 oznaczono jako zabitych. [35](https://doi.org/10.5281/zenodo.18330751)
 
-W nocy na 7 kwietnia 1916 roku z majątku Warnkego zniknęły dwa czarne konie, klacz i trzyletni źrebak, żółta bryczka i dwie nowe uprzęże okute srebrem. Ponad pięć tygodni później jednego z koni znaleziono daleko stąd, na kępie pod Schöneich, dziś Szynych koło Grudziądza. [72](https://pl.wikipedia.org/wiki/Szynych) Rozpoznano go dzięki ogłoszeniu w gazecie. Gospodarz z Pniewitten zauważył podobnego konia u karczmarza Bluma. Blum tłumaczył, że kupił go na targu. Warnke poznał konia po bliźnie na piersi. [34](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_183_170488/page/n4/mode/1up)
+W nocy na 7 kwietnia 1916 roku z majątku Warnkego zniknęły dwa czarne konie, klacz i trzyletni źrebak, żółta bryczka i dwie nowe uprzęże okute srebrem. Ponad pięć tygodni później jednego z koni znaleziono daleko stąd, na kępie pod Schöneich, dziś Szynych koło Grudziądza. [72](https://pl.wikipedia.org/wiki/Szynych) Rozpoznano go dzięki ogłoszeniu w gazecie. Gospodarz z Pniewitten, dziś Pniewite, zauważył podobnego konia u karczmarza Bluma. Blum tłumaczył, że kupił go na targu. Gdy żandarm przyszedł po konia, już go tam nie było. Warnke poznał konia po bliźnie na piersi. [34](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_183_170488/page/n4/mode/1up)
 
 Kiedy koń wrócił, nikt go nie prowadził. Sam poszedł do stajni i stanął na swoim dawnym miejscu. [34](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_183_170488/page/n4/mode/1up)
 
@@ -222,7 +222,7 @@ We wrześniu 1947 roku mieszkało w Nieżywięciu 47 rodzin polskich i siedem
 
 ### Kamienie
 
-Latem tego roku przez okolicę wędrowali harcerze z [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). Szli dwa tygodnie, bez namiotów i pieniędzy, z jednym dużym garnkiem. Na jedzenie zarabiali pracą i śpiewem po podwórzach. 27 sierpnia zrobili sobie zdjęcie pod czołgiem na rynku w Chojnicach. Potem ruszyli w stronę Człuchowa. „W okolicach Nieżywięcia zostaliśmy zaatakowani przez młodzież”, wspominał drużynowy. Szedł ostatni, żeby osłaniać chłopców, i dostał kamieniem. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
+Latem 1947 roku przez okolicę wędrowali harcerze z [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). Szli dwa tygodnie, bez namiotów i pieniędzy, z jednym dużym garnkiem. Na jedzenie zarabiali pracą i śpiewem po podwórzach. 27 sierpnia zrobili sobie zdjęcie pod czołgiem na rynku w Chojnicach. Potem ruszyli w stronę Człuchowa. „W okolicach Nieżywięcia zostaliśmy zaatakowani przez młodzież”, wspominał drużynowy. Szedł ostatni, żeby osłaniać chłopców, i dostał kamieniem. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
 
 ### Paski klinowe
 
@@ -288,7 +288,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 X 1895** — Otwarcie przystanku „Niesewanz”. [26](https://www.digitale-sammlungen.de/de/view/bsb11575921?page=649)
 
-**3 III 1896** — Will dostaje dziewięć miesięcy za przysięgę. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_055_257546/page/n4/mode/1up)
+**3 III 1896** — Will dostaje dziewięć miesięcy za fałszywą przysięgę. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_055_257546/page/n4/mode/1up)
 
 **1 V 1896** — Przystanek zmienia nazwę na „Dt. Briesen”. [27](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=162)
 
