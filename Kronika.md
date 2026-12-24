@@ -48,7 +48,7 @@ W 1570 roku, prawie dwieście lat po Clawsie, wieś nadal była podzielona na 
 
 ### Ciężkie pięści
 
-Potem jednym z panów wsi był Hans von Gleissen, zwany Doręgowskim, z Jarcewa. Był katolikiem. W Chojnicach trwał wtedy spór o farę. Luteranie musieli ją oddać, ale przychodzili przeszkadzać w nabożeństwach. [5](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3)
+Na początku siedemnastego wieku jednym z panów wsi był Hans von Gleissen, zwany Doręgowskim, z Jarcewa. Był katolikiem. W Chojnicach trwał wtedy spór o farę. Luteranie musieli ją oddać, ale przychodzili przeszkadzać w nabożeństwach. [5](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3)
 
 Według tradycji Doręgowski co niedzielę i święto przychodził ze wszystkimi swoimi kmieciami. Ci „swojemi ciężkiemi pięściami” wyrzucali mieszczan z kościoła, zanim zaczęło się nabożeństwo. [5](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) Czy byli wśród nich ludzie stąd, nie wiadomo. Doręgowski miał kilka wsi. Zmarł 14 czerwca 1627 roku. Jego płyta nagrobna jest w południowej ścianie chojnickiej fary. [5](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3)
 
