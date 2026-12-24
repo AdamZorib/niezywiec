@@ -14,7 +14,7 @@ Nieżywięć leży przy dawnej szosie z Berlina do Królewca, między Człuchow
 
 Początek dokumentu dla wsi. Druk z 1921 roku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Tego samego dnia Claws dostał drugi dokument, na 27 łanów w Bergelau, dziś Czarnoszyce. Tym razem zapisano go razem z rodzeństwem. Wydawca dokumentów domyślał się, co zaszło: Claws oddał Zakonowi połowę rodzinnej wsi i dostał za nią ziemię gdzie indziej. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Tego samego dnia Claws dostał drugi dokument, na 27 łanów w Bergelau, dziś [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/). Tym razem zapisano go razem z rodzeństwem. Wydawca dokumentów domyślał się, co zaszło: Claws oddał Zakonowi połowę rodzinnej wsi i dostał za nią ziemię gdzie indziej. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Korzec owsa
 
@@ -98,11 +98,11 @@ W 1871 roku wieś miała 74 domy i 546 mieszkańców. [19](https://www.digita
 
 Niesewanz w spisie z 1 grudnia 1871 roku, numer 63. [19](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
-W 1887 roku do szkoły chodziło 136 dzieci. [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) Trzy lata później zbudowano nową, na 150 miejsc. Kosztowała 13 304 marki, o ponad pięć tysięcy mniej, niż zaplanowano. [25](https://www.digitale-sammlungen.de/de/view/bsb11452633?page=384)
+W 1887 roku do szkoły chodziło 136 dzieci. Uczyli je Johann Karau i Benno Bartsch. [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) Trzy lata później zbudowano nową, na 150 miejsc. Kosztowała 13 304 marki, o ponad pięć tysięcy mniej, niż zaplanowano. [25](https://www.digitale-sammlungen.de/de/view/bsb11452633?page=384)
 
 ### Stacja na siedem miesięcy
 
-1 października 1895 roku na linii z Chojnic do Człuchowa otwarto przystanek „Niesewanz”. [26](https://www.digitale-sammlungen.de/de/view/bsb11575921?page=649) 1 maja następnego roku zmienił nazwę na „Dt. Briesen”, dziś Brzeźno. [27](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=162) Najpewniej słusznie. Stacja z mapy stoi pod Brzeźnem, trzy kilometry od Nieżywięcia. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+1 października 1895 roku na linii z Chojnic do Człuchowa otwarto przystanek „Niesewanz”. [26](https://www.digitale-sammlungen.de/de/view/bsb11575921?page=649) 1 maja następnego roku zmienił nazwę na „Dt. Briesen”, dziś [Brzeźno](https://adamzorib.github.io/brzezno/). [27](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=162) Najpewniej słusznie. Stacja z mapy stoi pod Brzeźnem, trzy kilometry od Nieżywięcia. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 ### Albert Will i puste butelki
 
@@ -447,7 +447,7 @@ Przez siedem miesięcy nazywała się najpewniej Niesewanz. [26](https://www.dig
 
 Sąsiednia wieś przy tej samej szosie. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
-**Kroniki okolicy** [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Polnica](https://adamzorib.github.io/polnica/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Brzeźno](https://adamzorib.github.io/brzezno/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Polnica](https://adamzorib.github.io/polnica/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer do granicy
 
