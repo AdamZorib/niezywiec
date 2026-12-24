@@ -423,10 +423,6 @@ Dotknij punktu na mapie, aby poznać jego związek z Nieżywięciem. Możesz pr
 
 Wieś leży na styku czterech arkuszy mapy. [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
-### Urząd celny (Zollamt)
-
-Niemiecki urząd przy szosie, tuż przed granicą. [42](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2371_Konitz_1940_uniberk_C056992632.jpg)
-
 ### Władysławek (Stendershof)
 
 Folwark po polskiej stronie. We wrześniu 1936 roku pożar gasili tu niemieccy strażacy. [42](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2371_Konitz_1940_uniberk_C056992632.jpg) [53](https://polona.pl/preview/3aa8460c-9383-4125-b866-b6d4f2bf2990)
