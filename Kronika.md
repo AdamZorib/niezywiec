@@ -114,6 +114,10 @@ W 1887 roku do szkoły chodziło 136 dzieci. Uczyli je Johann Karau i Benno B
 
 We wrześniu 1887 roku mieszkaniec wybudowań Rychnów odwoził brata do Nieżywięcia. W tutejszej karczmie ktoś odgryzł mu nos, pewnie w bójce. W Chojnicach doktor Strowitzki przyszył go z powrotem. [25](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_217_153197)
 
+### Pięćset marek za wzorowe gospodarstwo
+
+Latem 1894 roku przełożonym gminy był Johann Landmesser. Miał wzorowe gospodarstwo. Wędrowny instruktor związku rolników z Prus Zachodnich obiecał mu za nie pięćset marek nagrody. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_177_247429/page/n1) Tak samo nazywał się gospodarz, który po wypadku z 1863 roku nie wpuścił do domu Caroline Weylandt. [16](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612790/page/n2/mode/1up) Czy to ten sam człowiek, nie wiemy.
+
 ### Stacja na siedem miesięcy
 
 1 października 1895 roku na linii z Chojnic do Człuchowa otwarto przystanek „Niesewanz”. [27](https://www.digitale-sammlungen.de/de/view/bsb11575921?page=649) 1 maja następnego roku zmienił nazwę na „Dt. Briesen”, dziś Brzeźno. [28](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=162) Najpewniej słusznie. Stacja z mapy stoi pod Brzeźnem, trzy kilometry od Nieżywięcia. [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
@@ -787,6 +791,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 86. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) · DE  
    S. XXX: „Die Dorfschule zu Niesewanz”. — Odczyt ze skanu · XII 2026
+
+87. [„Der Gesellige”, Grudziądz, nr 177, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_177_247429/page/n1) · DE  
+   Wiadomość z powiatu człuchowskiego z 29 lipca: nagroda dla przełożonego Landmessera — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
