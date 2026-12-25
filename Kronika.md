@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Pięćdziesiąt łanów na dwoje
 
-Nieżywięć leży przy dawnej szosie z Berlina do Królewca, między Człuchowem a Chojnicami. Do Chojnic są cztery kilometry. Po niemiecku wieś nazywała się Niesewanz. [38](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) [42](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2371_Konitz_1940_uniberk_C056992632.jpg)
+Nieżywięć leży przy dawnej szosie z Berlina do Królewca, między [Człuchowem](https://adamzorib.github.io/czluchow/) a Chojnicami. Do Chojnic są cztery kilometry. Po niemiecku wieś nazywała się Niesewanz. [38](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) [42](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2371_Konitz_1940_uniberk_C056992632.jpg)
 
 ### Dwa dokumenty jednego dnia
 
@@ -447,7 +447,7 @@ Przez siedem miesięcy nazywała się najpewniej Niesewanz. [26](https://www.dig
 
 Sąsiednia wieś przy tej samej szosie. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
-**Kroniki okolicy** [Brzeźno](https://adamzorib.github.io/brzezno/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Polnica](https://adamzorib.github.io/polnica/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Brzeźno](https://adamzorib.github.io/brzezno/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Polnica](https://adamzorib.github.io/polnica/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Człuchów](https://adamzorib.github.io/czluchow/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer do granicy
 
