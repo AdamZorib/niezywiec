@@ -70,7 +70,11 @@ Wieś nie miała dobrych łąk. Po siano jeździło się przez cudze pola aż po
 
 Po rozbiorze i likwidacji zakonu wieś przejął król Prus. W 1789 roku było tu szesnaście domów i folwark w wieczystej dzierżawie. [10](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=298) W 1829 roku wydzierżawiano prawo do polowania na tutejszych polach. Licytacja odbywała się w Człuchowie, w gospodzie „Pod Komturem”, o czwartej po południu. [11](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=537)
 
-Uczyli tu Joseph Esch, zatwierdzony na stałe w 1834 roku, i Johann Schulz, przyjęty dwa lata później na trzyletnią próbę. [13](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=264) [12](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=413) W 1865 roku maturę w Chojnicach zdał Eduard Schulz z Nieżywięcia. Szedł do seminarium w Pelplinie. [15](https://archive.org/details/kpbc.umk.pl.559_konitz_jahresberichtuber_1865_001_213440) Czy był synem nauczyciela, źródło nie mówi.
+Uczyli tu Joseph Esch, zatwierdzony na stałe w 1834 roku, i Johann Schulz, przyjęty dwa lata później na trzyletnią próbę. [13](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=264) [12](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=413) W 1848 roku maturę w Chojnicach zdał Johann Esch, urodzony w Nieżywięciu. Osiemnaście lat później był sędzią powiatowym. [82](https://archive.org/details/kpbc.umk.pl.544_konitz_jahresberichtuber_1848_001_212473/page/n41) [83](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n32) W 1865 roku zdał ją Eduard Schulz z Nieżywięcia. Szedł do seminarium w Pelplinie. [15](https://archive.org/details/kpbc.umk.pl.559_konitz_jahresberichtuber_1865_001_213440) Czy byli synami tych nauczycieli, źródła nie mówią.
+
+### Goździki na pagórkach
+
+W 1847 roku nauczyciel Haub z Chojnic wydał po łacinie spis dzikich roślin. Pod Nieżywięciem zapisał drobny różowy goździk, który latem kwitł na pagórkach. Na piaszczystych polach w maju były niezapominajki. [85](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n52)
 
 ### Caroline Weylandt
 
@@ -126,7 +130,13 @@ Dwa kilometry dalej znaleziono ciało Franza Fritza. Na szyi miał ślady duszen
 
 Wieczorem wóz minął karczmę Babylon bez postoju, choć powinien się tam zatrzymać. Według policji obok Fritza siedział jakiś mężczyzna i szybko prowadził wóz. Fritz siedział bezwładnie, z głową zwisającą w lewo. [72](https://archive.org/details/dlibra.bibliotekaelblaska.pl.217.12923219) Ktoś jednak twierdził, że woźnica był pijany, puścił lejce i konie pojechały same. [73](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77446401)
 
-Prokuratorzy zrobili więc próbę. Pod koniec października pojechali wieczorem tą samą drogą, z tymi samymi końmi. Przed Babylonem puścili lejce. Konie po ciemku same skręciły i stanęły przed karczmą. Żeby ją minęły, trzeba było użyć siły. [73](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77446401) Wyroku nie znaleźliśmy.
+Prokuratorzy zrobili więc próbę. Pod koniec października pojechali wieczorem tą samą drogą, z tymi samymi końmi. Przed Babylonem puścili lejce. Konie po ciemku same skręciły i stanęły przed karczmą. Żeby ją minęły, trzeba było użyć siły. [73](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77446401)
+
+Na tym śledztwo utknęło. Aresztowanych murarzy trzeba było zwolnić, bo zabrakło dowodów. Jeden siedział ponad pół roku. W maju 1900 roku gazeta z Grudziądza podała zakończenie. Jeden z murarzy przyznał się na łożu śmierci. Schował się za drzewem przy szosie i czekał na pocztę. Potem wskoczył na kozioł i uderzył drzemiącego Fritza kawałkiem żelaza. Mówił, że nie chciał go zabić. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_105_260202/page/n2/mode/1up) Nazwiska gazeta nie podała. Napisała za to, że murarze byli z Ciecholew, a nie z Człuchowa. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_105_260202/page/n2/mode/1up)
+
+![Wyznanie na łożu śmierci](assets/fritz1900.webp)
+
+Zakończenie sprawy pocztyliona Fritza w gazecie z Grudziądza, 6 maja 1900 roku. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_105_260202/page/n2/mode/1up)
 
 ### Rower nauczyciela
 
@@ -305,6 +315,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **13 IX 1897** — Dwaj gospodarze znajdują pusty wóz pocztowy. [30](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72238059/page/n1/mode/1up)
 
 **X 1897** — Próba z końmi pocztowymi przed karczmą Babylon. [73](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77446401)
+
+**V 1900** — Gazeta podaje, że zabójca przyznał się na łożu śmierci. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_105_260202/page/n2/mode/1up)
 
 **jesień 1897** — Nauczyciel odzyskuje skradziony rower. [31](https://archive.org/details/dlibra.bibliotekaelblaska.pl.262.16494745/page/n4/mode/1up)
 
@@ -752,6 +764,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 81. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n4) · DE  
    Volkssturm powiatu Schlochau: Felix Otto, ur. 23 IX 1896, „Nissewanz”; Neustettin, II 1945. — Odczyt ze skanu · XII 2026
+
+82. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1848](https://archive.org/details/kpbc.umk.pl.544_konitz_jahresberichtuber_1848_001_212473/page/n41) · DE  
+   S. 18: tabela maturzystów z sierpnia 1848. — Odczyt ze skanu · XII 2026
+
+83. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1866](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n32) · DE  
+   S. 33: spis dawnych maturzystów z zawodami. — Odczyt ze skanu · XII 2026
+
+84. [Der Gesellige (Grudziądz), nr 105, 6 V 1900, „Aus dem Kreise Schlochau, 4. Mai”](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_105_260202/page/n2/mode/1up) · DE  
+   Zabójca pocztyliona Fritza przyznał się na łożu śmierci. Gazeta myli rok: pisze o lecie 1896 roku. — Odczyt ze skanu · XII 2026
+
+85. [P. F. Haub, Plantarum, quae circa Conicium sponte crescunt (dzikie rośliny okolic Chojnic), 1847](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n52) · DE  
+   Nr 354: Dianthus prolifer, „in collibus prope Niesewanz”. Nr 228 (obraz n40): połonicznik kosmaty na piaszczystych wzgórzach pod wsią. Nr 167 (obraz n34): niezapominajka piaskowa na piaszczystych polach. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
