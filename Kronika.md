@@ -72,6 +72,12 @@ Po rozbiorze i likwidacji zakonu wieś przejął król Prus. W 1789 roku był
 
 Uczyli tu Joseph Esch, zatwierdzony na stałe w 1834 roku, i Johann Schulz, przyjęty dwa lata później na trzyletnią próbę. [13](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=264) [12](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=413) W 1848 roku maturę w Chojnicach zdał Johann Esch, urodzony w Nieżywięciu. Osiemnaście lat później był sędzią powiatowym. [82](https://archive.org/details/kpbc.umk.pl.544_konitz_jahresberichtuber_1848_001_212473/page/n41) [83](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n32) W 1865 roku zdał ją Eduard Schulz z Nieżywięcia. Szedł do seminarium w Pelplinie. [15](https://archive.org/details/kpbc.umk.pl.559_konitz_jahresberichtuber_1865_001_213440) Czy byli synami tych nauczycieli, źródła nie mówią.
 
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Niesewanz”, czyli szkoła wiejska w Nieżywięciu. [86](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) Czego uczyło się z niej dziecko, które dopiero składało litery, nie wiemy.
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [86](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
 ### Goździki na pagórkach
 
 W 1847 roku nauczyciel Haub z Chojnic wydał po łacinie spis dzikich roślin. Pod Nieżywięciem zapisał drobny różowy goździk, który latem kwitł na pagórkach. Na piaszczystych polach w maju były niezapominajki. [85](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n52)
@@ -289,6 +295,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1648** — Prawie cała ziemia jezuitów to folwark. [8](https://www.digitale-sammlungen.de/de/view/bsb11523037?page=150)
 
 **1789** — Szesnaście domów i folwark, własność króla. [10](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=298)
+
+**1823** — Szkoła w Nieżywięciu zamawia kronikę wydaną w Królewcu. [86](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36)
 
 **5 VIII 1829** — Licytacja prawa do polowania w gospodzie „Pod Komturem”. [11](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=537)
 
@@ -776,6 +784,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 85. [P. F. Haub, Plantarum, quae circa Conicium sponte crescunt (dzikie rośliny okolic Chojnic), 1847](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n52) · DE  
    Nr 354: Dianthus prolifer, „in collibus prope Niesewanz”. Nr 228 (obraz n40): połonicznik kosmaty na piaszczystych wzgórzach pod wsią. Nr 167 (obraz n34): niezapominajka piaskowa na piaszczystych polach. — Odczyt ze skanu · XII 2026
+
+86. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) · DE  
+   S. XXX: „Die Dorfschule zu Niesewanz”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
