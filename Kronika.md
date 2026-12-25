@@ -324,9 +324,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1897** — Próba z końmi pocztowymi przed karczmą Babylon. [73](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77446401)
 
-**V 1900** — Gazeta podaje, że zabójca przyznał się na łożu śmierci. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_105_260202/page/n2/mode/1up)
-
 **jesień 1897** — Nauczyciel odzyskuje skradziony rower. [31](https://archive.org/details/dlibra.bibliotekaelblaska.pl.262.16494745/page/n4/mode/1up)
+
+**V 1900** — Gazeta podaje, że zabójca przyznał się na łożu śmierci. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_105_260202/page/n2/mode/1up)
 
 **2 IX 1908** — Trzystu uczniów bawi się na polach w wojnę. [33](https://archive.org/details/kpbc.umk.pl.595_konitz_konigliches_1909_001_213333)
 
