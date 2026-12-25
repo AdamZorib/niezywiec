@@ -136,7 +136,7 @@ Notatka z 3 marca 1896 roku o Albercie Willu i butelkach. [29](https://archi
 
 W nocy z 12 na 13 września 1897 roku, o pierwszej, dwaj gospodarze z Nieżywięcia zgłosili się na pocztę w Chojnicach. Na szosie za Buschmühl stał zaprzężony wóz pocztowy. Tył miał w rowie, drzwi otwarte. Na koźle leżał płaszcz. Woźnicy nie było. [30](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72238059/page/n1/mode/1up)
 
-Dwa kilometry dalej znaleziono ciało Franza Fritza. Na szyi miał ślady duszenia, a na głowie dwie rany kłute. Jego zegarek stanął za kwadrans dziesiąta. Z poczty nic nie zginęło. [72](https://archive.org/details/dlibra.bibliotekaelblaska.pl.217.12923219) Zostawił żonę i dwoje małych dzieci. Aresztowano dwóch murarzy z Człuchowa, z którymi pokłócił się po południu. [30](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72238059/page/n1/mode/1up)
+Dwa kilometry dalej znaleziono ciało Franza Fritza. Na szyi miał ślady duszenia, a na głowie rany. Jego zegarek stanął za kwadrans dziesiąta. Z poczty nic nie zginęło. [72](https://archive.org/details/dlibra.bibliotekaelblaska.pl.217.12923219) Sekcja wykazała jedną głęboką ranę od ostrego narzędzia i dwie od tępego. Najpewniej był to młotek, który z jednej strony miał szpic. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_219_264738/page/n1) Fritz zostawił żonę i dwoje małych dzieci. Jego kapelusz leżał w lesie. Podniósł go nauczyciel, który wracał z zaręczyn do [Borowego Młyna](https://adamzorib.github.io/borowy-mlyn/), i zostawił na stole w karczmie Babylon. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_219_264738/page/n1) Aresztowano dwóch murarzy z Człuchowa, z którymi pokłócił się po południu. [30](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72238059/page/n1/mode/1up)
 
 Wieczorem wóz minął karczmę Babylon bez postoju, choć powinien się tam zatrzymać. Według policji obok Fritza siedział jakiś mężczyzna i szybko prowadził wóz. Fritz siedział bezwładnie, z głową zwisającą w lewo. [72](https://archive.org/details/dlibra.bibliotekaelblaska.pl.217.12923219) Ktoś jednak twierdził, że woźnica był pijany, puścił lejce i konie pojechały same. [73](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77446401)
 
@@ -794,6 +794,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 87. [„Der Gesellige”, Grudziądz, nr 177, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_177_247429/page/n1) · DE  
    Wiadomość z powiatu człuchowskiego z 29 lipca: nagroda dla przełożonego Landmessera — Odczyt ze skanu · XII 2026
+
+88. [„Der Gesellige”, Grudziądz, nr 219, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_219_264738/page/n1) · DE  
+   Wiadomość z Chojnic z 16 września: kapelusz pocztyliona i wynik sekcji — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
