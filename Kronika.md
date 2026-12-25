@@ -222,7 +222,7 @@ W 1939 roku mieszkało tu 476 osób. [75](https://www.eirenicon.com/rademache
 
 Wieś leży w lewym dolnym rogu, na dole Chojnice. Zdjęcie: autor nieznany, Bundesarchiv, Bild 196-02271, CC BY-SA 3.0 de, Wikimedia Commons. [58](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_196-02271,_Niesewanz.jpg)
 
-Co działo się we wsi, kiedy w 1945 roku przyszedł front, nie wiemy. Nie znaleźliśmy żadnej relacji.
+Co działo się we wsi, kiedy w 1945 roku przyszedł front, nie wiemy. Nie znaleźliśmy żadnej relacji. Na powojennej liście zaginionych jest rolnik Felix Otto, 48 lat. Nazwę wsi wydrukowano jako „Nissewanz”, ale to najpewniej Niesewanz, czyli Nieżywięć. Służył w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny. Ślad po nim urywa się w lutym 1945 roku w Szczecinku. [81](https://archive.org/details/vc-vermiss/page/n4)
 
 ## Od 1945 · Najlepsza orka
 
@@ -749,6 +749,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 80. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
    Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
+
+81. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n4) · DE  
+   Volkssturm powiatu Schlochau: Felix Otto, ur. 23 IX 1896, „Nissewanz”; Neustettin, II 1945. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
