@@ -114,6 +114,14 @@ W 1887 roku do szkoły chodziło 136 dzieci. Uczyli je Johann Karau i Benno B
 
 We wrześniu 1887 roku mieszkaniec wybudowań Rychnów odwoził brata do Nieżywięcia. W tutejszej karczmie ktoś odgryzł mu nos, pewnie w bójce. W Chojnicach doktor Strowitzki przyszył go z powrotem. [25](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_217_153197)
 
+### Piorun
+
+W piątek 18 lipca 1890 roku wieczorem przez Pomorze i Prusy przeszły gwałtowne burze. Najpewniej wtedy piorun uderzył w Nieżywięciu w gospodarstwo i spaliło się ono w całości. W ogniu zginęło 48 owiec i 30 gęsi. [92](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81703646/page/n1) Nazwiska gospodarza gazeta nie podała.
+
+![„48 Schafe und 30 Gänse”](assets/u_piorun1890.webp)
+
+Po polsku: 48 owiec i 30 gęsi. Niesewanz to dawna nazwa Nieżywięcia. [92](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81703646/page/n1)
+
 ### Na wybory do mniejszej wsi
 
 2 grudnia 1890 roku wybierano posła do parlamentu w Berlinie. Nieżywięć miał 580 mieszkańców, ale głosować trzeba było w Brzeźnie, które miało 302. Ksiądz Welnitz z [Przechlewa](https://adamzorib.github.io/przechlewo/) i inni poskarżyli się na to po wyborach. Ich kandydat, liberał, przegrał. Chcieli lokalu w Nieżywięciu albo osobnego okręgu dla każdej z obu wsi. [91](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=900)
@@ -157,6 +165,16 @@ Zakończenie sprawy pocztyliona Fritza w gazecie z Grudziądza, 6 maja 1900 r
 ### Rower nauczyciela
 
 Jesienią 1897 roku ktoś w biały dzień ukradł ze szkolnej sieni rower. W karczmie Babylon złodziej chciał go sprzedać za czterdzieści marek. Tłumaczył, że był chory i lekarz zabronił mu jeździć. Nauczyciel M. pojechał za nim furmanką, dogonił go koło Zechlau, dziś Ciecholewy, i odebrał rower. Złodzieja aresztowano. [31](https://archive.org/details/dlibra.bibliotekaelblaska.pl.262.16494745/page/n4/mode/1up)
+
+### Świadectwo chorej krowy
+
+Johann Ott z Nieżywięcia handlował bydłem. Na jarmarku w Chojnicach sprzedawał chorą krowę i pokazał sfałszowane świadectwo jej pochodzenia. Stary dokument dał mu Albert Roggenbuck, gospodarz z tej samej wsi. Obaj robili razem interesy. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_272_259516/page/n4)
+
+15 listopada 1899 roku stanęli przed sądem przysięgłych w Chojnicach. Ott dostał dziesięć miesięcy i tydzień więzienia za fałszerstwo i oszustwo. Roggenbucka skazano za pomoc na cztery miesiące. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_272_259516/page/n4) Kto kupił krowę, gazeta nie podała.
+
+![„Beim Verkauf einer kranken Kuh”](assets/u_krowa1899.webp)
+
+Po polsku: przy sprzedaży chorej krowy. Wiadomość z sądu w Chojnicach. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_272_259516/page/n4)
 
 ### Wojna na niby
 
@@ -252,6 +270,12 @@ Pod koniec maja 1937 roku zapaliło się u Brüggmanna, trzysta metrów od gra
 
 Wiadomość w „Kurierze Poznańskim” z 8 czerwca. [57](https://polona.pl/preview/0834d7dc-541b-45f1-bef6-3c625357f946)
 
+### Dwa rowery w ciemności
+
+Jesienią 1937 roku polscy strażnicy graniczni spotkali wieczorem dwóch rowerzystów. Jechali polną drogą z Nieżywięcia w stronę Chojnic. Na wezwanie obaj uciekli w ciemność i zostawili rowery. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74354176/page/n4)
+
+Szybko się wyjaśniło, że rowery skradziono sprzed gospody w Nieżywięciu. Należały do dwóch celników, Scheffera i Stoldy. Rowery zajęto. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74354176/page/n4) Kim byli złodzieje, nie wiemy.
+
 ### Linia, która została na mapie
 
 W 1939 roku mieszkało tu 476 osób. [75](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) We wrześniu granica zniknęła, ale na mapie z 1940 roku wydrukowano ją jeszcze raz. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2371_Konitz_1940_uniberk_C056992632.jpg) Z października 1940 roku jest zdjęcie okolicy z samolotu. [58](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_196-02271,_Niesewanz.jpg)
@@ -283,6 +307,12 @@ W niedzielę 23 września 1973 roku na polach PGR odbył się wojewódzki konk
 ### Obory na zboże
 
 W grudniu 1985 roku zakłady zbożowe szukały ludzi do przebudowy obór. Trzeba było rozebrać kojce i skuć koryta. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3567) W obory miało najpewniej wejść zboże.
+
+### „To już peryferia”
+
+W lutym 2002 roku gazeta zapytała mieszkańców Nieżywięcia, jak im się żyje. „Do wsi nie dojeżdża już żaden autobus. To już peryferia”, usłyszała. Szkołę zlikwidowano, a autobus szkolny jeździł tylko do Rychnów. Sklepikarz mówił, że ludzie biorą więcej „na zeszyt”, czyli na kredyt. Latem było trochę lepiej, bo dało się dorobić na jagodach i grzybach. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391)
+
+Sołtys czekał na kanalizację. Zastanawiał się, czy nie prościej podłączyć wieś do Chojnic, bo to tylko pięć kilometrów. Narzekał też na niebezpieczny wyjazd. „Ludzie, gdy wyjeżdżają ze wsi, modlą się, by szczęśliwie wjechać na główną drogę”. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391)
 
 ### Pocisk w ziemniakach
 
@@ -334,6 +364,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1890** — Wieś dostaje nową szkołę na 150 dzieci. [26](https://www.digitale-sammlungen.de/de/view/bsb11452633?page=384)
 
+**VII 1890** — Od pioruna płonie całe gospodarstwo. [92](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81703646/page/n1)
+
 **2 XII 1890** — Wieś głosuje w dwa razy mniejszym Brzeźnie. [91](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=900)
 
 **IX 1893** — Karczmarz Will oskarża trzech młodych o kradzież butelek. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_055_257546/page/n4/mode/1up)
@@ -349,6 +381,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **X 1897** — Próba z końmi pocztowymi przed karczmą Babylon. [73](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77446401)
 
 **jesień 1897** — Nauczyciel odzyskuje skradziony rower. [31](https://archive.org/details/dlibra.bibliotekaelblaska.pl.262.16494745/page/n4/mode/1up)
+
+**15 XI 1899** — Wyrok za fałszywe świadectwo chorej krowy. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_272_259516/page/n4)
 
 **V 1900** — Gazeta podaje, że zabójca przyznał się na łożu śmierci. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_105_260202/page/n2/mode/1up)
 
@@ -378,6 +412,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 1937** — Polscy strażacy gaszą pożar u Brüggmanna. [56](https://polona.pl/preview/a50d7163-2f1c-4423-b70f-13059daee9bd)
 
+**X 1937** — Gazeta pisze o dwóch rowerach porzuconych przy granicy. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74354176/page/n4)
+
 **X 1940** — Zdjęcie okolicy z samolotu. [58](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_196-02271,_Niesewanz.jpg)
 
 **VIII 1947** — Harcerze z Rzeczenicy obrzuceni kamieniami. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
@@ -391,6 +427,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **23 IX 1973** — Wojewódzki konkurs orki. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72770) [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72774)
 
 **XII 1985** — Zakłady zbożowe chcą przebudować obory. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3567)
+
+**22 II 2002** — Mieszkańcy mówią gazecie, że do wsi nie dojeżdża już żaden autobus. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391)
 
 **VI 2004** — Saperzy zabierają pocisk spomiędzy ziemniaków. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78236)
 
@@ -830,6 +868,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 91. [Reichstag, 8. kadencja, I sesja 1890/91, druki nr 374 i 481: sprawozdania o wyborze posła von Helldorffa, Berlin, 14 III i 6 V 1891](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=900) · DE  
    Obraz 900: okręg wyborczy nr 65. Głosowano w Briesen (302 mieszkańców), a nie w Niesewanz (580). Obrazy 898–899: ocena i wniosek komisji z 6 V 1891, z nazwą „Deutsch-Briesen”. Obrazy 85–86: kandydaci i głosy. — Odczyt ze skanu · XII 2026
+
+92. [„Danziger Zeitung”, Gdańsk, nr 18403, 22 VII 1890, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81703646/page/n1) · DE  
+   Szkody po burzach z piątku wieczorem: pożar gospodarstwa w Nieżywięciu — Odczyt ze skanu · XII 2026
+
+93. [„Der Gesellige”, Grudziądz, nr 272, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_272_259516/page/n4) · DE  
+   Wiadomość z Chojnic z 15 listopada: wyrok na Otta i Roggenbucka — Odczyt ze skanu · XII 2026
+
+94. [„Deutsche Rundschau in Polen”, Bydgoszcz, 14 X 1937](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74354176/page/n4) · DE  
+   Wiadomość z Chojnic: dwa rowery porzucone przy granicy — Odczyt ze skanu · XII 2026
+
+95. [„Dziennik Człuchowski”, 22 II 2002, s. 6](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391) · PL  
+   Ramka „Zdaniem mieszkańców”: jak się żyje w Nieżywięciu — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
