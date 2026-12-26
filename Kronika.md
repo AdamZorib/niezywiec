@@ -110,7 +110,7 @@ W 1871 roku wieś miała 74 domy i 546 mieszkańców. [19](https://www.digita
 
 Niesewanz w spisie z 1 grudnia 1871 roku, numer 63. [19](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
-W 1887 roku do szkoły chodziło 136 dzieci. Uczyli je Johann Karau i Benno Bartsch. [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) Trzy lata później zbudowano nową, na 150 miejsc. Kosztowała 13 304 marki, o ponad pięć tysięcy mniej, niż zaplanowano. [26](https://www.digitale-sammlungen.de/de/view/bsb11452633?page=384)
+W 1887 roku do szkoły chodziło 136 dzieci. Uczyli je Johann Karau i Benno Bartsch. [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) Trzy lata później zbudowano nową, na 150 miejsc. Kosztowała 13 304 marki, o ponad pięć tysięcy mniej, niż zaplanowano. [26](https://www.digitale-sammlungen.de/de/view/bsb11452633?page=384) W 1887 roku szkoła była katolicka. [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) W wykazie z listopada 1900 roku przy wsi wpisano już oba wyznania. Posady nauczycieli były nadal dwie. [96](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
 
 We wrześniu 1887 roku mieszkaniec wybudowań Rychnów odwoził brata do Nieżywięcia. W tutejszej karczmie ktoś odgryzł mu nos, pewnie w bójce. W Chojnicach doktor Strowitzki przyszył go z powrotem. [25](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_217_153197)
 
@@ -880,6 +880,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 95. [„Dziennik Człuchowski”, 22 II 2002, s. 6](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391) · PL  
    Ramka „Zdaniem mieszkańców”: jak się żyje w Nieżywięciu — Odczyt ze skanu · XII 2026
+
+96. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
+   S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 59: Niesewanz, oba wyznania („par.”), dwie posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
