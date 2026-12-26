@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Pięćdziesiąt łanów na dwoje
 
-Nieżywięć leży przy dawnej szosie z Berlina do Królewca, między [Człuchowem](https://adamzorib.github.io/czluchow/) a Chojnicami. Do Chojnic są cztery kilometry. Po niemiecku wieś nazywała się Niesewanz. [39](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2371_Konitz_1940_uniberk_C056992632.jpg)
+Nieżywięć leży przy dawnej szosie z Berlina do Królewca, między Człuchowem a Chojnicami. Do Chojnic są cztery kilometry. Po niemiecku wieś nazywała się Niesewanz. [39](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2371_Konitz_1940_uniberk_C056992632.jpg)
 
 ### Dwa dokumenty jednego dnia
 
@@ -296,9 +296,13 @@ We wrześniu 1947 roku mieszkało w Nieżywięciu 47 rodzin polskich i siedem
 
 Latem 1947 roku przez okolicę wędrowali harcerze z [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). Szli dwa tygodnie, bez namiotów i pieniędzy, z jednym dużym garnkiem. Na jedzenie zarabiali pracą i śpiewem po podwórzach. 27 sierpnia zrobili sobie zdjęcie pod czołgiem na rynku w Chojnicach. Potem ruszyli w stronę Człuchowa. „W okolicach Nieżywięcia zostaliśmy zaatakowani przez młodzież”, wspominał drużynowy. Szedł ostatni, żeby osłaniać chłopców, i dostał kamieniem. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
 
+### Raz tu, raz tam
+
+Jesienią 1954 roku wieś trafiła do [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada) [Rychnowy](https://adamzorib.github.io/rychnowy/), razem z [Brzeźnem](https://adamzorib.github.io/brzezno/). [97](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) Z końcem 1961 roku gromadę zniesiono. Odtąd wieś należała do gromady [Człuchów](https://adamzorib.github.io/czluchow/). [98](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc)
+
 ### Paski klinowe
 
-We wsi powstało [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr). W 1965 roku tutejsi kombajniści zajęli trzecie miejsce w województwie. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66033) W sierpniu 1972 roku osiem kombajnów miało skosić 1200 hektarów. Na próbę ruszyły wszystkie. Pękły paski klinowe, a o nowe było trudno. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71957)
+We wsi powstało [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr). W 1965 roku tutejsi kombajniści zajęli trzecie miejsce w województwie. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66033) W 1968 roku gazeta podała, że gospodarstwo miało ponad milion złotych dochodu. W całym powiecie były wtedy trzy takie PGR-y. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68664) W sierpniu 1972 roku osiem kombajnów miało skosić 1200 hektarów. Na próbę ruszyły wszystkie. Pękły paski klinowe, a o nowe było trudno. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71957)
 
 ### Mistrzostwa w orce
 
@@ -306,7 +310,11 @@ W niedzielę 23 września 1973 roku na polach PGR odbył się wojewódzki konk
 
 ### Obory na zboże
 
-W grudniu 1985 roku zakłady zbożowe szukały ludzi do przebudowy obór. Trzeba było rozebrać kojce i skuć koryta. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3567) W obory miało najpewniej wejść zboże.
+W grudniu 1985 roku zakłady zbożowe szukały ludzi do przebudowy obór. Trzeba było rozebrać kojce i skuć koryta. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3567) W maju 1989 roku te same zakłady przerabiały w Nieżywięciu fermę na magazyn, najpewniej właśnie te obory. Cztery gotowe pomieszczenia mieściły sześć tysięcy ton zboża. Według gazety przebudowa była rozłożona na lata. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3999)
+
+### Boisko
+
+W maju 2000 roku otwarto we wsi boisko piłkarskie. Poświęcił je ksiądz z Chojnic. Potem był festyn. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59859)
 
 ### „To już peryferia”
 
@@ -314,9 +322,19 @@ W lutym 2002 roku gazeta zapytała mieszkańców Nieżywięcia, jak im się ż
 
 Sołtys czekał na kanalizację. Zastanawiał się, czy nie prościej podłączyć wieś do Chojnic, bo to tylko pięć kilometrów. Narzekał też na niebezpieczny wyjazd. „Ludzie, gdy wyjeżdżają ze wsi, modlą się, by szczęśliwie wjechać na główną drogę”. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391)
 
+### Koło
+
+Jesienią 2002 roku przez Nieżywięć jechały samochody terenowe. Była to przedostatnia runda mistrzostw Polski. Od jednego auta odpadło koło. „Na szczęście nie uderzyło w żadnego widza”, napisała gazeta. Uszkodziło tylko zderzak innego samochodu. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67424) Terenówki jeździły tu w rajdzie już dwa lata wcześniej. [102](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59943)
+
 ### Pocisk w ziemniakach
 
 W czerwcu 2004 roku na polu, między rzędami ziemniaków, stał kilka dni pocisk artyleryjski. Czekał na saperów z Tczewa. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78236) Pięć lat później wieś zapraszała na boisko na Święto Pieczonego Ziemniaka. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82458)
+
+### Nowe działki i rury
+
+Gmina kupiła od państwowej agencji 22 hektary przy szosie do Chojnic. Miały tam stanąć domy i usługi. O plan toczył się spór w sądzie. W kwietniu 2003 roku na wyrok czekano już trzy lata. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74548) Plan uchwalono w październiku 2003 roku. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470)
+
+Kanalizację zaczęto budować w czerwcu 2007 roku. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82263) W grudniu gmina podała, że praca jest skończona. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273)
 
 ### Szosa bez numeru
 
@@ -324,7 +342,7 @@ Dawna droga z Berlina do Królewca ma teraz obwodnicę. Odcinek ze wsi do Chojn
 
 ### Wieś dziś
 
-W 2002 roku mieszkało tu 378 osób, w 2021 roku już 580. [76](https://www.polskawliczbach.pl/wies_Niezywiec_pomorskie) Gmina liczy tylko zameldowanych na stałe. W 2021 roku było ich 545, a w 2025 roku 642. Żadnej innej wsi w gminie nie przybyło w tym czasie tylu ludzi. [80](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) To więcej niż w 1939 roku. Większość wsi z naszego portalu ma dziś [mniej mieszkańców niż wtedy](https://adamzorib.github.io/czarne/mieszkancy.html). [77](https://adamzorib.github.io/czarne/mieszkancy.html)
+W 2002 roku mieszkało tu 378 osób, w 2021 roku już 580. [76](https://www.polskawliczbach.pl/wies_Niezywiec_pomorskie) Gmina liczy tylko zameldowanych na stałe. W 2021 roku było ich 545, a w 2025 roku 642. Żadnej innej wsi w gminie nie przybyło w tym czasie tylu ludzi. [80](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) To więcej niż w 1939 roku. Większość wsi z naszego portalu ma dziś [mniej mieszkańców niż wtedy](https://adamzorib.github.io/czarne/mieszkancy.html). [77](https://adamzorib.github.io/czarne/mieszkancy.html) Nieżywięciowi pomogły najpewniej nowe działki. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74548) W 2007 roku gmina je sprzedawała. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273)
 
 ### Skąd ta nazwa?
 
@@ -420,6 +438,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **14 IX 1947** — 47 rodzin polskich i siedem ukraińskich. [60](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
+**5 X 1954** — Uchwała o gromadzie Rychnowy, w niej Nieżywięć. [97](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+
 **1965** — Kombajniści PGR trzeci w województwie. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66033)
 
 **VIII 1972** — Próba ośmiu kombajnów i pęknięte paski. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71957)
@@ -428,9 +448,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XII 1985** — Zakłady zbożowe chcą przebudować obory. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3567)
 
+**V 1989** — Cztery przerobione pomieszczenia fermy mieszczą sześć tysięcy ton zboża. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3999)
+
+**V 2000** — Otwarcie boiska. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59859)
+
 **22 II 2002** — Mieszkańcy mówią gazecie, że do wsi nie dojeżdża już żaden autobus. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391)
 
+**X 2002** — Gazeta pisze o rajdzie terenówek w Nieżywięciu. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67424)
+
+**30 X 2003** — Rada gminy uchwala plan dla Nieżywięcia. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470)
+
 **VI 2004** — Saperzy zabierają pocisk spomiędzy ziemniaków. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78236)
+
+**XII 2007** — Kanalizacja jest gotowa. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273)
 
 **4 X 2009** — Święto Pieczonego Ziemniaka. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82458)
 
@@ -883,6 +913,39 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 96. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
    S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 59: Niesewanz, oba wyznania („par.”), dwie posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
+
+97. [Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie, 1954, nr 17, 27 XI 1954](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) · PL  
+   Uchwała z 5 X 1954. Gromada Rychnowy: Rychnowy, Nieżywięć i Brzeźno. — Tekst rozpoznany maszynowo · XII 2026
+
+98. [Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie, 1961, nr 14](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc) · PL  
+   § 2: gromady Polnica i Rychnowy zniesione, z ich obszarów powstaje gromada Człuchów. — Tekst rozpoznany maszynowo · XII 2026
+
+99. [Głos Koszaliński / Głos Słupski, 8 VIII 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68664) · PL  
+   S. 5: ponad milion złotych dochodu miały w powiecie człuchowskim PGR-y w Ostrowiu, Słupi i Nieżywięciu. — Tekst rozpoznany maszynowo · XII 2026
+
+100. [Głos Pomorza, 23 V 1989, nr 120 (11460)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3999) · PL  
+   S. 7: przebudowa fermy w Nieżywięciu, cztery pomieszczenia na sześć tysięcy ton zboża. — Tekst rozpoznany maszynowo · XII 2026
+
+101. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 26 V 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59859) · PL  
+   S. 2: otwarcie boiska piłkarskiego, poświęcenie i festyn. — Tekst rozpoznany maszynowo · XII 2026
+
+102. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 15 XII 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59943) · PL  
+   S. 7: rajd samochodów terenowych, odcinek specjalny w Nieżywięciu. — Tekst rozpoznany maszynowo · XII 2026
+
+103. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 X 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67424) · PL  
+   S. 8: przedostatnia runda mistrzostw Polski, w Nieżywięciu od samochodu odpadło koło. — Tekst rozpoznany maszynowo · XII 2026
+
+104. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 25 IV 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74548) · PL  
+   S. 1: spór o plan zagospodarowania Nieżywięcia, 22 hektary kupione przez gminę. — Tekst rozpoznany maszynowo · XII 2026
+
+105. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470) · PL  
+   S. 10: obwieszczenie wójta, plan „Nieżywięć” uchwalony 30 X 2003 (nr IX/104/03). — Tekst rozpoznany maszynowo · XII 2026
+
+106. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 IX 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82263) · PL  
+   S. 6: budowa kanalizacji w Kiełpinie i Nieżywięciu trwa od czerwca. — Tekst rozpoznany maszynowo · XII 2026
+
+107. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 7 XII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273) · PL  
+   S. 18: „Budowa kanalizacji sanitarnej na terenie miejscowości Nieżywięć. Zadanie zakończone”. Gmina sprzedaje tu działki pod domy. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
