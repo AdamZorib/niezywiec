@@ -162,6 +162,14 @@ W 1934 roku zapisano żart o kimś, kto nigdy nie był w wojsku: „Był żo
 
 W czerwcu 1913 roku gazeta podała, że Nieżywięć dostał 150 marek na sikawkę, czyli pompę do gaszenia pożarów. Pieniądze dała kasa ubezpieczeń od ognia w Gdańsku. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_131_168377/page/n7) W 1936 roku strażacy ze wsi pojechali gasić ogień nawet za granicę. [55](https://polona.pl/preview/3aa8460c-9383-4125-b866-b6d4f2bf2990)
 
+### Świnia na szczęście
+
+W marcu 1914 roku gazeta napisała, że piekarz Maschke z Nieżywięcia ma „świnię na szczęście”. W ostatnim miocie urodziła dziewiętnaście prosiąt. [90](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_077_168626/page/n1)
+
+![„Ein Glücksschwein”](assets/u_swinia1914.webp)
+
+Po polsku: świnia na szczęście. Nieżywięć nazywał się po niemiecku Niesewanz. [90](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_077_168626/page/n1)
+
 ### Koń Warnkego
 
 W 1914 roku zaczęła się prawdziwa wojna. Na listach strat jest 76 ludzi stąd, 22 oznaczono jako zabitych. [36](https://doi.org/10.5281/zenodo.18330751)
@@ -339,6 +347,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **2 IX 1908** — Trzystu uczniów bawi się na polach w wojnę. [33](https://archive.org/details/kpbc.umk.pl.595_konitz_konigliches_1909_001_213333)
 
 **VI 1913** — 150 marek na sikawkę dla wsi. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_131_168377/page/n7)
+
+**III 1914** — Świnia piekarza Maschkego ma dziewiętnaście prosiąt. [90](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_077_168626/page/n1)
 
 **7 IV 1916** — Z majątku Warnkego znikają dwa konie. [35](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_183_170488/page/n4/mode/1up)
 
@@ -806,6 +816,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 89. [„Die Presse”, Toruń, nr 131, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_131_168377/page/n7) · DE  
    Pieniądze na sikawki dla gmin, czerwiec 1913 — Odczyt ze skanu · XII 2026
+
+90. [„Die Presse”, Toruń, nr 77, 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_077_168626/page/n1) · DE  
+   Wiadomość z Człuchowa z 29 marca: świnia piekarza Maschkego — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
