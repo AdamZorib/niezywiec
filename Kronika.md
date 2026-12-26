@@ -238,6 +238,16 @@ Arkusz „Niesewanz”. Narysowano tylko niemiecki róg, resztę zostawiono bia�
 
 „Do 1920 roku gospodarze mieli targ pod drzwiami”, wspominali po latach dawni mieszkańcy powiatu. [39](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) Za granicą zostały też obie chojnickie parafie, do których wieś należała. [20](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174)
 
+### Poczęstunek na granicy
+
+2 września 1926 roku niemieccy motocykliści jechali w rajdzie do Królewca. Mocniejsze maszyny ruszyły o czwartej rano z Frankfurtu nad Odrą i miały przed sobą 527 kilometrów. Słabsze startowały z Wałcza. Trzeba było przejechać przez Polskę. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BGO7QTCX66SDFEDLJSH2G5IAUL2SEXIB?issuepage=12)
+
+![Kontrola koło Nieżywięcia](assets/u_rajd1926.webp)
+
+Relacja z rajdu w gazecie z Karlsruhe, 5 września 1926 roku. W pierwszym wierszu jest „Niesewanz”, czyli Nieżywięć. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BGO7QTCX66SDFEDLJSH2G5IAUL2SEXIB?issuepage=12)
+
+Koło Nieżywięcia sprawdzano paszporty. Czekał tam Polski Automobilklub, który „serdecznie powitał i ugościł uczestników”. Kontrola przeszła bez żadnych trudności. Gorzej było z drogą. Przez cały dzień zawodnikom przeszkadzał ogromny kurz i prawie każdy złapał gumę. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BGO7QTCX66SDFEDLJSH2G5IAUL2SEXIB?issuepage=12)
+
 ### Adres przy szosie
 
 Przy szosie stanął urząd celny. Po drugiej stronie granicy, we Władysławku, był polski. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2371_Konitz_1940_uniberk_C056992632.jpg) [48](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS003791_1931_011) Od kwietnia do września 1933 roku z paszportem można było przejść od siódmej rano do północy, a z przepustką do ósmej wieczorem. [53](https://polona.pl/preview/1d1b0c9f-9e25-40f2-83c1-2818cd8b9b30) We wsi mieszkali dwaj żandarmi, Goertz i Berger. Dzwoniło się do nich przez urząd celny. [46](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/161/)
@@ -253,16 +263,6 @@ W 1927 roku szkoła miała 81 dzieci i dwóch nauczycieli, katolika i ewange
 ![Dwa urzędy przy jednej szosie](assets/mapaszosa.webp)
 
 Dawna granica jest nadal wydrukowana. Po obu jej stronach budynki celne, w prawo Chojnice. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2371_Konitz_1940_uniberk_C056992632.jpg)
-
-### Poczęstunek na granicy
-
-2 września 1926 roku niemieccy motocykliści jechali w rajdzie do Królewca. Mocniejsze maszyny ruszyły o czwartej rano z Frankfurtu nad Odrą i miały przed sobą 527 kilometrów. Słabsze startowały z Wałcza. Trzeba było przejechać przez Polskę. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BGO7QTCX66SDFEDLJSH2G5IAUL2SEXIB?issuepage=12)
-
-![Kontrola koło Nieżywięcia](assets/u_rajd1926.webp)
-
-Relacja z rajdu w gazecie z Karlsruhe, 5 września 1926 roku. W pierwszym wierszu jest „Niesewanz”, czyli Nieżywięć. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BGO7QTCX66SDFEDLJSH2G5IAUL2SEXIB?issuepage=12)
-
-Koło Nieżywięcia sprawdzano paszporty. Czekał tam Polski Automobilklub, który „serdecznie powitał i ugościł uczestników”. Kontrola przeszła bez żadnych trudności. Gorzej było z drogą. Przez cały dzień zawodnikom przeszkadzał ogromny kurz i prawie każdy złapał gumę. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BGO7QTCX66SDFEDLJSH2G5IAUL2SEXIB?issuepage=12)
 
 ### Na przejeździe pod Człuchowem
 
