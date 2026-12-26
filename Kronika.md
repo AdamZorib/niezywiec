@@ -1025,7 +1025,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 10: licytacja ziemi i cegielni Kohlwesa, ogłoszenie sądu w Chojnicach z 7 VI 1860. — Odczyt ze skanu · XII 2026
 
 109. [Duisburger Tageblatt, 21 VII 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3U7B5OZ4GOU3XQJVDJIV5MNL2QQMITEM?issuepage=7) · DE  
-   S. 7: lista trudnych nazw z Prus Wschodnich i Zachodnich, wśród nich Niesewanz. — Tekst rozpoznany maszynowo · XII 2026
+   S. 7: lista trudnych nazw z Prus Wschodnich i Zachodnich, wśród nich Niesewanz. — Odczyt ze skanu · XII 2026
 
 110. [Berliner Abendpost, 18 XI 1896](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z2U4BELMLI4BDAJJWFKJOG6F3P3Q6NSC?issuepage=7) · DE  
    S. 7, odpowiedzi redakcji: rada dla A. M. z Nieżywięcia. — Odczyt ze skanu · XII 2026
@@ -1034,7 +1034,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Wyjaśnia, że „Neustolze” to uproszczona stenografia Stolzego. — Opracowanie wtórne · odczyt XII 2026
 
 112. [Berliner Börsen-Zeitung, 26 VI 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3MTA33LYWEU2WIFIORSU5CTSRYGF3ODU?issuepage=1) · DE  
-   S. 1: opis nowej granicy. Niesewanz zostaje w Niemczech, Chojnice przypadają Polsce. — Tekst rozpoznany maszynowo · XII 2026
+   S. 1: opis nowej granicy. Niesewanz zostaje w Niemczech, Chojnice przypadają Polsce. — Odczyt ze skanu · XII 2026
 
 113. [Badische Presse, 5 IX 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BGO7QTCX66SDFEDLJSH2G5IAUL2SEXIB?issuepage=12) · DE  
    S. 12, relacja z Królewca z 2 IX: pierwszy etap rajdu motocyklowego i kontrola paszportów koło Nieżywięcia. — Odczyt ze skanu · XII 2026
@@ -1049,25 +1049,25 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 8: to samo zdarzenie. Przejazd bez zapór, jeden z rannych zmarł w szpitalu. — Tekst rozpoznany maszynowo · XII 2026
 
 117. [Dortmunder Zeitung, 26 VIII 1933](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6CMMSBCYTB5A4YSLMSETLNMBHYF5AFIS?issuepage=1) · DE  
-   S. 1: ponad 300 pojazdów przejechało przez kontrolę w Nieżywięciu. Prasa sterowana przez nazistów. — Tekst rozpoznany maszynowo · XII 2026
+   S. 1: ponad 300 pojazdów przejechało przez kontrolę w Nieżywięciu. Prasa sterowana przez nazistów. — Odczyt ze skanu · XII 2026
 
 118. [Castrop-Rauxeler Volkszeitung, 28 VIII 1933](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VURDB6EX3FGKR4RK6GAXS6TILH2C2TZP?issuepage=2) · DE  
-   S. 2: jazda oddziału NSKK z Dortmundu przez granicę. Tekst propagandowy. — Tekst rozpoznany maszynowo · XII 2026
+   S. 2: jazda oddziału NSKK z Dortmundu przez granicę. Tekst propagandowy. — Odczyt ze skanu · XII 2026
 
 119. [Hamburger Fremdenblatt, 12 IV 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZXXMBPP7C3Z7RIT62R6JDF3AXDCLTS2G?issuepage=1) · DE  
    S. 1: droga na rajd w Prusach Wschodnich i postój w Nieżywięciu. Prasa sterowana przez nazistów. — Odczyt ze skanu · XII 2026
 
 120. [Stuttgarter NS-Kurier, 11 IV 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U6PDN7OTIPIQKZMHUJPJOADDM67GJY4Y?issuepage=13) · DE  
-   S. 13: ponad 200 pojazdów na granicy w jeden poniedziałek. Gazeta partii nazistowskiej. — Tekst rozpoznany maszynowo · XII 2026
+   S. 13: ponad 200 pojazdów na granicy w jeden poniedziałek. Gazeta partii nazistowskiej. — Odczyt ze skanu · XII 2026
 
 121. [Sauerländisches Volksblatt, 19 X 1936](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XPWYUV6SJELT4DBQUGVVGTCS3K6CESXV?issuepage=7) · DE  
-   S. 7: posąg Hindenburga w drodze do pomnika pod Tannenbergiem. Prasa sterowana przez nazistów. — Tekst rozpoznany maszynowo · XII 2026
+   S. 7: posąg Hindenburga w drodze do pomnika pod Tannenbergiem. Prasa sterowana przez nazistów. — Odczyt ze skanu · XII 2026
 
 122. [Hamburger Tageblatt, 29 VII 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4J4YHQXSOMT4A2WGRGTAOIDENOP33TJD?issuepage=2) · DE  
    S. 2: dziennikarze na granicy koło Nieżywięcia. Gazeta partii nazistowskiej. — Odczyt ze skanu · XII 2026
 
 123. [Kölnische Zeitung, 3 VIII 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZO42VYA2VRYFM3PKFRW5HLCTKVNI62RO?issuepage=1) · DE  
-   S. 1: karczma Poggenkrug, tablice i pole żyta za szosą. Prasa sterowana przez nazistów. — Tekst rozpoznany maszynowo · XII 2026
+   S. 1: karczma Poggenkrug, tablice i pole żyta za szosą. Prasa sterowana przez nazistów. — Odczyt ze skanu · XII 2026
 
 124. [Hallische Nachrichten, 8 VIII 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6TK764AMN2HOTAUCXHMYQPICM5OVH22B?issuepage=1) · DE  
    S. 1, podpis pod zdjęciem: „Station 60, Niesewanz”. Prasa sterowana przez nazistów. — Tekst rozpoznany maszynowo · XII 2026
