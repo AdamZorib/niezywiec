@@ -134,6 +134,8 @@ Po polsku: 48 owiec i 30 gęsi. Niesewanz to dawna nazwa Nieżywięcia. [92](ht
 
 Komisja parlamentu zaproponowała uznać wybór za ważny. O okręgach chciała tylko zawiadomić rząd pruski. [91](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=900) Co było dalej, nie wiemy. Po wyborach w 1898 roku lokal w Brzeźnie zaskarżono jeszcze raz. Pisze o tym [kronika tej wsi](https://adamzorib.github.io/brzezno/#wybory).
 
+Skarżono się już jesienią 1876 roku, ale na co innego. Nieżywięć miał wtedy głosować w dalekiej Polnicy. Autor skargi uważał, że powinien głosować razem z pobliskim Brzeźnem. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FE6XEBC4TZZRVY4JJV4CRWIH7MN3P2DU?issuepage=1) Więcej o tym jest w [kronice Polnicy](https://adamzorib.github.io/polnica/#okreg1876).
+
 ### Pięćset marek za wzorowe gospodarstwo
 
 Latem 1894 roku przełożonym gminy był Johann Landmesser. Miał wzorowe gospodarstwo. Wędrowny instruktor związku rolników z Prus Zachodnich obiecał mu za nie pięćset marek nagrody. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_177_247429/page/n1) Tak samo nazywał się gospodarz, który po wypadku z 1863 roku nie wpuścił do domu Caroline Weylandt. [16](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612790/page/n2/mode/1up) Czy to ten sam człowiek, nie wiemy.
@@ -187,6 +189,10 @@ Johann Ott z Nieżywięcia handlował bydłem. Na jarmarku w Chojnicach sprzed
 ![„Beim Verkauf einer kranken Kuh”](assets/u_krowa1899.webp)
 
 Po polsku: przy sprzedaży chorej krowy. Wiadomość z sądu w Chojnicach. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_272_259516/page/n4)
+
+### Kasa u sąsiadów
+
+W maju 1903 roku w Brzeźnie powstała kasa oszczędności i pożyczek. W zarządzie zasiadło dwóch ludzi z Nieżywięcia: nauczyciel Johann Karau i właściciel majątku Andreas Warnke. Warnke był zastępcą przewodniczącego. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3XVHAV6WNQSWPGQILRRTPB5B456STWPV?issuepage=23) Więcej o niej jest w [kronice Brzeźna](https://adamzorib.github.io/brzezno/#kasa1903).
 
 ### Wojna na niby
 
@@ -463,6 +469,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **15 XI 1899** — Wyrok za fałszywe świadectwo chorej krowy. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_272_259516/page/n4)
 
 **V 1900** — Gazeta podaje, że zabójca przyznał się na łożu śmierci. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_105_260202/page/n2/mode/1up)
+
+**18 V 1903** — Kasa w Brzeźnie, w zarządzie dwóch ludzi z Nieżywięcia. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3XVHAV6WNQSWPGQILRRTPB5B456STWPV?issuepage=23)
 
 **2 IX 1908** — Trzystu uczniów bawi się na polach w wojnę. [33](https://archive.org/details/kpbc.umk.pl.595_konitz_konigliches_1909_001_213333)
 
@@ -1071,6 +1079,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 124. [Hallische Nachrichten, 8 VIII 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6TK764AMN2HOTAUCXHMYQPICM5OVH22B?issuepage=1) · DE  
    S. 1, podpis pod zdjęciem: „Station 60, Niesewanz”. Prasa sterowana przez nazistów. — Tekst rozpoznany maszynowo · XII 2026
+
+125. [Deutscher Reichsanzeiger, 18 VI 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3XVHAV6WNQSWPGQILRRTPB5B456STWPV?issuepage=23) · DE  
+   S. 23: statut i zarząd kasy oszczędności i pożyczek w Brzeźnie (Dt. Briesen). — Odczyt ze skanu · XII 2026
+
+126. [Gladbacher Volkszeitung, 5 X 1876](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FE6XEBC4TZZRVY4JJV4CRWIH7MN3P2DU?issuepage=1) · DE  
+   S. 1: skarga na okręgi wyborcze w powiecie. Gazeta katolicka. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
