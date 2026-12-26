@@ -252,6 +252,16 @@ Arkusz „Niesewanz”. Narysowano tylko niemiecki róg, resztę zostawiono bia�
 
 Jesienią 1920 roku niemiecki urząd ogłosił przepis przeciw chorobom zwierząt. Drób z Polski wolno było przywozić tylko przez wyznaczone przejścia i tylko o wyznaczonej porze. Jednym z tych przejść był Nieżywięć. Można było tędy przejechać z drobiem w każdy piątek od dziesiątej do dwunastej. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6SWDZNPUDLCZIP6QVWX5VNP2IMQXI3SU?issuepage=2)
 
+### Reporter sprawdza granicę
+
+5 czerwca 1926 roku polska gazeta wydrukowała notatkę swojego reportera z Chojnic. Postanowił on sprawdzić, jak strażnicy pilnują granicy. Codziennie czytał o ludziach złapanych na przechodzeniu bez dokumentów. W deszczową noc poszedł przez Charzykowy do karczmy Poggenkrug niedaleko Nieżywięcia. Przeszedł do Niemiec, w jakiejś knajpie wypił piwo z Niemcami i wrócił. Nikt go nie zatrzymał. [133](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000195_1926_126/page/n6)
+
+Przemókł do suchej nitki i narzekał, że nie ma o czym napisać. Mógł nawet posiedzieć w areszcie, byle mieć temat. Tej nocy straż złapała dwie inne osoby. [133](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000195_1926_126/page/n6)
+
+![Notatka zmokniętego reportera](assets/u_reporter1926_115.webp)
+
+Ostatnie zdanie brzmi: „Ot, to życie Waszego reportera”. [133](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000195_1926_126/page/n6)
+
 ### Poczęstunek na granicy
 
 2 września 1926 roku niemieccy motocykliści jechali w rajdzie do Królewca. Mocniejsze maszyny ruszyły o czwartej rano z Frankfurtu nad Odrą i miały przed sobą 527 kilometrów. Słabsze startowały z Wałcza. Trzeba było przejechać przez Polskę. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BGO7QTCX66SDFEDLJSH2G5IAUL2SEXIB?issuepage=12)
@@ -295,6 +305,10 @@ W noc noworoczną drzewa owocowe owijano w Nieżywięciu słomą. [50](https:/
 We wsi mieszkała Johanna Bünger. Nazywano ją „mądrą kobietą”. Leczyła zaklęciami i szukano jej pomocy także w sąsiednich wsiach. Miała ponad siedemdziesiąt lat i pamięć czasem ją zawodziła. Poprosiła więc Brunona Giersche, wnuka sąsiadów, żeby zapisał jej słowa w kalendarzu. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.04.6654376/page/n12/mode/1up)
 
 Na różę, chorobę skóry, mówiła: „Ma zniknąć jak rosa na trawie, jak umarły w grobie!”. I trzy razy dmuchała na krzyż. Na krwotok miała wiersz o trzech różach w ogrodzie Boga. Kończył się słowami: „Krwi, stój!”. Wierzono, że zaklęcie działa tylko wtedy, gdy kobieta przekazała je mężczyźnie albo mężczyzna kobiecie. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.04.6654376/page/n12/mode/1up) Giersche ogłosił je w 1931 roku. Pisał o niej w czasie przeszłym. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.04.6654376/page/n12/mode/1up)
+
+### Żandarm i okopy
+
+W marcu 1931 roku polska gazeta napisała o nowej organizacji w powiatach człuchowskim i złotowskim. Nazwała ją bojówką i powołała się na wiadomość z pogranicza. Organizacja miała się nazywać „Heimwehr”, czyli obrona ojczyzny, i pilnować granicy. Pięćdziesięciu członków miało pojechać na szkolenie do Szczecina i do [Czarnego](https://adamzorib.github.io/czarne/miasto/). Wiosną mieli kopać okopy sześć kilometrów od granicy. W całym powiecie kierował nimi, jak podała gazeta, żandarm Dahn z Nieżywięcia. [134](https://archive.org/details/kpbc.umk.pl.publikacja31059_190931/page/n1) Niemieckiego potwierdzenia nie znamy. Czy okopy naprawdę powstały, też nie wiemy.
 
 ### Skowronki przy szlabanie
 
@@ -504,6 +518,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1922** — Wychodzi prawie biała mapa „Niesewanz”. [41](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2271_(882)_Niesewanz_1922_BWNG_UL.jpg)
 
+**VI 1926** — Reporter przechodzi nocą granicę i nikt go nie zatrzymuje. [133](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000195_1926_126/page/n6)
+
 **2 IX 1926** — Polski Automobilklub gości na granicy niemieckich motocyklistów. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BGO7QTCX66SDFEDLJSH2G5IAUL2SEXIB?issuepage=12)
 
 **1927** — W szkole jest 81 dzieci. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
@@ -511,6 +527,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **9 IX 1927** — Pociąg uderza w autobus pod Człuchowem. Ginie urzędnik z Nieżywięcia. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5YJYNNY6H3BZWYZEXNPKA3UEASC2PAMU?issuepage=2)
 
 **23 I 1931** — Druk zaklęć Johanny Bünger. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.04.6654376/page/n12/mode/1up)
+
+**III 1931** — Polska gazeta pisze o organizacji, którą ma kierować żandarm Dahn. [134](https://archive.org/details/kpbc.umk.pl.publikacja31059_190931/page/n1)
 
 **V 1932** — Piorun w stodole Borkenhagena, pomaga straż z Chojnic. [52](https://polona.pl/preview/f50f82d7-cc72-4202-ae8f-ce532e5d371e)
 
@@ -621,6 +639,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Warnke** — właściciel majątku i skradzionych koni, 1916 rok
 
 **Goertz i Berger** — żandarmi, 1928 rok
+
+**Dahn** — żandarm, 1931 rok
 
 **Johanna Bünger** — leczyła zaklęciami
 
@@ -1121,6 +1141,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 132. [Głos Pomorza, nr 36, 11–12 II 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914) · PL  
    Strajk w Jęcznikach i pogotowie strajkowe w innych zakładach PGR Człuchów, także w „Nierzywięciu”. — Tekst rozpoznany maszynowo · XII 2026
+
+133. [Głos Pomorski, 5 VI 1926](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000195_1926_126/page/n6) · PL  
+   S. 7: reporter przechodzi nocą granicę koło karczmy Poggenkrug i nikt go nie zatrzymuje. — Odczyt ze skanu · XII 2026
+
+134. [Dzień Bydgoski, 14 III 1931](https://archive.org/details/kpbc.umk.pl.publikacja31059_190931/page/n1) · PL  
+   S. 2: „Heimwehr” w powiatach człuchowskim i złotowskim. Kieruje żandarm Dahn z Nieżywięcia. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
