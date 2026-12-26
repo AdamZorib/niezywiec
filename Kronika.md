@@ -368,6 +368,10 @@ Co działo się we wsi, kiedy w 1945 roku przyszedł front, nie wiemy. Nie zna
 
 ## Od 1945 · Najlepsza orka
 
+### Sto dwadzieścia metrów
+
+Na początku 1947 roku dziennik urzędowy ze Szczecina drukował wykazy przedsiębiorstw, które przechodziły na własność państwa. Właściciele mogli w ciągu trzydziestu dni zgłosić sprzeciw. [135](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up) Jest tam stacja benzynowa Maxa Fiebelkorna. Stała przy szosie chojnickiej, „w odległości 120 m od gr. Nieżywiec”. [135](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up) Skrót „gr.” może znaczyć granicę albo gromadę, czyli wieś. Dokładnego miejsca nie znamy.
+
 ### 54 rodziny
 
 We wrześniu 1947 roku mieszkało w Nieżywięciu 47 rodzin polskich i siedem ukraińskich, wysiedlonych w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [60](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
@@ -549,6 +553,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 1939** — Niemieckich dziennikarzy obwozi się wzdłuż granicy. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4J4YHQXSOMT4A2WGRGTAOIDENOP33TJD?issuepage=2)
 
 **X 1940** — Zdjęcie okolicy z samolotu. [58](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_196-02271,_Niesewanz.jpg)
+
+**29 III 1947** — Stacja benzynowa Fiebelkorna na wykazie przedsiębiorstw, które przejmuje państwo. [135](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up)
 
 **VIII 1947** — Harcerze z Rzeczenicy obrzuceni kamieniami. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
 
@@ -1147,6 +1153,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 134. [Dzień Bydgoski, 14 III 1931](https://archive.org/details/kpbc.umk.pl.publikacja31059_190931/page/n1) · PL  
    S. 2: „Heimwehr” w powiatach człuchowskim i złotowskim. Kieruje żandarm Dahn z Nieżywięcia. — Odczyt ze skanu · XII 2026
+
+135. [Szczeciński Dziennik Wojewódzki, nr 6, 29 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up) · PL  
+   Poz. 35, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 173: wstęp i termin 30 dni; s. 185, nr 4796: stacja benzynowa, Max Fiebelkorn, „przy szosie chojnickiej w odległości 120 m od gr. Nieżywiec”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
