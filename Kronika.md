@@ -6,6 +6,12 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 Nieżywięć leży przy dawnej szosie z Berlina do Królewca, między Człuchowem a Chojnicami. Do Chojnic są cztery kilometry. Po niemiecku wieś nazywała się Niesewanz. [39](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2371_Konitz_1940_uniberk_C056992632.jpg)
 
+### Skarb z brązu
+
+Ludzie żyli w tej okolicy na długo przed pierwszymi dokumentami. Około 1900 roku gospodarz Franz Sieg z Chojniczek natrafił przy pracy w polu na skarb z brązu: trzy siekierki, duże obręcze i bransolety. Leżały 25 centymetrów pod ziemią, na zachód od drogi do Nieżywięcia, jeszcze na polach Chojniczek. [3](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=419)
+
+W samym Nieżywięciu archeolodzy zapisali tylko trzy miejsca. Żadne nie jest starsze od późnego średniowiecza. [79](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) Sąsiednie Rychnowy mają ich trzynaście, a Brzeźno dziesięć, także dużo starsze. Czy wcześniej nikt tu nie mieszkał, czy nikt nie szukał dokładnie, nie wiemy.
+
 ### Dwa dokumenty jednego dnia
 
 9 maja 1373 roku wielki mistrz Winrich von Kniprode wystawił w Człuchowie dokument na pięćdziesiąt [łanów](https://adamzorib.github.io/czarne/slownik.html#lan) „zcu Nezewantz”. Połowę dostał Claws von Nezewantz. Drugą połowę Nitze Trebenitz z braćmi. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Claws nosił już nazwisko od tej wsi. Wieś jest więc starsza niż dokument.
@@ -21,12 +27,6 @@ Tego samego dnia Claws dostał drugi dokument, na 27 łanów w Bergelau, dziś 
 Obie połowy wystawiały razem jednego zbrojnego. Miał też pomagać przy zamkach: stawiać nowe, naprawiać stare albo je burzyć, jak każą. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Daniny były małe. „Ponieważ rola jest tam licha”, wielki mistrz brał z zajętego łanu tylko korzec owsa. Do tego funt wosku i jeden fenig koloński albo pięć pruskich, na świętego Marcina. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
-
-### Starsze niż wszyscy
-
-Ludzie byli tu dużo wcześniej. Około 1900 roku gospodarz Franz Sieg z Chojniczek natrafił przy pracy w polu na skarb z brązu: trzy siekierki, duże obręcze i bransolety. Leżały 25 centymetrów pod ziemią, na zachód od drogi do Nieżywięcia, jeszcze na polach Chojniczek. [3](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=419)
-
-W samym Nieżywięciu archeolodzy zapisali tylko trzy miejsca. Żadne nie jest starsze od późnego średniowiecza. [79](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) Sąsiednie Rychnowy mają ich trzynaście, a Brzeźno dziesięć, także dużo starsze. Może tu naprawdę zaczęło się od Krzyżaków, a może nikt nie szukał dokładnie.
 
 ## 1454–1772 · Panowie, pięści i jezuici
 
@@ -54,11 +54,11 @@ Na początku siedemnastego wieku jednym z panów wsi był Hans von Gleissen, zw
 
 Według tradycji Doręgowski co niedzielę i święto przychodził ze wszystkimi swoimi kmieciami. Ci „swojemi ciężkiemi pięściami” wyrzucali mieszczan z kościoła, zanim zaczęło się nabożeństwo. [5](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) Czy byli wśród nich ludzie stąd, nie wiadomo. Doręgowski miał kilka wsi. Zmarł 14 czerwca 1627 roku. Jego płyta nagrobna jest w południowej ścianie chojnickiej fary. [5](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3)
 
-### Dwadzieścia siedem włók
+### Wieś na utrzymanie jezuitów
 
 Syn Hansa von Gleissena, ksiądz Jan Doręgowski, sprowadził do Chojnic jezuitów. W 1620 roku przyjechali dwaj pierwsi, Simon Schröter i Christoph Crusius. Na utrzymanie dostali dwa domki, ogród i 27 [włók](https://adamzorib.github.io/czarne/slownik.html#wloka) w Nieżywięciu z budynkami i ludźmi. [6](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n8/mode/1up) [7](https://polona.pl/preview/52aaa9f1-5ca3-4b7a-895e-b950f39bdf6d)
 
-W 1648 roku prawie całą ziemię jezuitów we wsi zajmował [folwark](https://adamzorib.github.io/czarne/slownik.html#folwark). Chłopi mieli tylko dwie włóki. [8](https://www.digitale-sammlungen.de/de/view/bsb11523037?page=150) Z czasem zakon dokupił resztę wsi. Z jego majątku i murów powstało później chojnickie gimnazjum. [6](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n8/mode/1up) Jego uczniowie wrócą w tej kronice z pochodniami.
+W 1648 roku prawie całą ziemię jezuitów we wsi zajmował [folwark](https://adamzorib.github.io/czarne/slownik.html#folwark). Chłopi mieli tylko dwie włóki. [8](https://www.digitale-sammlungen.de/de/view/bsb11523037?page=150) Z czasem zakon dokupił resztę wsi. Z jego majątku i murów powstało później chojnickie gimnazjum. [6](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n8/mode/1up)
 
 ### Droga po siano
 
@@ -70,13 +70,15 @@ Wieś nie miała dobrych łąk. Po siano jeździło się przez cudze pola aż po
 
 Po rozbiorze i likwidacji zakonu wieś przejął król Prus. W 1789 roku było tu szesnaście domów i folwark w wieczystej dzierżawie. [10](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=298) W 1829 roku wydzierżawiano prawo do polowania na tutejszych polach. Licytacja odbywała się w Człuchowie, w gospodzie „Pod Komturem”, o czwartej po południu. [11](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=537)
 
-Uczyli tu Joseph Esch, zatwierdzony na stałe w 1834 roku, i Johann Schulz, przyjęty dwa lata później na trzyletnią próbę. [13](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=264) [12](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=413) W 1848 roku maturę w Chojnicach zdał Johann Esch, urodzony w Nieżywięciu. Osiemnaście lat później był sędzią powiatowym. [82](https://archive.org/details/kpbc.umk.pl.544_konitz_jahresberichtuber_1848_001_212473/page/n41) [83](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n32) W 1865 roku zdał ją Eduard Schulz z Nieżywięcia. Szedł do seminarium w Pelplinie. [15](https://archive.org/details/kpbc.umk.pl.559_konitz_jahresberichtuber_1865_001_213440) Czy byli synami tych nauczycieli, źródła nie mówią.
-
 ### Książka z Królewca
 
-W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Niesewanz”, czyli szkoła wiejska w Nieżywięciu. [86](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) Czego uczyło się z niej dziecko, które dopiero składało litery, nie wiemy.
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Niesewanz”, czyli szkoła wiejska w Nieżywięciu. [86](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36)
 
 Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [86](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
+### Nauczyciele i maturzyści
+
+W Nieżywięciu uczyli Joseph Esch, zatwierdzony na stałe w 1834 roku, i Johann Schulz, przyjęty dwa lata później na trzyletnią próbę. [13](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=264) [12](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=413) W 1848 roku maturę w Chojnicach zdał Johann Esch, urodzony w Nieżywięciu. Osiemnaście lat później był sędzią powiatowym. [82](https://archive.org/details/kpbc.umk.pl.544_konitz_jahresberichtuber_1848_001_212473/page/n41) [83](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n32) W 1865 roku zdał ją Eduard Schulz z Nieżywięcia. Szedł do seminarium w Pelplinie. [15](https://archive.org/details/kpbc.umk.pl.559_konitz_jahresberichtuber_1865_001_213440) Czy byli synami tych nauczycieli, źródła nie mówią.
 
 ### Goździki na pagórkach
 
@@ -108,7 +110,7 @@ Ogłoszenie sądu w Chojnicach z 7 czerwca 1860 roku. [108](https://www.deuts
 
 ## 1871–1918 · Butelki na szczęście
 
-### 546 osób
+### Wieś bez własnego kościoła
 
 W 1871 roku wieś miała 74 domy i 546 mieszkańców. [19](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Większość była katolikami, ale swojego kościoła nie było. Katolicy i ewangelicy jeździli do Chojnic. [20](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174)
 
@@ -116,7 +118,11 @@ W 1871 roku wieś miała 74 domy i 546 mieszkańców. [19](https://www.digita
 
 Niesewanz w spisie z 1 grudnia 1871 roku, numer 63. [19](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
-W 1887 roku do szkoły chodziło 136 dzieci. Uczyli je Johann Karau i Benno Bartsch. [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) Trzy lata później zbudowano nową, na 150 miejsc. Kosztowała 13 304 marki, o ponad pięć tysięcy mniej, niż zaplanowano. [26](https://www.digitale-sammlungen.de/de/view/bsb11452633?page=384) W 1887 roku szkoła była katolicka. [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) W wykazie z listopada 1900 roku przy wsi wpisano już oba wyznania. Posady nauczycieli były nadal dwie. [96](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
+### Nowa szkoła
+
+W 1887 roku do szkoły chodziło 136 dzieci. Szkoła była katolicka, a uczyli w niej Johann Karau i Benno Bartsch. [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) Trzy lata później zbudowano nową, na 150 miejsc. Kosztowała 13 304 marki, o ponad pięć tysięcy mniej, niż zaplanowano. [26](https://www.digitale-sammlungen.de/de/view/bsb11452633?page=384) W wykazie z listopada 1900 roku przy wsi wpisano już oba wyznania. Posady nauczycieli były nadal dwie. [96](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
+
+### Przyszyty nos
 
 We wrześniu 1887 roku mieszkaniec wybudowań Rychnów odwoził brata do Nieżywięcia. W tutejszej karczmie ktoś odgryzł mu nos, pewnie w bójce. W Chojnicach doktor Strowitzki przyszył go z powrotem. [25](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_217_153197)
 
@@ -136,6 +142,16 @@ Komisja parlamentu zaproponowała uznać wybór za ważny. O okręgach chciała
 
 Skarżono się już jesienią 1876 roku, ale na co innego. Nieżywięć miał wtedy głosować w dalekiej Polnicy. Autor skargi uważał, że powinien głosować razem z pobliskim Brzeźnem. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FE6XEBC4TZZRVY4JJV4CRWIH7MN3P2DU?issuepage=1) Więcej o tym jest w [kronice Polnicy](https://adamzorib.github.io/polnica/#okreg1876).
 
+### Albert Will i puste butelki
+
+We wrześniu 1893 roku karczmarz Albert Will oskarżył trzech młodych ludzi, że ukradli mu puste butelki po piwie. Butelki poszły na Polterabend, wieczór przed weselem, kiedy tłucze się szkło. Zapłacili za nie, żeby nie było sprawy. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_055_257546/page/n4/mode/1up)
+
+Sprawa jednak była. W grudniu Will przysiągł przed sądem w Człuchowie, że pieniędzy nie dostał. W marcu 1896 roku to on stanął przed sądem, za fałszywą przysięgę. Przysięgli uznali, że zrobił to nieumyślnie. Dostał dziewięć miesięcy więzienia. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_055_257546/page/n4/mode/1up)
+
+![Karczmarz przed sądem przysięgłych](assets/1896butelki.webp)
+
+Notatka z 3 marca 1896 roku o Albercie Willu i butelkach. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_055_257546/page/n4/mode/1up)
+
 ### Pięćset marek za wzorowe gospodarstwo
 
 Latem 1894 roku przełożonym gminy był Johann Landmesser. Miał wzorowe gospodarstwo. Wędrowny instruktor związku rolników z Prus Zachodnich obiecał mu za nie pięćset marek nagrody. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_177_247429/page/n1) Tak samo nazywał się gospodarz, który po wypadku z 1863 roku nie wpuścił do domu Caroline Weylandt. [16](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612790/page/n2/mode/1up) Czy to ten sam człowiek, nie wiemy.
@@ -147,16 +163,6 @@ W czwartek 6 czerwca 1895 roku w [Człuchowie](https://adamzorib.github.io/czl
 ### Stacja na siedem miesięcy
 
 1 października 1895 roku na linii z Chojnic do Człuchowa otwarto przystanek „Niesewanz”. [27](https://www.digitale-sammlungen.de/de/view/bsb11575921?page=649) 1 maja następnego roku zmienił nazwę na „Dt. Briesen”, dziś Brzeźno. [28](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=162) Najpewniej słusznie. Stacja z mapy stoi pod Brzeźnem, trzy kilometry od Nieżywięcia. [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
-
-### Albert Will i puste butelki
-
-We wrześniu 1893 roku karczmarz Albert Will oskarżył trzech młodych ludzi, że ukradli mu puste butelki po piwie. Butelki poszły na Polterabend, wieczór przed weselem, kiedy tłucze się szkło. Zapłacili za nie, żeby nie było sprawy. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_055_257546/page/n4/mode/1up)
-
-Sprawa jednak była. W grudniu Will przysiągł przed sądem w Człuchowie, że pieniędzy nie dostał. W marcu 1896 roku to on stanął przed sądem, za fałszywą przysięgę. Przysięgli uznali, że zrobił to nieumyślnie. Dostał dziewięć miesięcy więzienia. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_055_257546/page/n4/mode/1up)
-
-![Karczmarz przed sądem przysięgłych](assets/1896butelki.webp)
-
-Notatka z 3 marca 1896 roku o Albercie Willu i butelkach. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_055_257546/page/n4/mode/1up)
 
 ### Rada dla A. M.
 
@@ -208,6 +214,12 @@ W 1934 roku zapisano żart o kimś, kto nigdy nie był w wojsku: „Był żo
 
 W czerwcu 1913 roku gazeta podała, że Nieżywięć dostał 150 marek na sikawkę, czyli pompę do gaszenia pożarów. Pieniądze dała kasa ubezpieczeń od ognia w Gdańsku. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_131_168377/page/n7) W 1936 roku strażacy ze wsi pojechali gasić ogień nawet za granicę. [55](https://polona.pl/preview/3aa8460c-9383-4125-b866-b6d4f2bf2990)
 
+### Noworoczna baba
+
+Przed pierwszą wojną światową w Nowy Rok o świcie chodził od domu do domu chłopak przebrany za staruszkę. Mówił wierszyk: „Stara, młoda noworoczna baba znowu tu jest! Ja, ja! Ja będę się modlić, a ty będziesz śpiewać, aż cały dom zadźwięczy”. Gospodarz dawał mu pieniądze i chłopak szedł dalej. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.6561192)
+
+W noc noworoczną drzewa owocowe owijano w Nieżywięciu słomą. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.6561192)
+
 ### Świnia na szczęście
 
 W marcu 1914 roku gazeta napisała, że piekarz Maschke z Nieżywięcia ma „świnię na szczęście”. W ostatnim miocie urodziła dziewiętnaście prosiąt. [90](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_077_168626/page/n1)
@@ -216,9 +228,11 @@ W marcu 1914 roku gazeta napisała, że piekarz Maschke z Nieżywięcia ma �
 
 Po polsku: świnia na szczęście. Nieżywięć nazywał się po niemiecku Niesewanz. [90](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_077_168626/page/n1)
 
-### Koń Warnkego
+### Listy strat
 
-W 1914 roku zaczęła się prawdziwa wojna. Na listach strat jest 76 ludzi stąd, 22 oznaczono jako zabitych. [36](https://doi.org/10.5281/zenodo.18330751)
+W czasie pierwszej wojny światowej drukowano listy strat, z nazwiskami rannych, zaginionych i zabitych. Jest na nich 76 ludzi stąd, 22 oznaczono jako zabitych. [36](https://doi.org/10.5281/zenodo.18330751)
+
+### Koń Warnkego
 
 W nocy na 7 kwietnia 1916 roku z majątku Warnkego zniknęły dwa czarne konie, klacz i trzyletni źrebak, żółta bryczka i dwie nowe uprzęże okute srebrem. Ponad pięć tygodni później jednego z koni znaleziono daleko stąd, na kępie pod Schöneich, dziś Szynych koło Grudziądza. [74](https://pl.wikipedia.org/wiki/Szynych) Rozpoznano go dzięki ogłoszeniu w gazecie. Gospodarz z Pniewitten, dziś Pniewite, zauważył podobnego konia u karczmarza Bluma. Blum tłumaczył, że kupił go na targu. Gdy żandarm przyszedł po konia, już go tam nie było. Warnke poznał konia po bliźnie na piersi. [35](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_183_170488/page/n4/mode/1up)
 
@@ -272,9 +286,9 @@ Relacja z rajdu w gazecie z Karlsruhe, 5 września 1926 roku. W pierwszym w
 
 Koło Nieżywięcia sprawdzano paszporty. Czekał tam Polski Automobilklub, który „serdecznie powitał i ugościł uczestników”. Kontrola przeszła bez żadnych trudności. Gorzej było z drogą. Przez cały dzień zawodnikom przeszkadzał ogromny kurz i prawie każdy złapał gumę. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BGO7QTCX66SDFEDLJSH2G5IAUL2SEXIB?issuepage=12)
 
-### Adres przy szosie
+### Urząd celny przy szosie
 
-Przy szosie stanął urząd celny. Po drugiej stronie granicy, we Władysławku, był polski. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2371_Konitz_1940_uniberk_C056992632.jpg) [48](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS003791_1931_011) Od kwietnia do września 1933 roku z paszportem można było przejść od siódmej rano do północy, a z przepustką do ósmej wieczorem. [53](https://polona.pl/preview/1d1b0c9f-9e25-40f2-83c1-2818cd8b9b30) We wsi mieszkali dwaj żandarmi, Goertz i Berger. Dzwoniło się do nich przez urząd celny. [46](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/161/)
+Przy szosie stanął urząd celny. Po drugiej stronie granicy, we Władysławku, był polski. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2371_Konitz_1940_uniberk_C056992632.jpg) [48](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS003791_1931_011) W 1928 roku we wsi mieszkali dwaj żandarmi, Goertz i Berger. Dzwoniło się do nich przez urząd celny. [46](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/161/) Od kwietnia do września 1933 roku z paszportem można było przejść od siódmej rano do północy, a z przepustką do ósmej wieczorem. [53](https://polona.pl/preview/1d1b0c9f-9e25-40f2-83c1-2818cd8b9b30)
 
 Na strychu w Człuchowie znaleziono po latach film. Widać było na nim, jak na tutejszym przejściu witają ministra Rzeszy Fricka. Taśma zaginęła. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82054)
 
@@ -282,23 +296,19 @@ Na strychu w Człuchowie znaleziono po latach film. Widać było na nim, jak na
 
 „Landzollamt Niesewanz” i dwa posterunki w kalendarzu powiatowym. [46](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/161/)
 
-W 1927 roku szkoła miała 81 dzieci i dwóch nauczycieli, katolika i ewangelika. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
-
 ![Dwa urzędy przy jednej szosie](assets/mapaszosa.webp)
 
 Dawna granica jest nadal wydrukowana. Po obu jej stronach budynki celne, w prawo Chojnice. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2371_Konitz_1940_uniberk_C056992632.jpg)
+
+### Szkoła w 1927 roku
+
+W 1927 roku szkoła miała 81 dzieci i dwóch nauczycieli, katolika i ewangelika. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
 ### Na przejeździe pod Człuchowem
 
 W piątek 9 września 1927 roku, około wpół do trzeciej po południu, autobus z pięcioma osobami wjechał na przejazd kolejowy przy szosie do Chojnic, niedaleko Człuchowa. Uderzył w niego pociąg osobowy z Miastka. Na miejscu zginął niemiecki urzędnik policji granicznej z Nieżywięcia. Dwaj polscy urzędnicy starostwa w Chojnicach byli ciężko ranni. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RTO7J3JKPHKEYAUUYYCBKC7VVN2MYG3A?issuepage=3) [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5YJYNNY6H3BZWYZEXNPKA3UEASC2PAMU?issuepage=2) Jeden z nich, jak podała inna gazeta, zmarł w szpitalu. Napisała też, że przejazd nie miał zapór. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5LMK52LLWBNZBVHAJOMB6NRS6IWD7KPK?issuepage=8)
 
 Kierowca, Polak, był lżej ranny. Zatrzymano go do czasu wyjaśnienia, kto zawinił. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RTO7J3JKPHKEYAUUYYCBKC7VVN2MYG3A?issuepage=3) Co ustalono, nie wiemy. Gazety nie piszą też, po co urzędnicy z obu stron granicy jechali razem.
-
-### Noworoczna baba
-
-Przed pierwszą wojną światową w Nowy Rok o świcie chodził od domu do domu chłopak przebrany za staruszkę. Mówił wierszyk: „Stara, młoda noworoczna baba znowu tu jest! Ja, ja! Ja będę się modlić, a ty będziesz śpiewać, aż cały dom zadźwięczy”. Gospodarz dawał mu pieniądze i chłopak szedł dalej. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.6561192)
-
-W noc noworoczną drzewa owocowe owijano w Nieżywięciu słomą. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.6561192)
 
 ### Zaklęcia w kalendarzu
 
@@ -310,7 +320,7 @@ Na różę, chorobę skóry, mówiła: „Ma zniknąć jak rosa na trawie, jak u
 
 W marcu 1931 roku polska gazeta napisała o nowej organizacji w powiatach człuchowskim i złotowskim. Nazwała ją bojówką i powołała się na wiadomość z pogranicza. Organizacja miała się nazywać „Heimwehr”, czyli obrona ojczyzny, i pilnować granicy. Pięćdziesięciu członków miało pojechać na szkolenie do Szczecina i do [Czarnego](https://adamzorib.github.io/czarne/miasto/). Wiosną mieli kopać okopy sześć kilometrów od granicy. W całym powiecie kierował nimi, jak podała gazeta, żandarm Dahn z Nieżywięcia. [134](https://archive.org/details/kpbc.umk.pl.publikacja31059_190931/page/n1) Niemieckiego potwierdzenia nie znamy. Czy okopy naprawdę powstały, też nie wiemy.
 
-### Skowronki przy szlabanie
+### Rajdy przez granicę
 
 W latach trzydziestych przez przejście jechały do Prus Wschodnich wielkie rajdy samochodów i motocykli. W piątek 25 sierpnia 1933 roku do wieczora przejechało tędy ponad trzysta pojazdów. Była to jazda propagandowa. Urządził ją Funk, sekretarz stanu w ministerstwie propagandy. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6CMMSBCYTB5A4YSLMSETLNMBHYF5AFIS?issuepage=1) Jechał też oddział zmotoryzowany partii nazistowskiej z Dortmundu. W Człuchowie wszyscy przebrali się z brunatnych mundurów w zwykłe ubrania i zdjęli ozdoby z aut. W Nieżywięciu czekali pół godziny, aż podniesie się szlaban. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VURDB6EX3FGKR4RK6GAXS6TILH2C2TZP?issuepage=2) Dalej autor pisze o Polsce z pogardą i chce tej ziemi dla Niemiec.
 
@@ -318,7 +328,7 @@ W kwietniu 1935 roku na podobny rajd jechał dziennikarz z Hamburga. Gdy ucic
 
 Wszystkie te teksty pisano dla gazet, którymi kierowali naziści.
 
-### „Bardzo wesołe widowisko”
+### Koń na odprawie celnej
 
 Pod koniec lutego 1936 roku trzej rolnicy z polskiej strony, z Chojnic, Charzyków i Chojniczek, wracali z targu w Człuchowie. Nie sprzedali seradeli. Niemiecka policja zatrzymała ich pod zarzutem przemytu pieniędzy. Na odprawie celnej jednemu spłoszył się koń. Właściciel ostro poganiał go batem i „szczęśliwie »lądował« na polskiej stronie”. Dwaj pozostali trafili do aresztu. [54](https://polona.pl/preview/111b28fe-7a30-4540-b292-7f99e3a6874e)
 
@@ -326,7 +336,7 @@ Pod koniec lutego 1936 roku trzej rolnicy z polskiej strony, z Chojnic, Charz
 
 Koń na odprawie celnej. „Pielgrzym” z 5 marca. [54](https://polona.pl/preview/111b28fe-7a30-4540-b292-7f99e3a6874e)
 
-### Ogień nie pyta o paszport
+### Strażacy z obu stron granicy
 
 W maju 1932 roku piorun uderzył w stodołę Borkenhagena. Gasiła też straż z Chojnic, z drugiego państwa. [52](https://polona.pl/preview/f50f82d7-cc72-4202-ae8f-ce532e5d371e) We wrześniu 1936 roku paliło się po polskiej stronie, we Władysławku. Wtedy przyjechali strażacy z Człuchowa, Nieżywięcia i Brzeźna. Strażakom z Chojnic zepsuł się samochód, a straż z Chojniczek „błądziła po terytorium niemieckim”. [55](https://polona.pl/preview/3aa8460c-9383-4125-b866-b6d4f2bf2990)
 
@@ -364,27 +374,29 @@ W 1939 roku mieszkało tu 476 osób. [75](https://www.eirenicon.com/rademache
 
 Wieś leży w lewym dolnym rogu, na dole Chojnice. Zdjęcie: autor nieznany, Bundesarchiv, Bild 196-02271, CC BY-SA 3.0 de, Wikimedia Commons. [58](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_196-02271,_Niesewanz.jpg)
 
+### Koniec wojny
+
 Co działo się we wsi, kiedy w 1945 roku przyszedł front, nie wiemy. Nie znaleźliśmy żadnej relacji. W sąsiednich [Rychnowach](https://adamzorib.github.io/rychnowy/) wojska radzieckie były 26 lutego. [131](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html) Na powojennej liście zaginionych jest rolnik Felix Otto, 48 lat. Nazwę wsi wydrukowano jako „Nissewanz”, ale to najpewniej Niesewanz, czyli Nieżywięć. Służył w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny. Ślad po nim urywa się w lutym 1945 roku w Szczecinku. [81](https://archive.org/details/vc-vermiss/page/n4)
 
 ## Od 1945 · Najlepsza orka
 
-### Sto dwadzieścia metrów
+### Stacja benzynowa przy szosie
 
 Na początku 1947 roku dziennik urzędowy ze Szczecina drukował wykazy przedsiębiorstw, które przechodziły na własność państwa. Właściciele mogli w ciągu trzydziestu dni zgłosić sprzeciw. [135](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up) Jest tam stacja benzynowa Maxa Fiebelkorna. Stała przy szosie chojnickiej, „w odległości 120 m od gr. Nieżywiec”. [135](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up) Skrót „gr.” może znaczyć granicę albo gromadę, czyli wieś. Dokładnego miejsca nie znamy.
+
+### Harcerze obrzuceni kamieniami
+
+Latem 1947 roku przez okolicę wędrowali harcerze z [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). Szli dwa tygodnie, bez namiotów i pieniędzy, z jednym dużym garnkiem. Na jedzenie zarabiali pracą i śpiewem po podwórzach. 27 sierpnia zrobili sobie zdjęcie pod czołgiem na rynku w Chojnicach. Potem ruszyli w stronę Człuchowa. „W okolicach Nieżywięcia zostaliśmy zaatakowani przez młodzież”, wspominał drużynowy. Szedł ostatni, żeby osłaniać chłopców, i dostał kamieniem. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
 
 ### 54 rodziny
 
 We wrześniu 1947 roku mieszkało w Nieżywięciu 47 rodzin polskich i siedem ukraińskich, wysiedlonych w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [60](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
-### Kamienie
-
-Latem 1947 roku przez okolicę wędrowali harcerze z [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). Szli dwa tygodnie, bez namiotów i pieniędzy, z jednym dużym garnkiem. Na jedzenie zarabiali pracą i śpiewem po podwórzach. 27 sierpnia zrobili sobie zdjęcie pod czołgiem na rynku w Chojnicach. Potem ruszyli w stronę Człuchowa. „W okolicach Nieżywięcia zostaliśmy zaatakowani przez młodzież”, wspominał drużynowy. Szedł ostatni, żeby osłaniać chłopców, i dostał kamieniem. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
-
-### Raz tu, raz tam
+### Dwie gromady
 
 Jesienią 1954 roku wieś trafiła do [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada) [Rychnowy](https://adamzorib.github.io/rychnowy/), razem z [Brzeźnem](https://adamzorib.github.io/brzezno/). [97](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) Z końcem 1961 roku gromadę zniesiono. Odtąd wieś należała do gromady [Człuchów](https://adamzorib.github.io/czluchow/). [98](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc)
 
-### Paski klinowe
+### Państwowe gospodarstwo
 
 We wsi powstało [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr). W 1965 roku tutejsi kombajniści zajęli trzecie miejsce w województwie. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66033) W 1968 roku gazeta podała, że gospodarstwo miało ponad milion złotych dochodu. W całym powiecie były wtedy trzy takie PGR-y. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68664) W sierpniu 1972 roku osiem kombajnów miało skosić 1200 hektarów. Na próbę ruszyły wszystkie. Pękły paski klinowe, a o nowe było trudno. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71957)
 
@@ -402,21 +414,21 @@ W grudniu 1985 roku zakłady zbożowe szukały ludzi do przebudowy obór. Trze
 
 ### Boisko
 
-W maju 2000 roku otwarto we wsi boisko piłkarskie. Poświęcił je ksiądz z Chojnic. Potem był festyn. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59859)
+W maju 2000 roku otwarto we wsi boisko piłkarskie. Poświęcił je ksiądz z Chojnic. Potem był festyn. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59859) W październiku 2009 roku wieś zapraszała tu na Święto Pieczonego Ziemniaka. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82458)
 
-### „To już peryferia”
+### Wieś bez autobusu
 
 W lutym 2002 roku gazeta zapytała mieszkańców Nieżywięcia, jak im się żyje. „Do wsi nie dojeżdża już żaden autobus. To już peryferia”, usłyszała. Szkołę zlikwidowano, a autobus szkolny jeździł tylko do Rychnów. Sklepikarz mówił, że ludzie biorą więcej „na zeszyt”, czyli na kredyt. Latem było trochę lepiej, bo dało się dorobić na jagodach i grzybach. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391)
 
 Sołtys czekał na kanalizację. Zastanawiał się, czy nie prościej podłączyć wieś do Chojnic, bo to tylko pięć kilometrów. Narzekał też na niebezpieczny wyjazd. „Ludzie, gdy wyjeżdżają ze wsi, modlą się, by szczęśliwie wjechać na główną drogę”. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391)
 
-### Koło
+### Rajd terenówek
 
 Jesienią 2002 roku przez Nieżywięć jechały samochody terenowe. Była to przedostatnia runda mistrzostw Polski. Od jednego auta odpadło koło. „Na szczęście nie uderzyło w żadnego widza”, napisała gazeta. Uszkodziło tylko zderzak innego samochodu. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67424) Terenówki jeździły tu w rajdzie już dwa lata wcześniej. [102](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59943)
 
 ### Pocisk w ziemniakach
 
-W czerwcu 2004 roku na polu, między rzędami ziemniaków, stał kilka dni pocisk artyleryjski. Czekał na saperów z Tczewa. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78236) Pięć lat później wieś zapraszała na boisko na Święto Pieczonego Ziemniaka. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82458)
+W czerwcu 2004 roku na polu, między rzędami ziemniaków, stał kilka dni pocisk artyleryjski. Czekał na saperów z Tczewa. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78236)
 
 ### Nowe działki i rury
 
@@ -430,7 +442,7 @@ Dawna droga z Berlina do Królewca ma teraz obwodnicę. Odcinek ze wsi do Chojn
 
 ### Wieś dziś
 
-W 2002 roku mieszkało tu 378 osób, w 2021 roku już 580. [76](https://www.polskawliczbach.pl/wies_Niezywiec_pomorskie) Gmina liczy tylko zameldowanych na stałe. W 2021 roku było ich 545, a w 2025 roku 642. Żadnej innej wsi w gminie nie przybyło w tym czasie tylu ludzi. [80](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) To więcej niż w 1939 roku. Większość wsi z naszego portalu ma dziś [mniej mieszkańców niż wtedy](https://adamzorib.github.io/czarne/mieszkancy.html). [77](https://adamzorib.github.io/czarne/mieszkancy.html) Nieżywięciowi pomogły najpewniej nowe działki. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74548) W 2007 roku gmina je sprzedawała. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273)
+W 2002 roku mieszkało tu 378 osób, w 2021 roku już 580. [76](https://www.polskawliczbach.pl/wies_Niezywiec_pomorskie) Gmina liczy tylko zameldowanych na stałe. W 2021 roku było ich 545, a w 2025 roku 642. Żadnej innej wsi w gminie nie przybyło w tym czasie tylu ludzi. [80](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) Mieszka tu więcej ludzi niż w 1939 roku. Większość wsi z naszego portalu ma dziś [mniej mieszkańców niż wtedy](https://adamzorib.github.io/czarne/mieszkancy.html). [77](https://adamzorib.github.io/czarne/mieszkancy.html) Nieżywięciowi pomogły najpewniej nowe działki. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74548) W 2007 roku gmina je sprzedawała. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273)
 
 ### Skąd ta nazwa?
 
@@ -458,8 +470,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1823** — Szkoła w Nieżywięciu zamawia kronikę wydaną w Królewcu. [86](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36)
 
-**5 VIII 1829** — Licytacja prawa do polowania w gospodzie „Pod Komturem”. [11](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=537)
-
 **1834** — Joseph Esch zostaje nauczycielem na stałe. [13](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=264)
 
 **VI 1860** — Sąd zapowiada licytację ziemi i cegielni Kohlwesa. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/57DESW7I7LUJEYUDSLLPQNTZZ3ZCAFJI?issuepage=10)
@@ -478,19 +488,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2 XII 1890** — Wieś głosuje w dwa razy mniejszym Brzeźnie. [91](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=900)
 
-**21 VII 1891** — Gazeta w Duisburgu ćwiczy język na nazwie wsi. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3U7B5OZ4GOU3XQJVDJIV5MNL2QQMITEM?issuepage=7)
-
 **IX 1893** — Karczmarz Will oskarża trzech młodych o kradzież butelek. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_055_257546/page/n4/mode/1up)
-
-**6 VI 1895** — Nagroda dla Warnkego za źrebię na pokazie w Człuchowie. [128](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_133_257374)
 
 **1 X 1895** — Otwarcie przystanku „Niesewanz”. [27](https://www.digitale-sammlungen.de/de/view/bsb11575921?page=649)
 
 **3 III 1896** — Will dostaje dziewięć miesięcy za fałszywą przysięgę. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_055_257546/page/n4/mode/1up)
 
 **1 V 1896** — Przystanek zmienia nazwę na „Dt. Briesen”. [28](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=162)
-
-**18 XI 1896** — Berlińska gazeta radzi komuś ze wsi system Neu-Stolze. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z2U4BELMLI4BDAJJWFKJOG6F3P3Q6NSC?issuepage=7)
 
 **13 IX 1897** — Dwaj gospodarze znajdują pusty wóz pocztowy. [30](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72238059/page/n1/mode/1up)
 
@@ -508,7 +512,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1913** — 150 marek na sikawkę dla wsi. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_131_168377/page/n7)
 
-**III 1914** — Świnia piekarza Maschkego ma dziewiętnaście prosiąt. [90](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_077_168626/page/n1)
+**1914–1919** — Listy strat z wojny. Jest na nich 76 ludzi z Nieżywięcia. [36](https://doi.org/10.5281/zenodo.18330751)
 
 **7 IV 1916** — Z majątku Warnkego znikają dwa konie. [35](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_183_170488/page/n4/mode/1up)
 
@@ -538,8 +542,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VIII 1933** — Ponad trzysta pojazdów rajdu przejeżdża przez granicę do wieczora. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6CMMSBCYTB5A4YSLMSETLNMBHYF5AFIS?issuepage=1)
 
-**IV 1935** — Dziennikarz słyszy przy szlabanie skowronki. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZXXMBPP7C3Z7RIT62R6JDF3AXDCLTS2G?issuepage=1)
-
 **II 1936** — Spłoszony koń ucieka przez granicę razem z gospodarzem. [54](https://polona.pl/preview/111b28fe-7a30-4540-b292-7f99e3a6874e)
 
 **IX 1936** — Niemieccy strażacy gaszą pożar we Władysławku. [55](https://polona.pl/preview/3aa8460c-9383-4125-b866-b6d4f2bf2990)
@@ -548,11 +550,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 1937** — Polscy strażacy gaszą pożar u Brüggmanna. [56](https://polona.pl/preview/a50d7163-2f1c-4423-b70f-13059daee9bd)
 
-**X 1937** — Gazeta pisze o dwóch rowerach porzuconych przy granicy. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74354176/page/n4)
-
 **VII 1939** — Niemieckich dziennikarzy obwozi się wzdłuż granicy. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4J4YHQXSOMT4A2WGRGTAOIDENOP33TJD?issuepage=2)
 
 **X 1940** — Zdjęcie okolicy z samolotu. [58](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_196-02271,_Niesewanz.jpg)
+
+**26 II 1945** — Wojska radzieckie są w sąsiednich Rychnowach. [131](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html)
 
 **29 III 1947** — Stacja benzynowa Fiebelkorna na wykazie przedsiębiorstw, które przejmuje państwo. [135](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up)
 
@@ -561,6 +563,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **14 IX 1947** — 47 rodzin polskich i siedem ukraińskich. [60](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
 **5 X 1954** — Uchwała o gromadzie Rychnowy, w niej Nieżywięć. [97](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+
+**1961** — Koniec gromady Rychnowy. Wieś przechodzi do gromady Człuchów. [98](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc)
 
 **1965** — Kombajniści PGR trzeci w województwie. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66033)
 
@@ -578,15 +582,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **22 II 2002** — Mieszkańcy mówią gazecie, że do wsi nie dojeżdża już żaden autobus. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391)
 
-**X 2002** — Gazeta pisze o rajdzie terenówek w Nieżywięciu. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67424)
-
 **30 X 2003** — Rada gminy uchwala plan dla Nieżywięcia. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470)
 
 **VI 2004** — Saperzy zabierają pocisk spomiędzy ziemniaków. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78236)
 
 **XII 2007** — Kanalizacja jest gotowa. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273)
-
-**4 X 2009** — Święto Pieczonego Ziemniaka. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82458)
 
 **I 2010** — Stara szosa jest już drogą gminną. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603)
 
