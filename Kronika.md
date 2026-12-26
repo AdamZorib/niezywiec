@@ -26,7 +26,7 @@ Daniny były małe. „Ponieważ rola jest tam licha”, wielki mistrz brał z 
 
 Ludzie byli tu dużo wcześniej. Około 1900 roku gospodarz Franz Sieg z Chojniczek natrafił przy pracy w polu na skarb z brązu: trzy siekierki, duże obręcze i bransolety. Leżały 25 centymetrów pod ziemią, na zachód od drogi do Nieżywięcia, jeszcze na polach Chojniczek. [3](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=419)
 
-W samym Nieżywięciu archeolodzy zapisali tylko trzy miejsca. Żadne nie jest starsze od późnego średniowiecza. [79](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) Sąsiednie Rychnowy mają ich trzynaście, a [Brzeźno](https://adamzorib.github.io/brzezno/) dziesięć, także dużo starsze. Może tu naprawdę zaczęło się od Krzyżaków, a może nikt nie szukał dokładnie.
+W samym Nieżywięciu archeolodzy zapisali tylko trzy miejsca. Żadne nie jest starsze od późnego średniowiecza. [79](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) Sąsiednie Rychnowy mają ich trzynaście, a Brzeźno dziesięć, także dużo starsze. Może tu naprawdę zaczęło się od Krzyżaków, a może nikt nie szukał dokładnie.
 
 ## 1454–1772 · Panowie, pięści i jezuici
 
@@ -113,6 +113,12 @@ Niesewanz w spisie z 1 grudnia 1871 roku, numer 63. [19](https://www.digitale
 W 1887 roku do szkoły chodziło 136 dzieci. Uczyli je Johann Karau i Benno Bartsch. [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) Trzy lata później zbudowano nową, na 150 miejsc. Kosztowała 13 304 marki, o ponad pięć tysięcy mniej, niż zaplanowano. [26](https://www.digitale-sammlungen.de/de/view/bsb11452633?page=384)
 
 We wrześniu 1887 roku mieszkaniec wybudowań Rychnów odwoził brata do Nieżywięcia. W tutejszej karczmie ktoś odgryzł mu nos, pewnie w bójce. W Chojnicach doktor Strowitzki przyszył go z powrotem. [25](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_217_153197)
+
+### Na wybory do mniejszej wsi
+
+2 grudnia 1890 roku wybierano posła do parlamentu w Berlinie. Nieżywięć miał 580 mieszkańców, ale głosować trzeba było w Brzeźnie, które miało 302. Ksiądz Welnitz z [Przechlewa](https://adamzorib.github.io/przechlewo/) i inni poskarżyli się na to po wyborach. Ich kandydat, liberał, przegrał. Chcieli lokalu w Nieżywięciu albo osobnego okręgu dla każdej z obu wsi. [91](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=900)
+
+Komisja parlamentu zaproponowała uznać wybór za ważny. O okręgach chciała tylko zawiadomić rząd pruski. [91](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=900) Co było dalej, nie wiemy. Po wyborach w 1898 roku lokal w Brzeźnie zaskarżono jeszcze raz. Pisze o tym [kronika tej wsi](https://adamzorib.github.io/brzezno/#wybory).
 
 ### Pięćset marek za wzorowe gospodarstwo
 
@@ -327,6 +333,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 XII 1871** — Spis: 546 osób i 74 domy. [19](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
 **1890** — Wieś dostaje nową szkołę na 150 dzieci. [26](https://www.digitale-sammlungen.de/de/view/bsb11452633?page=384)
+
+**2 XII 1890** — Wieś głosuje w dwa razy mniejszym Brzeźnie. [91](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=900)
 
 **IX 1893** — Karczmarz Will oskarża trzech młodych o kradzież butelek. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_055_257546/page/n4/mode/1up)
 
@@ -819,6 +827,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 90. [„Die Presse”, Toruń, nr 77, 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_077_168626/page/n1) · DE  
    Wiadomość z Człuchowa z 29 marca: świnia piekarza Maschkego — Odczyt ze skanu · XII 2026
+
+91. [Reichstag, 8. kadencja, I sesja 1890/91, druki nr 374 i 481: sprawozdania o wyborze posła von Helldorffa, Berlin, 14 III i 6 V 1891](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=900) · DE  
+   Obraz 900: okręg wyborczy nr 65. Głosowano w Briesen (302 mieszkańców), a nie w Niesewanz (580). Obrazy 898–899: ocena i wniosek komisji z 6 V 1891, z nazwą „Deutsch-Briesen”. Obrazy 85–86: kandydaci i głosy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
