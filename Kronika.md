@@ -110,7 +110,7 @@ W 1871 roku wieś miała 74 domy i 546 mieszkańców. [19](https://www.digita
 
 Niesewanz w spisie z 1 grudnia 1871 roku, numer 63. [19](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
-W 1887 roku do szkoły chodziło 136 dzieci. Uczyli je Johann Karau i Benno Bartsch. [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) Trzy lata później zbudowano nową, na 150 miejsc. Kosztowała 13 304 marki, o ponad pięć tysięcy mniej, niż zaplanowano. [26](https://www.digitale-sammlungen.de/de/view/bsb11452633?page=384)
+W 1887 roku do szkoły chodziło 136 dzieci. Uczyli je Johann Karau i Benno Bartsch. [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) Trzy lata później zbudowano nową, na 150 miejsc. Kosztowała 13 304 marki, o ponad pięć tysięcy mniej, niż zaplanowano. [26](https://www.digitale-sammlungen.de/de/view/bsb11452633?page=384)
 
 We wrześniu 1887 roku mieszkaniec wybudowań Rychnów odwoził brata do Nieżywięcia. W tutejszej karczmie ktoś odgryzł mu nos, pewnie w bójce. W Chojnicach doktor Strowitzki przyszył go z powrotem. [25](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_217_153197)
 
@@ -158,9 +158,13 @@ Jesienią 1897 roku ktoś w biały dzień ukradł ze szkolnej sieni rower. W 
 
 W 1934 roku zapisano żart o kimś, kto nigdy nie był w wojsku: „Był żołnierzem? — Tak, w twierdzy Niesewanz przy pompie!”. [51](https://archive.org/details/dlibra.bibliotekaelblaska.pl.08.5021895)
 
+### Pieniądze na sikawkę
+
+W czerwcu 1913 roku gazeta podała, że Nieżywięć dostał 150 marek na sikawkę, czyli pompę do gaszenia pożarów. Pieniądze dała kasa ubezpieczeń od ognia w Gdańsku. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_131_168377/page/n7) W 1936 roku strażacy ze wsi pojechali gasić ogień nawet za granicę. [55](https://polona.pl/preview/3aa8460c-9383-4125-b866-b6d4f2bf2990)
+
 ### Koń Warnkego
 
-Prawdziwa wojna przyniosła listy strat. Jest na nich 76 ludzi stąd, 22 oznaczono jako zabitych. [36](https://doi.org/10.5281/zenodo.18330751)
+W 1914 roku zaczęła się prawdziwa wojna. Na listach strat jest 76 ludzi stąd, 22 oznaczono jako zabitych. [36](https://doi.org/10.5281/zenodo.18330751)
 
 W nocy na 7 kwietnia 1916 roku z majątku Warnkego zniknęły dwa czarne konie, klacz i trzyletni źrebak, żółta bryczka i dwie nowe uprzęże okute srebrem. Ponad pięć tygodni później jednego z koni znaleziono daleko stąd, na kępie pod Schöneich, dziś Szynych koło Grudziądza. [74](https://pl.wikipedia.org/wiki/Szynych) Rozpoznano go dzięki ogłoszeniu w gazecie. Gospodarz z Pniewitten, dziś Pniewite, zauważył podobnego konia u karczmarza Bluma. Blum tłumaczył, że kupił go na targu. Gdy żandarm przyszedł po konia, już go tam nie było. Warnke poznał konia po bliźnie na piersi. [35](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_183_170488/page/n4/mode/1up)
 
@@ -333,6 +337,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **V 1900** — Gazeta podaje, że zabójca przyznał się na łożu śmierci. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_105_260202/page/n2/mode/1up)
 
 **2 IX 1908** — Trzystu uczniów bawi się na polach w wojnę. [33](https://archive.org/details/kpbc.umk.pl.595_konitz_konigliches_1909_001_213333)
+
+**VI 1913** — 150 marek na sikawkę dla wsi. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_131_168377/page/n7)
 
 **7 IV 1916** — Z majątku Warnkego znikają dwa konie. [35](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_183_170488/page/n4/mode/1up)
 
@@ -610,7 +616,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Konitz, 16 IX: człowiekowi z Abbau Richnau odgryziono w Niesewanz nos; Strowitzki przyszył go z powrotem. — Tekst rozpoznany maszynowo · XII 2026
 
 26. [Zeitschrift für Bauwesen 43, 1893, wykazy statystyczne budów](https://www.digitale-sammlungen.de/de/view/bsb11452633?page=384) · DE  
-   S. 58, nr 73: szkoła w Niesewanz, budowa 1890, na 150 dzieci, kosztorys 18 420 M, wykonanie 13 304 M. — Odczyt ze skanu · XII 2026
+   S. 58, nr 73: szkoła w Niesewanz, budowa 1890, na 150 dzieci, kosztorys 18 420 M, wykonanie 13 304 M. — Odczyt ze skanu · XII 2026
 
 27. [Amtsblatt Marienwerder 1895, zawiadomienie kolei](https://www.digitale-sammlungen.de/de/view/bsb11575921?page=649) · DE  
    Od 1 X 1895 przystanek osobowy „Niesewanz” na linii Chojnice–Szczecinek. — Odczyt ze skanu · XII 2026
@@ -797,6 +803,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 88. [„Der Gesellige”, Grudziądz, nr 219, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_219_264738/page/n1) · DE  
    Wiadomość z Chojnic z 16 września: kapelusz pocztyliona i wynik sekcji — Odczyt ze skanu · XII 2026
+
+89. [„Die Presse”, Toruń, nr 131, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_131_168377/page/n7) · DE  
+   Pieniądze na sikawki dla gmin, czerwiec 1913 — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
