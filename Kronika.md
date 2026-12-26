@@ -122,7 +122,7 @@ We wrześniu 1887 roku mieszkaniec wybudowań Rychnów odwoził brata do Nieży
 
 ### Piorun
 
-W piątek 18 lipca 1890 roku wieczorem przez Pomorze i Prusy przeszły gwałtowne burze. Najpewniej wtedy piorun uderzył w Nieżywięciu w gospodarstwo i spaliło się ono w całości. W ogniu zginęło 48 owiec i 30 gęsi. [92](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81703646/page/n1) Nazwiska gospodarza gazeta nie podała.
+W piątek 18 lipca 1890 roku wieczorem przez Pomorze i Prusy przeszły gwałtowne burze. Najpewniej wtedy piorun uderzył w Nieżywięciu w gospodarstwo i spaliło się ono w całości. W ogniu zginęło 48 owiec i 30 gęsi. [92](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81703646/page/n1) Ta gazeta nie podała, do kogo należało. Inna, z Grudziądza, napisała tego samego dnia, że do gospodarza Kanthaka. [127](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_168_232211/page/n0)
 
 ![„48 Schafe und 30 Gänse”](assets/u_piorun1890.webp)
 
@@ -139,6 +139,10 @@ Skarżono się już jesienią 1876 roku, ale na co innego. Nieżywięć miał w
 ### Pięćset marek za wzorowe gospodarstwo
 
 Latem 1894 roku przełożonym gminy był Johann Landmesser. Miał wzorowe gospodarstwo. Wędrowny instruktor związku rolników z Prus Zachodnich obiecał mu za nie pięćset marek nagrody. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_177_247429/page/n1) Tak samo nazywał się gospodarz, który po wypadku z 1863 roku nie wpuścił do domu Caroline Weylandt. [16](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612790/page/n2/mode/1up) Czy to ten sam człowiek, nie wiemy.
+
+### Nagroda za źrebaka
+
+W czwartek 6 czerwca 1895 roku w [Człuchowie](https://adamzorib.github.io/czluchow/) był pokaz zwierząt i maszyn rolniczych. Była piękna pogoda, a miasto przystrojono. Warnke z Nieżywięcia dostał za źrebię 75 marek nagrody. [128](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_133_257374) Najpewniej to on albo ktoś z jego rodziny stracił w 1916 roku dwa czarne konie.
 
 ### Stacja na siedem miesięcy
 
@@ -178,7 +182,7 @@ Zakończenie sprawy pocztyliona Fritza w gazecie z Grudziądza, 6 maja 1900 r
 
 ### Rower nauczyciela
 
-Jesienią 1897 roku ktoś w biały dzień ukradł ze szkolnej sieni rower. W karczmie Babylon złodziej chciał go sprzedać za czterdzieści marek. Tłumaczył, że był chory i lekarz zabronił mu jeździć. Nauczyciel M. pojechał za nim furmanką, dogonił go koło Zechlau, dziś Ciecholewy, i odebrał rower. Złodzieja aresztowano. [31](https://archive.org/details/dlibra.bibliotekaelblaska.pl.262.16494745/page/n4/mode/1up)
+Jesienią 1897 roku ktoś w biały dzień ukradł ze szkolnej sieni rower. W karczmie Babylon złodziej chciał go sprzedać za czterdzieści marek. Tłumaczył, że był chory i lekarz zabronił mu jeździć. Nauczyciel M. pojechał za nim furmanką, dogonił go koło Zechlau, dziś Ciecholewy, i odebrał rower. Złodzieja aresztowano. [31](https://archive.org/details/dlibra.bibliotekaelblaska.pl.262.16494745/page/n4/mode/1up) M. to najpewniej Mews. Wiosną tego samego roku Mews z Nieżywięcia miał w Chojnicach wykład dla nauczycieli z powiatu. Mówił, że dzieci powinny poznawać zwierzęta i rośliny na dworze, a nie uczyć się na pamięć ich podziału na grupy. [129](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_124_264493)
 
 ### Świadectwo chorej krowy
 
@@ -243,6 +247,10 @@ W 1922 roku wydano nową mapę. Nazywa się „Niesewanz” i jest prawie ca�
 Arkusz „Niesewanz”. Narysowano tylko niemiecki róg, resztę zostawiono białą. [41](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2271_(882)_Niesewanz_1922_BWNG_UL.jpg)
 
 „Do 1920 roku gospodarze mieli targ pod drzwiami”, wspominali po latach dawni mieszkańcy powiatu. [39](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) Za granicą zostały też obie chojnickie parafie, do których wieś należała. [20](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174)
+
+### Drób tylko w piątek
+
+Jesienią 1920 roku niemiecki urząd ogłosił przepis przeciw chorobom zwierząt. Drób z Polski wolno było przywozić tylko przez wyznaczone przejścia i tylko o wyznaczonej porze. Jednym z tych przejść był Nieżywięć. Można było tędy przejechać z drobiem w każdy piątek od dziesiątej do dwunastej. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6SWDZNPUDLCZIP6QVWX5VNP2IMQXI3SU?issuepage=2)
 
 ### Poczęstunek na granicy
 
@@ -342,7 +350,7 @@ W 1939 roku mieszkało tu 476 osób. [75](https://www.eirenicon.com/rademache
 
 Wieś leży w lewym dolnym rogu, na dole Chojnice. Zdjęcie: autor nieznany, Bundesarchiv, Bild 196-02271, CC BY-SA 3.0 de, Wikimedia Commons. [58](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_196-02271,_Niesewanz.jpg)
 
-Co działo się we wsi, kiedy w 1945 roku przyszedł front, nie wiemy. Nie znaleźliśmy żadnej relacji. Na powojennej liście zaginionych jest rolnik Felix Otto, 48 lat. Nazwę wsi wydrukowano jako „Nissewanz”, ale to najpewniej Niesewanz, czyli Nieżywięć. Służył w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny. Ślad po nim urywa się w lutym 1945 roku w Szczecinku. [81](https://archive.org/details/vc-vermiss/page/n4)
+Co działo się we wsi, kiedy w 1945 roku przyszedł front, nie wiemy. Nie znaleźliśmy żadnej relacji. W sąsiednich [Rychnowach](https://adamzorib.github.io/rychnowy/) wojska radzieckie były 26 lutego. [131](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html) Na powojennej liście zaginionych jest rolnik Felix Otto, 48 lat. Nazwę wsi wydrukowano jako „Nissewanz”, ale to najpewniej Niesewanz, czyli Nieżywięć. Służył w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny. Ślad po nim urywa się w lutym 1945 roku w Szczecinku. [81](https://archive.org/details/vc-vermiss/page/n4)
 
 ## Od 1945 · Najlepsza orka
 
@@ -369,6 +377,10 @@ W niedzielę 23 września 1973 roku na polach PGR odbył się wojewódzki konk
 ### Obory na zboże
 
 W grudniu 1985 roku zakłady zbożowe szukały ludzi do przebudowy obór. Trzeba było rozebrać kojce i skuć koryta. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3567) W maju 1989 roku te same zakłady przerabiały w Nieżywięciu fermę na magazyn, najpewniej właśnie te obory. Cztery gotowe pomieszczenia mieściły sześć tysięcy ton zboża. Według gazety przebudowa była rozłożona na lata. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3999)
+
+### Gotowi do strajku
+
+9 lutego 1989 roku zastrajkował zakład rolny w [Jęcznikach](https://adamzorib.github.io/jeczniki/). Ludzie chcieli wyższych płac. Zakład w Nieżywięciu należał do tego samego PGR w Człuchowie. Ogłosił pogotowie strajkowe, czyli zapowiedział, że też może przerwać pracę. O trzeciej po południu zaczęły się w Człuchowie rozmowy z dyrektorem. Po wielu godzinach podpisano porozumienie. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
 
 ### Boisko
 
@@ -452,6 +464,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 1893** — Karczmarz Will oskarża trzech młodych o kradzież butelek. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_055_257546/page/n4/mode/1up)
 
+**6 VI 1895** — Nagroda dla Warnkego za źrebię na pokazie w Człuchowie. [128](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_133_257374)
+
 **1 X 1895** — Otwarcie przystanku „Niesewanz”. [27](https://www.digitale-sammlungen.de/de/view/bsb11575921?page=649)
 
 **3 III 1896** — Will dostaje dziewięć miesięcy za fałszywą przysięgę. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_055_257546/page/n4/mode/1up)
@@ -485,6 +499,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **26 VI 1919** — Gazeta podaje, że wieś zostaje w Niemczech. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3MTA33LYWEU2WIFIORSU5CTSRYGF3ODU?issuepage=1)
 
 **1920** — Granica staje za polami wsi. [39](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau)
+
+**XI 1920** — Drób z Polski wolno wwozić przez Nieżywięć tylko w piątki. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6SWDZNPUDLCZIP6QVWX5VNP2IMQXI3SU?issuepage=2)
 
 **1922** — Wychodzi prawie biała mapa „Niesewanz”. [41](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2271_(882)_Niesewanz_1922_BWNG_UL.jpg)
 
@@ -529,6 +545,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **23 IX 1973** — Wojewódzki konkurs orki. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72770) [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72774)
 
 **XII 1985** — Zakłady zbożowe chcą przebudować obory. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3567)
+
+**II 1989** — Pogotowie strajkowe w zakładzie rolnym. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
 
 **V 1989** — Cztery przerobione pomieszczenia fermy mieszczą sześć tysięcy ton zboża. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3999)
 
@@ -1085,6 +1103,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 126. [Gladbacher Volkszeitung, 5 X 1876](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FE6XEBC4TZZRVY4JJV4CRWIH7MN3P2DU?issuepage=1) · DE  
    S. 1: skarga na okręgi wyborcze w powiecie. Gazeta katolicka. — Odczyt ze skanu · XII 2026
+
+127. [Der Gesellige, Grudziądz, nr 168, 22 VII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_168_232211/page/n0) · DE  
+   Burze koło Chojnic: spłonęło gospodarstwo Kanthaka w Nieżywięciu. — Odczyt ze skanu · XII 2026
+
+128. [Der Gesellige, Grudziądz, nr 133, 9 VI 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_133_257374) · DE  
+   Pokaz zwierząt w Człuchowie, lista nagród: Warnke z Nieżywięcia 75 marek za źrebię. — Tekst rozpoznany maszynowo · XII 2026
+
+129. [Der Gesellige, Grudziądz, nr 124, 29 V 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_124_264493) · DE  
+   Wiadomość z Chojnic z 25 maja: zebranie nauczycieli powiatu i wykład Mewsa z Nieżywięcia. — Tekst rozpoznany maszynowo · XII 2026
+
+130. [Deutscher Reichsanzeiger, 18 XI 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6SWDZNPUDLCZIP6QVWX5VNP2IMQXI3SU?issuepage=2) · DE  
+   S. 2: przepis o przywozie drobiu z Polski, przejścia i godziny. — Odczyt ze skanu · XII 2026
+
+131. [Rys historyczny – Rychnowy, strona Urzędu Gminy Człuchów](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html) · PL  
+   Szkic dziejów bez przypisów. Wojsko radzieckie w Rychnowach 26 II 1945 roku. — Odczyt strony · XII 2026
+
+132. [Głos Pomorza, nr 36, 11–12 II 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914) · PL  
+   Strajk w Jęcznikach i pogotowie strajkowe w innych zakładach PGR Człuchów, także w „Nierzywięciu”. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
