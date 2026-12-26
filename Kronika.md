@@ -100,6 +100,12 @@ Johanna Landmessera i jego brata Franza, który ją odwoził, oskarżono o por
 
 Na polach wsi przy szosie stała karczma Neuwelt, po polsku Nowy Świat. W 1868 roku mieszkało tam dwanaście osób, Żydów. [18](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n226/mode/1up) Rok później wystawiono na sprzedaż dwie sąsiednie cegielnie, tuż przy szosie. Właściciel zachęcał: gliny nie zabraknie, a zaraz zacznie się budowa kolei. [17](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603590)
 
+Jedną cegielnię w tej okolicy znamy z wcześniejszego ogłoszenia. W czerwcu 1860 roku sąd w Chojnicach zapowiedział licytację ziemi Kohlwesa, pod miastem i na polach Nieżywięcia. Razem było to około 510 mórg i czynna cegielnia z dwoma piecami. Wszystko wyceniono na 19 609 talarów. Licytację wyznaczono na 20 grudnia. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/57DESW7I7LUJEYUDSLLPQNTZZ3ZCAFJI?issuepage=10) Czy była to jedna z tamtych dwóch cegielni, nie wiemy.
+
+![Ziemia i cegielnia na licytację](assets/u_kohlwes1860.webp)
+
+Ogłoszenie sądu w Chojnicach z 7 czerwca 1860 roku. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/57DESW7I7LUJEYUDSLLPQNTZZ3ZCAFJI?issuepage=10)
+
 ## 1871–1918 · Butelki na szczęście
 
 ### 546 osób
@@ -145,6 +151,12 @@ Sprawa jednak była. W grudniu Will przysiągł przed sądem w Człuchowie, ż
 ![Karczmarz przed sądem przysięgłych](assets/1896butelki.webp)
 
 Notatka z 3 marca 1896 roku o Albercie Willu i butelkach. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_055_257546/page/n4/mode/1up)
+
+### Rada dla A. M.
+
+W listopadzie 1896 roku berlińska gazeta odpowiadała czytelnikom. Jedno zdanie było dla kogoś z Nieżywięcia: „A. M., Niesewanz. Radzimy system Neu-Stolze”. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z2U4BELMLI4BDAJJWFKJOG6F3P3Q6NSC?issuepage=7) Pytania nie wydrukowano. Najpewniej chodziło o stenografię, czyli szybkie pisanie znakami. „Neu-Stolze” to jej uproszczona odmiana. [111](https://de.wikipedia.org/wiki/Gustav_Michaelis_(Stenograf))
+
+Rok później gazeta pisała o nauczycielu M. z tej wsi, któremu ukradziono rower. Czy A. M. to on, nie wiemy.
 
 ### Pusty wóz
 
@@ -208,6 +220,8 @@ Kiedy koń wrócił, nikt go nie prowadził. Sam poszedł do stajni i stanął 
 
 W maju 1919 roku ogłoszono pierwszy projekt traktatu pokojowego. „Polsce przypada: Niesewanz, Jenznick i Steinborn”, pisał krakowski „Naprzód”. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS014415_1919_107) 10 czerwca nazwę wsi wydrukował „The New York Times”. [37](https://archive.org/details/sim_new-york-times_the-new-york-times_1919-06-10_68_22417) Skończyło się inaczej. Wieś została w Niemczech, a Chojnice od 1920 roku były w Polsce. [39](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau)
 
+26 czerwca 1919 roku berlińska gazeta opisała granicę jeszcze raz, już po zmianach: „Niesewanz zostaje przy Niemczech, Chojnice przypadają Polsce”. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3MTA33LYWEU2WIFIORSU5CTSRYGF3ODU?issuepage=1)
+
 ### Zielona kredka
 
 Na starej mapie ktoś zaznaczył nową granicę zieloną kredką. Szła szosą na północ od wsi, przy karczmach Poggenkrug i Hoffnungskrug, a potem skręcała na południe, skrajem pól. [40](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2271_Niesewanz_882_Sect_Kl._Konitz_APP_Sygn._M.top.25-770.jpg)
@@ -240,6 +254,22 @@ W 1927 roku szkoła miała 81 dzieci i dwóch nauczycieli, katolika i ewange
 
 Dawna granica jest nadal wydrukowana. Po obu jej stronach budynki celne, w prawo Chojnice. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2371_Konitz_1940_uniberk_C056992632.jpg)
 
+### Poczęstunek na granicy
+
+2 września 1926 roku niemieccy motocykliści jechali w rajdzie do Królewca. Mocniejsze maszyny ruszyły o czwartej rano z Frankfurtu nad Odrą i miały przed sobą 527 kilometrów. Słabsze startowały z Wałcza. Trzeba było przejechać przez Polskę. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BGO7QTCX66SDFEDLJSH2G5IAUL2SEXIB?issuepage=12)
+
+![Kontrola koło Nieżywięcia](assets/u_rajd1926.webp)
+
+Relacja z rajdu w gazecie z Karlsruhe, 5 września 1926 roku. W pierwszym wierszu jest „Niesewanz”, czyli Nieżywięć. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BGO7QTCX66SDFEDLJSH2G5IAUL2SEXIB?issuepage=12)
+
+Koło Nieżywięcia sprawdzano paszporty. Czekał tam Polski Automobilklub, który „serdecznie powitał i ugościł uczestników”. Kontrola przeszła bez żadnych trudności. Gorzej było z drogą. Przez cały dzień zawodnikom przeszkadzał ogromny kurz i prawie każdy złapał gumę. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BGO7QTCX66SDFEDLJSH2G5IAUL2SEXIB?issuepage=12)
+
+### Na przejeździe pod Człuchowem
+
+W piątek 9 września 1927 roku, około wpół do trzeciej po południu, autobus z pięcioma osobami wjechał na przejazd kolejowy przy szosie do Chojnic, niedaleko Człuchowa. Uderzył w niego pociąg osobowy z Miastka. Na miejscu zginął niemiecki urzędnik policji granicznej z Nieżywięcia. Dwaj polscy urzędnicy starostwa w Chojnicach byli ciężko ranni. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RTO7J3JKPHKEYAUUYYCBKC7VVN2MYG3A?issuepage=3) [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5YJYNNY6H3BZWYZEXNPKA3UEASC2PAMU?issuepage=2) Jeden z nich, jak podała inna gazeta, zmarł w szpitalu. Napisała też, że przejazd nie miał zapór. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5LMK52LLWBNZBVHAJOMB6NRS6IWD7KPK?issuepage=8)
+
+Kierowca, Polak, był lżej ranny. Zatrzymano go do czasu wyjaśnienia, kto zawinił. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RTO7J3JKPHKEYAUUYYCBKC7VVN2MYG3A?issuepage=3) Co ustalono, nie wiemy. Gazety nie piszą też, po co urzędnicy z obu stron granicy jechali razem.
+
 ### Noworoczna baba
 
 Przed pierwszą wojną światową w Nowy Rok o świcie chodził od domu do domu chłopak przebrany za staruszkę. Mówił wierszyk: „Stara, młoda noworoczna baba znowu tu jest! Ja, ja! Ja będę się modlić, a ty będziesz śpiewać, aż cały dom zadźwięczy”. Gospodarz dawał mu pieniądze i chłopak szedł dalej. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.6561192)
@@ -251,6 +281,14 @@ W noc noworoczną drzewa owocowe owijano w Nieżywięciu słomą. [50](https:/
 We wsi mieszkała Johanna Bünger. Nazywano ją „mądrą kobietą”. Leczyła zaklęciami i szukano jej pomocy także w sąsiednich wsiach. Miała ponad siedemdziesiąt lat i pamięć czasem ją zawodziła. Poprosiła więc Brunona Giersche, wnuka sąsiadów, żeby zapisał jej słowa w kalendarzu. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.04.6654376/page/n12/mode/1up)
 
 Na różę, chorobę skóry, mówiła: „Ma zniknąć jak rosa na trawie, jak umarły w grobie!”. I trzy razy dmuchała na krzyż. Na krwotok miała wiersz o trzech różach w ogrodzie Boga. Kończył się słowami: „Krwi, stój!”. Wierzono, że zaklęcie działa tylko wtedy, gdy kobieta przekazała je mężczyźnie albo mężczyzna kobiecie. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.04.6654376/page/n12/mode/1up) Giersche ogłosił je w 1931 roku. Pisał o niej w czasie przeszłym. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.04.6654376/page/n12/mode/1up)
+
+### Skowronki przy szlabanie
+
+W latach trzydziestych przez przejście jechały do Prus Wschodnich wielkie rajdy samochodów i motocykli. W piątek 25 sierpnia 1933 roku do wieczora przejechało tędy ponad trzysta pojazdów. Była to jazda propagandowa. Urządził ją Funk, sekretarz stanu w ministerstwie propagandy. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6CMMSBCYTB5A4YSLMSETLNMBHYF5AFIS?issuepage=1) Jechał też oddział zmotoryzowany partii nazistowskiej z Dortmundu. W Człuchowie wszyscy przebrali się z brunatnych mundurów w zwykłe ubrania i zdjęli ozdoby z aut. W Nieżywięciu czekali pół godziny, aż podniesie się szlaban. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VURDB6EX3FGKR4RK6GAXS6TILH2C2TZP?issuepage=2) Dalej autor pisze o Polsce z pogardą i chce tej ziemi dla Niemiec.
+
+W kwietniu 1935 roku na podobny rajd jechał dziennikarz z Hamburga. Gdy ucichły silniki, usłyszał nad gołymi jeszcze polami skowronki. „Szlaban, dom celny po lewej, dom celny po prawej, w tle po niemieckiej stronie mała wieś, to jest Niesewanz”. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZXXMBPP7C3Z7RIT62R6JDF3AXDCLTS2G?issuepage=1) W jeden tylko poniedziałek granicę przejechało ponad dwieście wozów i motocykli. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U6PDN7OTIPIQKZMHUJPJOADDM67GJY4Y?issuepage=13)
+
+Wszystkie te teksty pisano dla gazet, którymi kierowali naziści.
 
 ### „Bardzo wesołe widowisko”
 
@@ -270,11 +308,25 @@ Pod koniec maja 1937 roku zapaliło się u Brüggmanna, trzysta metrów od gra
 
 Wiadomość w „Kurierze Poznańskim” z 8 czerwca. [57](https://polona.pl/preview/0834d7dc-541b-45f1-bef6-3c625357f946)
 
+### Kamienny Hindenburg
+
+W październiku 1936 roku przez Niemcy wieziono posąg Hindenburga. Ten marszałek i prezydent zmarł dwa lata wcześniej. Posąg z ciemnoszarego kamienia miał 3,7 metra wysokości i ważył dziesięć ton. Miał stanąć w Prusach Wschodnich, w wielkim pomniku bitwy pod Tannenbergiem. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XPWYUV6SJELT4DBQUGVVGTCS3K6CESXV?issuepage=7)
+
+W sobotę 17 października ładunek, przykryty płachtą, przejechał przez Berlin. Dalszą trasę podała gazeta, sterowana przez nazistów jak cała ówczesna prasa: do „niemieckiej stacji granicznej Niesewanz”, a potem przez Polskę i Tczew do Malborka. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XPWYUV6SJELT4DBQUGVVGTCS3K6CESXV?issuepage=7) Kiedy minął wieś, nie wiemy.
+
 ### Dwa rowery w ciemności
 
 Jesienią 1937 roku polscy strażnicy graniczni spotkali wieczorem dwóch rowerzystów. Jechali polną drogą z Nieżywięcia w stronę Chojnic. Na wezwanie obaj uciekli w ciemność i zostawili rowery. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74354176/page/n4)
 
 Szybko się wyjaśniło, że rowery skradziono sprzed gospody w Nieżywięciu. Należały do dwóch celników, Scheffera i Stoldy. Rowery zajęto. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74354176/page/n4) Kim byli złodzieje, nie wiemy.
+
+### Droga polska, ścieżka niemiecka
+
+Latem 1939 roku niemieckich dziennikarzy obwożono wzdłuż granicy z Polską. Naziści szykowali wojnę, a te artykuły miały przygotować do niej czytelników. Koło Nieżywięcia pokazano im przejście przy karczmie Poggenkrug. Przed szlabanem stały tablice: „Uwaga! Granica kraju! Szosa jest polska!”. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZO42VYA2VRYFM3PKFRW5HLCTKVNI62RO?issuepage=1) Inna gazeta pisała o polskiej szosie i o małej gospodzie, do której po niemieckiej stronie prowadziła tylko wąska polna droga. Nazwy nie podała, ale to najpewniej też Poggenkrug. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4J4YHQXSOMT4A2WGRGTAOIDENOP33TJD?issuepage=2)
+
+W jednej gazecie gospoda jest „cicha i opuszczona”. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4J4YHQXSOMT4A2WGRGTAOIDENOP33TJD?issuepage=2) W drugiej można w niej było wypić mocną wódkę. Gospodarz miał pole żyta po drugiej stronie szosy. Wolno mu było je skosić, ale wolał tego nie robić. Dawniej strażnicy z obu stron rozmawiali i wymieniali się papierosami. Teraz już nie. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZO42VYA2VRYFM3PKFRW5HLCTKVNI62RO?issuepage=1) Obie gazety winą obarczyły tylko Polaków. To była propaganda.
+
+8 sierpnia gazeta z Halle wydrukowała zdjęcie z podpisem „Stacja 60, Niesewanz”. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6TK764AMN2HOTAUCXHMYQPICM5OVH22B?issuepage=1) Dwadzieścia cztery dni później Niemcy napadły na Polskę. O chłopaku, którego zatrzymano koło tej karczmy w 1930 roku, pisze [kronika Polnicy](https://adamzorib.github.io/polnica/#granica1930).
 
 ### Linia, która została na mapie
 
@@ -348,6 +400,8 @@ W 2002 roku mieszkało tu 378 osób, w 2021 roku już 580. [76](https://www
 
 Brzmi jak miejsce nieżywych. Tak rozumiał ją autor z 1907 roku, ale myślał o czasach dawniejszych niż bitwa z 1454 roku. Odrzucił też pomysł, że chodzi o niedźwiedzia. [32](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Wieś nazywała się tak już w 1373 roku, 81 lat przed bitwą. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Skąd więc? Nie wiemy.
 
+Dla obcych nazwa była przede wszystkim trudna. W lipcu 1891 roku gazeta w Duisburgu wydrukowała ćwiczenie „na sprawność języka”. Były w nim Kummwetschen, Bommelwitte, Spittelkrug i Niesewanz. Dopiero na końcu wyjaśniła, że to miejscowości z Prus Wschodnich i Zachodnich. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3U7B5OZ4GOU3XQJVDJIV5MNL2QQMITEM?issuepage=7)
+
 ## Kalendarium
 
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
@@ -372,6 +426,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1834** — Joseph Esch zostaje nauczycielem na stałe. [13](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=264)
 
+**VI 1860** — Sąd zapowiada licytację ziemi i cegielni Kohlwesa. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/57DESW7I7LUJEYUDSLLPQNTZZ3ZCAFJI?issuepage=10)
+
 **VIII 1863** — Dół z piaskiem zasypuje Caroline Weylandt. [16](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612790/page/n2/mode/1up)
 
 **1865** — Eduard Schulz ze wsi zdaje maturę. [15](https://archive.org/details/kpbc.umk.pl.559_konitz_jahresberichtuber_1865_001_213440)
@@ -386,6 +442,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2 XII 1890** — Wieś głosuje w dwa razy mniejszym Brzeźnie. [91](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=900)
 
+**21 VII 1891** — Gazeta w Duisburgu ćwiczy język na nazwie wsi. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3U7B5OZ4GOU3XQJVDJIV5MNL2QQMITEM?issuepage=7)
+
 **IX 1893** — Karczmarz Will oskarża trzech młodych o kradzież butelek. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_055_257546/page/n4/mode/1up)
 
 **1 X 1895** — Otwarcie przystanku „Niesewanz”. [27](https://www.digitale-sammlungen.de/de/view/bsb11575921?page=649)
@@ -393,6 +451,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **3 III 1896** — Will dostaje dziewięć miesięcy za fałszywą przysięgę. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_055_257546/page/n4/mode/1up)
 
 **1 V 1896** — Przystanek zmienia nazwę na „Dt. Briesen”. [28](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=162)
+
+**18 XI 1896** — Berlińska gazeta radzi komuś ze wsi system Neu-Stolze. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z2U4BELMLI4BDAJJWFKJOG6F3P3Q6NSC?issuepage=7)
 
 **13 IX 1897** — Dwaj gospodarze znajdują pusty wóz pocztowy. [30](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72238059/page/n1/mode/1up)
 
@@ -414,23 +474,37 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 1919** — Gazety piszą, że wieś przypadnie Polsce. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS014415_1919_107)
 
+**26 VI 1919** — Gazeta podaje, że wieś zostaje w Niemczech. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3MTA33LYWEU2WIFIORSU5CTSRYGF3ODU?issuepage=1)
+
 **1920** — Granica staje za polami wsi. [39](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau)
 
 **1922** — Wychodzi prawie biała mapa „Niesewanz”. [41](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2271_(882)_Niesewanz_1922_BWNG_UL.jpg)
 
+**2 IX 1926** — Polski Automobilklub gości na granicy niemieckich motocyklistów. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BGO7QTCX66SDFEDLJSH2G5IAUL2SEXIB?issuepage=12)
+
 **1927** — W szkole jest 81 dzieci. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
+
+**9 IX 1927** — Pociąg uderza w autobus pod Człuchowem. Ginie urzędnik z Nieżywięcia. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5YJYNNY6H3BZWYZEXNPKA3UEASC2PAMU?issuepage=2)
 
 **23 I 1931** — Druk zaklęć Johanny Bünger. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.04.6654376/page/n12/mode/1up)
 
 **V 1932** — Piorun w stodole Borkenhagena, pomaga straż z Chojnic. [52](https://polona.pl/preview/f50f82d7-cc72-4202-ae8f-ce532e5d371e)
 
+**VIII 1933** — Ponad trzysta pojazdów rajdu przejeżdża przez granicę do wieczora. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6CMMSBCYTB5A4YSLMSETLNMBHYF5AFIS?issuepage=1)
+
+**IV 1935** — Dziennikarz słyszy przy szlabanie skowronki. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZXXMBPP7C3Z7RIT62R6JDF3AXDCLTS2G?issuepage=1)
+
 **II 1936** — Spłoszony koń ucieka przez granicę razem z gospodarzem. [54](https://polona.pl/preview/111b28fe-7a30-4540-b292-7f99e3a6874e)
 
 **IX 1936** — Niemieccy strażacy gaszą pożar we Władysławku. [55](https://polona.pl/preview/3aa8460c-9383-4125-b866-b6d4f2bf2990)
 
+**X 1936** — Trasa kamiennego Hindenburga ma prowadzić przez Nieżywięć. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XPWYUV6SJELT4DBQUGVVGTCS3K6CESXV?issuepage=7)
+
 **V 1937** — Polscy strażacy gaszą pożar u Brüggmanna. [56](https://polona.pl/preview/a50d7163-2f1c-4423-b70f-13059daee9bd)
 
 **X 1937** — Gazeta pisze o dwóch rowerach porzuconych przy granicy. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74354176/page/n4)
+
+**VII 1939** — Niemieckich dziennikarzy obwozi się wzdłuż granicy. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4J4YHQXSOMT4A2WGRGTAOIDENOP33TJD?issuepage=2)
 
 **X 1940** — Zdjęcie okolicy z samolotu. [58](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_196-02271,_Niesewanz.jpg)
 
@@ -946,6 +1020,57 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 107. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 7 XII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273) · PL  
    S. 18: „Budowa kanalizacji sanitarnej na terenie miejscowości Nieżywięć. Zadanie zakończone”. Gmina sprzedaje tu działki pod domy. — Tekst rozpoznany maszynowo · XII 2026
+
+108. [Berlinische Nachrichten von Staats- und gelehrten Sachen, 17 VI 1860](https://www.deutsche-digitale-bibliothek.de/newspaper/item/57DESW7I7LUJEYUDSLLPQNTZZ3ZCAFJI?issuepage=10) · DE  
+   S. 10: licytacja ziemi i cegielni Kohlwesa, ogłoszenie sądu w Chojnicach z 7 VI 1860. — Odczyt ze skanu · XII 2026
+
+109. [Duisburger Tageblatt, 21 VII 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3U7B5OZ4GOU3XQJVDJIV5MNL2QQMITEM?issuepage=7) · DE  
+   S. 7: lista trudnych nazw z Prus Wschodnich i Zachodnich, wśród nich Niesewanz. — Tekst rozpoznany maszynowo · XII 2026
+
+110. [Berliner Abendpost, 18 XI 1896](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z2U4BELMLI4BDAJJWFKJOG6F3P3Q6NSC?issuepage=7) · DE  
+   S. 7, odpowiedzi redakcji: rada dla A. M. z Nieżywięcia. — Odczyt ze skanu · XII 2026
+
+111. [Gustav Michaelis, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Gustav_Michaelis_(Stenograf)) · DE  
+   Wyjaśnia, że „Neustolze” to uproszczona stenografia Stolzego. — Opracowanie wtórne · odczyt XII 2026
+
+112. [Berliner Börsen-Zeitung, 26 VI 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3MTA33LYWEU2WIFIORSU5CTSRYGF3ODU?issuepage=1) · DE  
+   S. 1: opis nowej granicy. Niesewanz zostaje w Niemczech, Chojnice przypadają Polsce. — Tekst rozpoznany maszynowo · XII 2026
+
+113. [Badische Presse, 5 IX 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BGO7QTCX66SDFEDLJSH2G5IAUL2SEXIB?issuepage=12) · DE  
+   S. 12, relacja z Królewca z 2 IX: pierwszy etap rajdu motocyklowego i kontrola paszportów koło Nieżywięcia. — Odczyt ze skanu · XII 2026
+
+114. [Weißeritz-Zeitung, 12 IX 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RTO7J3JKPHKEYAUUYYCBKC7VVN2MYG3A?issuepage=3) · DE  
+   S. 3: pociąg uderza w autobus na przejeździe pod Człuchowem. — Odczyt ze skanu · XII 2026
+
+115. [Hamburger Echo, 11 IX 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5YJYNNY6H3BZWYZEXNPKA3UEASC2PAMU?issuepage=2) · DE  
+   S. 2: to samo zdarzenie, z dniem i godziną. — Tekst rozpoznany maszynowo · XII 2026
+
+116. [Merseburger Korrespondent, 13 IX 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5LMK52LLWBNZBVHAJOMB6NRS6IWD7KPK?issuepage=8) · DE  
+   S. 8: to samo zdarzenie. Przejazd bez zapór, jeden z rannych zmarł w szpitalu. — Tekst rozpoznany maszynowo · XII 2026
+
+117. [Dortmunder Zeitung, 26 VIII 1933](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6CMMSBCYTB5A4YSLMSETLNMBHYF5AFIS?issuepage=1) · DE  
+   S. 1: ponad 300 pojazdów przejechało przez kontrolę w Nieżywięciu. Prasa sterowana przez nazistów. — Tekst rozpoznany maszynowo · XII 2026
+
+118. [Castrop-Rauxeler Volkszeitung, 28 VIII 1933](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VURDB6EX3FGKR4RK6GAXS6TILH2C2TZP?issuepage=2) · DE  
+   S. 2: jazda oddziału NSKK z Dortmundu przez granicę. Tekst propagandowy. — Tekst rozpoznany maszynowo · XII 2026
+
+119. [Hamburger Fremdenblatt, 12 IV 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZXXMBPP7C3Z7RIT62R6JDF3AXDCLTS2G?issuepage=1) · DE  
+   S. 1: droga na rajd w Prusach Wschodnich i postój w Nieżywięciu. Prasa sterowana przez nazistów. — Odczyt ze skanu · XII 2026
+
+120. [Stuttgarter NS-Kurier, 11 IV 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U6PDN7OTIPIQKZMHUJPJOADDM67GJY4Y?issuepage=13) · DE  
+   S. 13: ponad 200 pojazdów na granicy w jeden poniedziałek. Gazeta partii nazistowskiej. — Tekst rozpoznany maszynowo · XII 2026
+
+121. [Sauerländisches Volksblatt, 19 X 1936](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XPWYUV6SJELT4DBQUGVVGTCS3K6CESXV?issuepage=7) · DE  
+   S. 7: posąg Hindenburga w drodze do pomnika pod Tannenbergiem. Prasa sterowana przez nazistów. — Tekst rozpoznany maszynowo · XII 2026
+
+122. [Hamburger Tageblatt, 29 VII 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4J4YHQXSOMT4A2WGRGTAOIDENOP33TJD?issuepage=2) · DE  
+   S. 2: dziennikarze na granicy koło Nieżywięcia. Gazeta partii nazistowskiej. — Odczyt ze skanu · XII 2026
+
+123. [Kölnische Zeitung, 3 VIII 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZO42VYA2VRYFM3PKFRW5HLCTKVNI62RO?issuepage=1) · DE  
+   S. 1: karczma Poggenkrug, tablice i pole żyta za szosą. Prasa sterowana przez nazistów. — Tekst rozpoznany maszynowo · XII 2026
+
+124. [Hallische Nachrichten, 8 VIII 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6TK764AMN2HOTAUCXHMYQPICM5OVH22B?issuepage=1) · DE  
+   S. 1, podpis pod zdjęciem: „Station 60, Niesewanz”. Prasa sterowana przez nazistów. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
