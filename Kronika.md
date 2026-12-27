@@ -16,6 +16,8 @@ W samym Nieżywięciu archeolodzy zapisali tylko trzy miejsca. Żadne nie jest 
 
 9 maja 1373 roku wielki mistrz Winrich von Kniprode wystawił w Człuchowie dokument na pięćdziesiąt [łanów](https://adamzorib.github.io/czarne/slownik.html#lan) „zcu Nezewantz”. Połowę dostał Claws von Nezewantz. Drugą połowę Nitze Trebenitz z braćmi. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Claws nosił już nazwisko od tej wsi. Wieś jest więc starsza niż dokument.
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-98)
+
 ![„Ponieważ rola jest tam licha”](assets/1373przywilej.webp)
 
 Początek dokumentu dla wsi. Druk z 1921 roku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
@@ -27,6 +29,10 @@ Tego samego dnia Claws dostał drugi dokument, na 27 łanów w Bergelau, dziś 
 Obie połowy wystawiały razem jednego zbrojnego. Miał też pomagać przy zamkach: stawiać nowe, naprawiać stare albo je burzyć, jak każą. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Daniny były małe. „Ponieważ rola jest tam licha”, wielki mistrz brał z zajętego łanu tylko korzec owsa. Do tego funt wosku i jeden fenig koloński albo pięć pruskich, na świętego Marcina. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Zamek kupuje połowę
+
+1 sierpnia 1452 roku komtur, krzyżacki zarządca zamku w Człuchowie, pisał do wielkiego mistrza o zakupie. Bracia z jego zamku kupowali połowę dóbr „Nesewandt” pod Chojnicami. [137](https://www.deutsche-digitale-bibliothek.de/item/5BTQLNPMCT4QRG4NKHJFPONC5T2QM5RW) To najpewniej Nieżywięć. W 1373 roku wieś zapisano jako „Nezewantz” i podzielono na dwie połowy. Niecałe dwa lata po tym liście bracia stracili zamek. Czy zdążyli przejąć ziemię, [opis w katalogu archiwum](https://adamzorib.github.io/czarne/listy-z-zamku.html#oba-11339) nie mówi.
 
 ## 1454–1772 · Panowie, pięści i jezuici
 
@@ -442,7 +448,7 @@ Dawna droga z Berlina do Królewca ma teraz obwodnicę. Odcinek ze wsi do Chojn
 
 ### Wieś dziś
 
-W 2002 roku mieszkało tu 378 osób, w 2021 roku już 580. [76](https://www.polskawliczbach.pl/wies_Niezywiec_pomorskie) Gmina liczy tylko zameldowanych na stałe. W 2021 roku było ich 545, a w 2025 roku 642. Żadnej innej wsi w gminie nie przybyło w tym czasie tylu ludzi. [80](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) Mieszka tu więcej ludzi niż w 1939 roku. Większość wsi z naszego portalu ma dziś [mniej mieszkańców niż wtedy](https://adamzorib.github.io/czarne/mieszkancy.html). [77](https://adamzorib.github.io/czarne/mieszkancy.html) Nieżywięciowi pomogły najpewniej nowe działki. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74548) W 2007 roku gmina je sprzedawała. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273)
+W 2002 roku mieszkało tu 378 osób, w 2021 roku już 580. [76](https://www.polskawliczbach.pl/wies_Niezywiec_pomorskie) Gmina liczy tylko zameldowanych na stałe. W 2021 roku było ich 545, a w 2025 roku 642. Żadnej innej wsi w gminie nie przybyło w tym czasie tylu ludzi. [80](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) Mieszka tu więcej ludzi niż w 1939 roku. Większość wsi z naszego portalu ma dziś [mniej mieszkańców niż wtedy](https://adamzorib.github.io/czarne/mieszkancy.html). [77](https://adamzorib.github.io/czarne/mieszkancy.html) Nieżywięciowi pomogły najpewniej nowe działki. Plan dla nich uchwalono w październiku 2003 roku. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470) W 2007 roku gmina je sprzedawała. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273)
 
 ### Skąd ta nazwa?
 
@@ -455,6 +461,8 @@ Dla obcych nazwa była przede wszystkim trudna. W lipcu 1891 roku gazeta w Du
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **9 V 1373** — Claws i Nitze Trebenitz dostają wieś, każdy połowę. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**1 VIII 1452** — Bracia z Człuchowa kupują połowę dóbr „Nesewandt”. [137](https://www.deutsche-digitale-bibliothek.de/item/5BTQLNPMCT4QRG4NKHJFPONC5T2QM5RW)
 
 **18 IX 1454** — Bitwa pod Chojnicami. Potem opowiada się o mogiłach przy drodze. [71](https://pl.wikipedia.org/wiki/Bitwa_pod_Chojnicami) [32](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
 
@@ -1162,6 +1170,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 136. [Margarette Borlinghaus z domu Kampf, Nasza ucieczka w 1945 roku, tłum. Julita Krzemińska](https://drive.google.com/file/d/1lepCae529OT4INkImzJDFBn8dqsXTKgP/view) · PL  
    Wspomnienia mieszkanki Czarnoszyc, spisane później. O ludziach z Nieżywięcia pisze w jednym akapicie. Polskie tłumaczenie, plik ze strony wsi Czarnoszyce. — Strona internetowa · XII 2026
 
+137. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 11339](https://www.deutsche-digitale-bibliothek.de/item/5BTQLNPMCT4QRG4NKHJFPONC5T2QM5RW) · DE  
+   List komtura z Człuchowa do wielkiego mistrza, 1 VIII 1452: bracia z Człuchowa kupują połowę dóbr „Nesewandt” pod Chojnicami. — Opis w katalogu archiwum · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z 1373 roku znamy z wydania drukowanego, nie z oryginałów. Opowieść o kmieciach w chojnickiej farze to tradycja, którą zapisał ksiądz Paweł Panske. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z 1373 roku znamy z wydania drukowanego, nie z oryginałów. Opowieść o kmieciach w chojnickiej farze to tradycja, którą zapisał ksiądz Paweł Panske. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Nieżywięcia, w: Ziemia Czarne, https://adamzorib.github.io/niezywiec/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
