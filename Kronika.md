@@ -20,7 +20,7 @@ W samym Nieżywięciu archeolodzy zapisali tylko trzy miejsca. Żadne nie jest 
 
 Początek dokumentu dla wsi. Druk z 1921 roku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Tego samego dnia Claws dostał drugi dokument, na 27 łanów w Bergelau, dziś [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/). Tym razem zapisano go razem z rodzeństwem. Wydawca dokumentów domyślał się, co zaszło: Claws oddał Zakonowi połowę rodzinnej wsi i dostał za nią ziemię gdzie indziej. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Tego samego dnia Claws dostał drugi dokument, na 27 łanów w Bergelau, dziś Czarnoszyce. Tym razem zapisano go razem z rodzeństwem. Wydawca dokumentów domyślał się, co zaszło: Claws oddał Zakonowi połowę rodzinnej wsi i dostał za nią ziemię gdzie indziej. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Korzec owsa
 
@@ -376,7 +376,7 @@ Wieś leży w lewym dolnym rogu, na dole Chojnice. Zdjęcie: autor nieznany, Bu
 
 ### Koniec wojny
 
-Co działo się we wsi, kiedy w 1945 roku przyszedł front, nie wiemy. Nie znaleźliśmy żadnej relacji. W sąsiednich [Rychnowach](https://adamzorib.github.io/rychnowy/) wojska radzieckie były 26 lutego. [131](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html) Na powojennej liście zaginionych jest rolnik Felix Otto, 48 lat. Nazwę wsi wydrukowano jako „Nissewanz”, ale to najpewniej Niesewanz, czyli Nieżywięć. Służył w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny. Ślad po nim urywa się w lutym 1945 roku w Szczecinku. [81](https://archive.org/details/vc-vermiss/page/n4)
+W połowie lutego 1945 roku Rosjanie byli we wsi trzy dni. Potem odbili ją Niemcy. Ludzie z Nieżywięcia uciekali wtedy przez [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/#rok1945) w stronę Polnicy i niczego ze sobą nie wzięli. Opowiadali o biciu i gwałtach. Zapisała to później mieszkanka Czarnoszyc, Margarette Borlinghaus z domu Kampf. [136](https://drive.google.com/file/d/1lepCae529OT4INkImzJDFBn8dqsXTKgP/view) Sama tych trzech dni nie widziała. Relacji nikogo z Nieżywięcia nie znaleźliśmy. W sąsiednich [Rychnowach](https://adamzorib.github.io/rychnowy/) wojska radzieckie były 26 lutego. [131](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html) Na powojennej liście zaginionych jest rolnik Felix Otto, 48 lat. Nazwę wsi wydrukowano jako „Nissewanz”, ale to najpewniej Niesewanz, czyli Nieżywięć. Służył w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny. Ślad po nim urywa się w lutym 1945 roku w Szczecinku. [81](https://archive.org/details/vc-vermiss/page/n4)
 
 ## Od 1945 · Najlepsza orka
 
@@ -553,6 +553,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 1939** — Niemieckich dziennikarzy obwozi się wzdłuż granicy. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4J4YHQXSOMT4A2WGRGTAOIDENOP33TJD?issuepage=2)
 
 **X 1940** — Zdjęcie okolicy z samolotu. [58](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_196-02271,_Niesewanz.jpg)
+
+**połowa II 1945** — Według relacji z Czarnoszyc Rosjanie są we wsi trzy dni, potem odbijają ją Niemcy. [136](https://drive.google.com/file/d/1lepCae529OT4INkImzJDFBn8dqsXTKgP/view)
 
 **26 II 1945** — Wojska radzieckie są w sąsiednich Rychnowach. [131](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html)
 
@@ -1156,6 +1158,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 135. [Szczeciński Dziennik Wojewódzki, nr 6, 29 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up) · PL  
    Poz. 35, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 173: wstęp i termin 30 dni; s. 185, nr 4796: stacja benzynowa, Max Fiebelkorn, „przy szosie chojnickiej w odległości 120 m od gr. Nieżywiec”. — Odczyt ze skanu · XII 2026
+
+136. [Margarette Borlinghaus z domu Kampf, Nasza ucieczka w 1945 roku, tłum. Julita Krzemińska](https://drive.google.com/file/d/1lepCae529OT4INkImzJDFBn8dqsXTKgP/view) · PL  
+   Wspomnienia mieszkanki Czarnoszyc, spisane później. O ludziach z Nieżywięcia pisze w jednym akapicie. Polskie tłumaczenie, plik ze strony wsi Czarnoszyce. — Strona internetowa · XII 2026
 
 ## O opracowaniu
 
