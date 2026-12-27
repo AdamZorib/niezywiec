@@ -242,7 +242,7 @@ Kiedy koń wrócił, nikt go nie prowadził. Sam poszedł do stajni i stanął 
 
 ### W Polsce, ale na papierze
 
-W maju 1919 roku ogłoszono pierwszy projekt traktatu pokojowego. „Polsce przypada: Niesewanz, Jenznick i Steinborn”, pisał krakowski „Naprzód”. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS014415_1919_107) 10 czerwca nazwę wsi wydrukował „The New York Times”. [37](https://archive.org/details/sim_new-york-times_the-new-york-times_1919-06-10_68_22417) Skończyło się inaczej. Wieś została w Niemczech, a Chojnice od 1920 roku były w Polsce. [39](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau)
+W maju 1919 roku ogłoszono pierwszy projekt traktatu pokojowego. „Polsce przypada: Niesewanz, Jenznick i Steinborn”, pisał krakowski „Naprzód”. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS014415_1919_107) 10 czerwca nazwę wsi wydrukował „The New York Times”. [37](https://archive.org/details/sim_new-york-times_the-new-york-times_1919-06-10_68_22417) Skończyło się inaczej. Wieś została w Niemczech, a Chojnice od 1920 roku były w Polsce. [39](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) Najpewniej chodziło o tory z Chojnic do Piły. Pisze o tym [kronika Jęcznik](https://adamzorib.github.io/jeczniki/#polska1919).
 
 26 czerwca 1919 roku berlińska gazeta opisała granicę jeszcze raz, już po zmianach: „Niesewanz zostaje przy Niemczech, Chojnice przypadają Polsce”. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3MTA33LYWEU2WIFIORSU5CTSRYGF3ODU?issuepage=1)
 
