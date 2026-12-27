@@ -460,7 +460,7 @@ Dla obcych nazwa była przede wszystkim trudna. W lipcu 1891 roku gazeta w Du
 
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
-**9 V 1373** — Claws i Nitze Trebenitz dostają wieś, każdy połowę. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+**9 V 1373** — Claws dostaje połowę wsi, a Nitze Trebenitz z braćmi drugą. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 **1 VIII 1452** — Bracia z Człuchowa kupują połowę dóbr „Nesewandt”. [137](https://www.deutsche-digitale-bibliothek.de/item/5BTQLNPMCT4QRG4NKHJFPONC5T2QM5RW)
 
